@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+
+    <TextView
+        android:id="@+id/ASL"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/y30"
+        android:layout_marginLeft="@dimen/x80"
+        android:layout_marginRight="@dimen/x40"
+        android:layout_marginTop="@dimen/y30"
+        android:drawablePadding="10dp"
+        android:drawableRight="@drawable/toggle_button_off"
+        android:text="@string/ASL"
+        android:textColor="@drawable/toyota_white_text"
+        android:textSize="@dimen/x25" />
+
+    <TextView
+        android:id="@+id/Surround"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@+id/ASL"
+        android:layout_toRightOf="@id/ASL"
+        android:drawablePadding="10dp"
+        android:drawableRight="@drawable/toggle_button_off"
+        android:text="@string/Surround"
+        android:textColor="@drawable/toyota_white_text"
+        android:textSize="@dimen/x25" />
+    
+   
+
+    <TextView
+        android:id="@+id/mute"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@+id/Surround"
+        android:layout_marginLeft="@dimen/x40"
+        android:layout_toRightOf="@id/Surround"
+        android:drawablePadding="10dp"
+        android:drawableRight="@drawable/toggle_button_off"
+        android:text="@string/mute"
+        
+        android:textColor="@drawable/toyota_white_text"
+        android:textSize="@dimen/x25" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/ASL" >
+
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_weight="3"
+            android:gravity="center" >
+
+            <TextView
+                android:id="@+id/eq_scale5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/TreSeekBar"
+                android:gravity="top"
+                android:textSize="18dp" />
+
+            <TextView
+                android:id="@+id/eq_scale0"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:gravity="center_vertical"
+                android:textSize="18dp" />
+
+            <TextView
+                android:id="@+id/eq_scale_negative5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@+id/TreSeekBar"
+                android:gravity="bottom"
+                android:textSize="18dp" />
+
+            <TextView
+                android:id="@+id/TextTRE"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignLeft="@+id/TreSeekBar"
+                android:layout_below="@id/TreSeekBar"
+                android:paddingBottom="@dimen/y10"
+                android:text="@string/TRE"
+                android:textSize="@dimen/x20" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@id/TextTRE"
+                android:layout_alignLeft="@+id/MidSeekBar"
+                android:paddingBottom="@dimen/y10"
+                android:text="@string/MID"
+                android:textSize="@dimen/x20" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@id/TextTRE"
+                android:layout_alignLeft="@+id/BassSeekBar"
+                android:paddingBottom="@dimen/y10"
+                android:text="@string/BASS"
+                android:textSize="@dimen/x20" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@id/TextTRE"
+                android:layout_alignLeft="@+id/VolSeekBar"
+                android:paddingBottom="@dimen/y10"
+                android:text="@string/VOL"
+                android:textSize="@dimen/x20" />
+
+            <com.hcn.autocan.View.VerticalSeekBar
+                android:id="@+id/TreSeekBar"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/y310"
+                android:layout_marginLeft="@dimen/x30"
+                android:layout_marginRight="@dimen/x30"
+                android:layout_marginTop="@dimen/y30"
+                android:maxHeight="100dp"
+                android:progressDrawable="@drawable/toyota_seekbar_bg"
+                android:thumb="@drawable/eq_thumb"
+                android:thumbOffset="2dp" />
+
+            <com.hcn.autocan.View.VerticalSeekBar
+                android:id="@+id/MidSeekBar"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/y310"
+                android:layout_marginStart="30dp"
+                android:layout_marginTop="@dimen/y30"
+                android:layout_marginEnd="30dp"
+                android:layout_toRightOf="@id/TreSeekBar"
+                android:maxHeight="100dp"
+                android:progressDrawable="@drawable/toyota_seekbar_bg"
+                android:thumb="@drawable/eq_thumb"
+                android:thumbOffset="2dp" />
+
+            <com.hcn.autocan.View.VerticalSeekBar
+                android:id="@+id/BassSeekBar"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/y310"
+                android:layout_marginLeft="@dimen/x30"
+                android:layout_marginTop="@dimen/y30"
+                android:layout_toRightOf="@id/MidSeekBar"
+                android:maxHeight="100dp"
+                android:progressDrawable="@drawable/toyota_seekbar_bg"
+                android:thumb="@drawable/eq_thumb"
+                android:thumbOffset="2dp" />
+
+            <TextView
+                android:id="@+id/vol_scale63"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/VolSeekBar"
+                android:layout_marginLeft="@dimen/x50"
+                android:layout_toRightOf="@id/BassSeekBar"
+                android:gravity="top"
+                android:textSize="18dp" />
+
+            <TextView
+                android:id="@+id/vol_scale_32"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="@dimen/x50"
+                android:layout_toRightOf="@id/BassSeekBar"
+                android:gravity="center_vertical"
+                android:textSize="18dp" />
+
+            <TextView
+                android:id="@+id/vol_scale_0"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@+id/VolSeekBar"
+                android:layout_marginLeft="@dimen/x50"
+                android:layout_toRightOf="@id/BassSeekBar"
+                android:gravity="bottom"
+                android:textSize="18dp" />
+
+            <com.hcn.autocan.View.VerticalSeekBar
+                android:id="@+id/VolSeekBar"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/y310"
+                android:layout_marginLeft="@dimen/x80"
+                android:layout_marginTop="@dimen/y30"
+                android:layout_toRightOf="@id/BassSeekBar"
+                android:maxHeight="100dp"
+                android:progressDrawable="@drawable/toyota_seekbar_bg"
+                android:thumb="@drawable/eq_thumb"
+                android:thumbOffset="2dp" />
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:gravity="center"
+            android:orientation="vertical" >
+
+            <com.hcn.autocan.View.EqBalanceView
+                android:id="@+id/ToyotaBalance"
+                android:layout_width="@dimen/x255"
+                android:layout_height="@dimen/y320"
+                android:layout_margin="@dimen/x20"
+                android:layout_toRightOf="@id/BassSeekBar"
+                android:background="@drawable/balance_bg" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/balance_up"
+        android:layout_width="@dimen/x62"
+        android:layout_height="@dimen/y67"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="@dimen/x173"
+        android:layout_marginTop="@dimen/y45"
+        android:background="@drawable/btn_eq_up" />
+
+    <Button
+        android:id="@+id/balance_down"
+        android:layout_width="@dimen/x62"
+        android:layout_height="@dimen/y67"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="@dimen/x173"
+        android:layout_marginTop="@dimen/y450"
+        android:background="@drawable/btn_eq_down" />
+
+    <Button
+        android:id="@+id/balance_left"
+        android:layout_width="@dimen/x62"
+        android:layout_height="@dimen/y67"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="@dimen/x340"
+        android:layout_marginTop="@dimen/y240"
+        android:background="@drawable/btn_eq_left" />
+
+    <Button
+        android:id="@+id/balance_right"
+        android:layout_width="@dimen/x62"
+        android:layout_height="@dimen/y67"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="@dimen/x10"
+        android:layout_marginTop="@dimen/y240"
+        android:background="@drawable/btn_eq_right" />
+
+    <Button
+        android:id="@+id/vol_plus"
+        android:layout_width="@dimen/x50"
+        android:layout_height="@dimen/y34"
+        android:layout_marginLeft="@dimen/x470"
+        android:layout_marginTop="@dimen/y85"
+        android:background="@drawable/kmraddselector" />
+
+    <Button
+        android:id="@+id/vol_min"
+        android:layout_width="@dimen/x50"
+        android:layout_height="@dimen/y34"
+        android:layout_marginLeft="@dimen/x470"
+        android:layout_marginTop="@dimen/y470"
+        android:background="@drawable/kmrsubselector" />
+
+    <TextView
+        android:id="@+id/p_sel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/ASL"
+        android:layout_below="@+id/Surround"
+        android:layout_marginTop="@dimen/y5"
+        android:text="@string/P_SEL"
+        android:textColor="@drawable/toyota_white_text"
+        android:textSize="@dimen/x25"
+        android:visibility="visible" />
+
+    <TextView
+        android:id="@+id/eq_power"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/x50"
+        android:layout_marginTop="@dimen/x480"
+        android:drawableRight="@drawable/toggle_button_off"
+        android:drawablePadding="10dp"
+        android:text="@string/bnr_jp_eq_switch"
+        android:textColor="@drawable/toyota_white_text"
+        android:textSize="@dimen/x25" />
+
+    <TextView
+        android:id="@+id/eq_right_aux"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/x20"
+        android:layout_marginTop="@dimen/x480"
+        android:drawableRight="@drawable/toggle_button_off"
+        android:layout_toRightOf="@id/eq_power"
+        android:drawablePadding="10dp"
+        android:text="@string/bnr_jp_eq_aux_switch"
+        android:textColor="@drawable/toyota_white_text"
+        android:textSize="@dimen/x25" />
+</RelativeLayout>

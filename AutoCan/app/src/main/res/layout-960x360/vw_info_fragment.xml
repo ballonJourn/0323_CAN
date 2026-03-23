@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/ODBpage"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/y600">
+
+    <RelativeLayout
+        android:id="@+id/relativeLayout1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="@dimen/x80"
+        android:layout_marginTop="@dimen/y19" >
+
+        <ImageView
+            android:id="@+id/carbg"
+            android:layout_width="@dimen/x186"
+            android:layout_height="@dimen/y374"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="@dimen/y30"
+            android:src="@drawable/drt_carbg" />
+
+        <ImageView
+            android:id="@+id/leftreardoor"
+            android:layout_width="@dimen/x38"
+            android:layout_height="@dimen/y92"
+            android:layout_alignBottom="@+id/carbg"
+            android:layout_alignLeft="@+id/carbg"
+            android:layout_marginBottom="@dimen/y75"
+            android:layout_marginLeft="@dimen/x10"
+            android:src="@drawable/drt_leftreardoor"
+            android:visibility="invisible" />
+
+        <ImageView
+            android:id="@+id/rightfrontdoor"
+            android:layout_width="@dimen/x38"
+            android:layout_height="@dimen/y106"
+            android:layout_above="@+id/rightreardoor"
+            android:layout_alignRight="@+id/carbg"
+            android:layout_marginRight="@dimen/x6"
+            android:src="@drawable/drt_rightfrontdoor"
+            android:visibility="invisible" />
+
+        <ImageView
+            android:id="@+id/rightreardoor"
+            android:layout_width="@dimen/x38"
+            android:layout_height="@dimen/y92"
+            android:layout_alignBottom="@+id/carbg"
+            android:layout_alignRight="@+id/carbg"
+            android:layout_marginBottom="@dimen/y75"
+            android:layout_marginRight="@dimen/x6"
+            android:src="@drawable/drt_rightreardoor"
+            android:visibility="invisible" />
+
+        <ImageView
+            android:id="@+id/leftfrontdoor"
+            android:layout_width="@dimen/x38"
+            android:layout_height="@dimen/y106"
+            android:layout_alignLeft="@+id/carbg"
+            android:layout_alignTop="@+id/rightfrontdoor"
+            android:layout_marginTop="@dimen/y13"
+            android:layout_marginLeft="@dimen/x10"
+            android:src="@drawable/drt_leftfrontdoor"
+            android:visibility="invisible" />
+
+        <ImageView
+            android:id="@+id/reardoor"
+            android:layout_width="@dimen/x112"
+            android:layout_height="@dimen/y53"
+            android:layout_alignBottom="@+id/carbg"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="@dimen/y16"
+            android:src="@drawable/drt_reardoor"
+            android:visibility="invisible" />
+
+        <ImageView
+            android:id="@+id/frontdoor"
+            android:layout_width="@dimen/x186"
+            android:layout_height="@dimen/y114"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="@dimen/y25"
+            android:src="@drawable/drt_frontdoor"
+            android:visibility="invisible" />
+
+    </RelativeLayout>
+
+    <com.hcn.autocan.View.ODBGridView
+        android:id="@+id/OdbGridView01"
+        android:layout_width="@dimen/x566"
+        android:layout_height="@dimen/y278"
+        android:layout_alignParentLeft="true"
+        android:layout_alignTop="@+id/relativeLayout1"
+        android:layout_marginLeft="@dimen/x78"
+        android:layout_marginTop="@dimen/y30"
+        android:cacheColorHint="#00000000"
+        android:focusable="false"
+        android:gravity="fill_horizontal"
+        android:horizontalSpacing="@dimen/x10"
+        android:listSelector="#00000000"
+        android:numColumns="2"
+        android:scrollbars="vertical"
+        android:verticalSpacing="@dimen/x10" >
+
+    </com.hcn.autocan.View.ODBGridView>
+
+  	<com.hcn.autocan.View.ODBGridView
+  	    android:id="@+id/OdbgridView2"
+  	    android:layout_width="@dimen/x577"
+  	    android:layout_height="@dimen/y159"
+  	    android:layout_alignLeft="@+id/OdbGridView01"
+  	    android:layout_below="@+id/OdbGridView01"
+  	    android:layout_marginRight="@dimen/x8"
+  	    android:layout_marginTop="@dimen/y5"
+  	    android:background="@drawable/vw_info_bg"
+  	    android:cacheColorHint="#00000000"
+  	    android:focusable="false"
+  	    android:gravity="center_horizontal"
+  	    android:listSelector="#00000000"
+  	    android:numColumns="4"
+  	    android:scrollbars="none"
+  	    android:verticalSpacing="@dimen/x5" >
+
+  	</com.hcn.autocan.View.ODBGridView>
+
+  	<RelativeLayout
+  	    android:layout_width="@dimen/x300"
+  	    android:layout_height="@dimen/y80"
+  	    android:layout_below="@+id/relativeLayout1"
+  	    android:layout_alignParentRight="true"
+  	    android:layout_marginBottom="@dimen/y20"
+  	    android:layout_marginRight="@dimen/x20"
+  	    android:background="@drawable/warnbg" >
+
+  	    <ImageView
+  	        android:id="@+id/warningicon"
+  	        android:layout_width="@dimen/x42"
+  	        android:layout_height="@dimen/x42"
+  	        android:layout_alignParentLeft="true"
+  	        android:layout_centerVertical="true"
+  	        android:layout_marginLeft="@dimen/x30"
+  	        android:src="@drawable/warnicon"
+  	        android:visibility="visible" />
+
+  	    <TextView
+  	        android:id="@+id/warningtext"
+  	        android:layout_width="wrap_content"
+  	        android:layout_height="wrap_content"
+  	        android:layout_centerVertical="true"
+  	        android:layout_toRightOf="@+id/warningicon"
+  	      
+  	        android:textSize="@dimen/x30" />
+  	</RelativeLayout>
+
+  	<TextView
+  	    android:id="@+id/carversion"
+  	    android:layout_width="wrap_content"
+  	    android:layout_height="wrap_content"
+  	    android:layout_alignLeft="@+id/OdbGridView01"
+  	    android:layout_alignParentBottom="true"
+  	    android:text="@string/carVersion"
+      	android:textColor="@color/main_menu_txt_color"
+      	android:textSize="@dimen/x30" />
+
+</RelativeLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/x200"
+    android:layout_height="match_parent" 
+    android:textSize = "@dimen/x30"
+    android:textColor="@color/white"
+    android:paddingLeft="@dimen/x10"/>
+    

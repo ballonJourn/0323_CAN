@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/x275"
+    android:layout_height="@dimen/y100"
+    android:background="@drawable/vw_gridview_bg2">
+    
+     <ImageView
+        android:id="@+id/obditemImage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="left|center_vertical" />
+    
+    <TextView
+        android:id="@+id/obditemText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginLeft="@dimen/x20"
+        android:layout_marginBottom="@dimen/y10"
+        android:textColor="@color/main_menu_txt_color"
+        android:textSize="@dimen/x20" />
+    
+      <TextView
+        android:id="@+id/obditemTextinfo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginBottom="@dimen/y50"
+        android:layout_marginLeft="@dimen/x20"
+        android:textColor="@color/main_menu_txt_color"
+        android:textSize="@dimen/x20" />
+
+</FrameLayout>

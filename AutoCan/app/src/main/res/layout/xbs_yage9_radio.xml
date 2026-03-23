@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/x40"
+        android:layout_marginTop="@dimen/y10"
+        android:gravity="center_vertical"
+        android:orientation="horizontal" >
+
+        <TextView
+            android:layout_width="@dimen/x230"
+            android:layout_height="wrap_content"
+            android:gravity="left|center_vertical"
+            android:text="@string/xbs_raido_band"
+            android:textColor="@color/white"
+            android:textSize="@dimen/x32" />
+
+        <TextView
+            android:id="@+id/xbs_radio_band"
+            android:layout_width="@dimen/x200"
+            android:layout_height="@dimen/y45"
+            android:gravity="left|center_vertical"
+            android:textColor="@color/white"
+            android:textSize="@dimen/x32" />
+        
+         <TextView
+            android:layout_width="@dimen/x230"
+            android:layout_height="wrap_content"
+            android:text="@string/xbs_raido_curfreq"
+            android:textColor="@color/white"
+            android:textSize="@dimen/x32" />
+
+        <TextView
+            android:id="@+id/xbs_cur_freq"
+            android:layout_width="@dimen/x200"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:textSize="@dimen/x32" />
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/x40"
+        android:gravity="center_vertical"
+        android:orientation="horizontal" >
+
+        <TextView
+            android:layout_width="@dimen/x230"
+            android:layout_height="wrap_content"
+            android:gravity="left|center_vertical"
+            android:text="@string/xbs_raido_preset"
+            android:textColor="@color/white"
+            android:textSize="@dimen/x32" />
+
+        <TextView
+            android:id="@+id/xbs_radio_preset"
+            android:layout_width="@dimen/x200"
+            android:layout_height="wrap_content"
+            android:gravity="left|center_vertical"
+            android:textColor="@color/white"
+            android:textSize="@dimen/x32" />
+         <TextView
+            android:layout_width="@dimen/x230"
+            android:layout_height="wrap_content"
+            android:text="@string/xbs_raido_preset_total"
+            android:textColor="@color/white"
+            android:textSize="@dimen/x32" />
+
+        <TextView
+            android:id="@+id/xbs_raido_preset_total"
+            android:layout_width="@dimen/x200"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:textSize="@dimen/x32" />
+    </LinearLayout>
+    <LinearLayout  android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/x40"
+        android:gravity="center_vertical"
+        android:orientation="horizontal" >
+        <TextView
+            android:layout_width="@dimen/x200"
+            android:layout_height="wrap_content"
+            android:gravity="left|center_vertical"
+            android:text="@string/xbs_raido_preset_frequency"
+            android:textColor="@color/white"
+            android:textSize="@dimen/x32" />
+        <GridView android:id="@+id/freq_list"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:numColumns="6"
+           android:horizontalSpacing="@dimen/x5"
+            >
+        </GridView>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="@dimen/x900"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/x40"
+        android:gravity="center_vertical"
+        android:orientation="horizontal" >
+
+        <TextView
+            android:layout_width="@dimen/x200"
+            android:layout_height="wrap_content"
+            android:gravity="left|center_vertical"
+            android:text="@string/xbs_raido_st"
+            android:textColor="@color/white"
+            android:textSize="@dimen/x32" />
+
+        <TextView
+            android:id="@+id/xbs_radio_st"
+            android:layout_width="@dimen/x200"
+            android:layout_height="wrap_content"
+            android:gravity="left|center_vertical"
+            android:textColor="@color/white"
+            android:textSize="@dimen/x32" />
+
+        <TextView
+            android:layout_width="@dimen/x200"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/x30"
+            android:gravity="left|center_vertical"
+            android:text="@string/xbs_raido_scane"
+            android:textColor="@color/white"
+            android:textSize="@dimen/x32" />
+
+        <TextView
+            android:id="@+id/xbs_radio_scane"
+            android:layout_width="@dimen/x200"
+            android:layout_height="wrap_content"
+            android:gravity="left|center_vertical"
+            android:textColor="@color/white"
+            android:textSize="@dimen/x32" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="@dimen/x900"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/x40"
+        android:gravity="center_vertical"
+        android:orientation="horizontal" >
+
+        <TextView
+            android:layout_width="@dimen/x200"
+            android:layout_height="wrap_content"
+            android:gravity="left|center_vertical"
+            android:text="@string/xbs_raido_storage_update"
+            android:textColor="@color/white"
+            android:textSize="@dimen/x32" />
+
+        <TextView
+            android:id="@+id/storage_update"
+            android:layout_width="@dimen/x200"
+            android:layout_height="wrap_content"
+            android:gravity="left|center_vertical"
+            android:textColor="@color/white"
+            android:textSize="@dimen/x32" />
+
+    </LinearLayout>
+    
+    <LinearLayout
+        android:layout_width="@dimen/x900"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/x40"
+        android:gravity="center_vertical"
+        android:orientation="horizontal" >
+
+        <TextView
+            android:layout_width="@dimen/x200"
+            android:layout_height="wrap_content"
+            android:gravity="left|center_vertical"
+            android:text="@string/xbs_raido_storage_total"
+            android:textColor="@color/white"
+            android:textSize="@dimen/x32" />
+
+        <TextView
+            android:id="@+id/storage_total"
+            android:layout_width="@dimen/x200"
+            android:layout_height="wrap_content"
+            android:gravity="left|center_vertical"
+            android:textColor="@color/white"
+            android:textSize="@dimen/x32" />
+
+        <TextView
+            android:layout_width="@dimen/x200"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/x30"
+            android:gravity="left|center_vertical"
+            android:text="@string/xbs_raido_storage_number"
+            android:textColor="@color/white"
+            android:textSize="@dimen/x32" />
+
+        <TextView
+            android:id="@+id/storage_number"
+            android:layout_width="@dimen/x200"
+            android:layout_height="wrap_content"
+            android:gravity="left|center_vertical"
+            android:textColor="@color/white"
+            android:textSize="@dimen/x32" />
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/y20"
+        android:layout_marginLeft="@dimen/x20"
+        android:layout_marginRight="@dimen/x20"
+        android:orientation="vertical" >
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" >
+
+            <Button
+                android:id="@+id/band_swich"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/xbs_honda_radio_band_switch" />
+
+            <Button
+                android:id="@+id/channel_next"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/xbs_honda_radio_next_channel" />
+
+            <Button
+                android:id="@+id/channel_prev"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/xbs_honda_radio_prev_channel" />
+
+            <Button
+                android:id="@+id/seek_plus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/xbs_honda_radio_seek_plus" />
+
+            <Button
+                android:id="@+id/seek_sub"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/xbs_honda_radio_seek_sub" />
+
+            <Button
+                android:id="@+id/channel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/xbs_honda_radio_channel" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" >
+
+            <Button
+                android:id="@+id/radio_save"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/xbs_honda_radio_save" />
+
+            <Button
+                android:id="@+id/bts_plus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/xbs_honda_radio_BTS_plus" />
+
+            <Button
+                android:id="@+id/bts_sub"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/xbs_honda_radio_BTS_sub" />
+
+            <Button
+                android:id="@+id/scan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/xbs_honda_radio_scan" />
+
+            <Button
+                android:id="@+id/storage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/xbs_honda_radio_storage" />
+
+            <Button
+                android:id="@+id/refresh"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/xbs_honda_radio_refresh" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

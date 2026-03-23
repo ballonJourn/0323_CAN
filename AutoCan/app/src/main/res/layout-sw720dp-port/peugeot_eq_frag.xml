@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:gravity="center_horizontal">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:layout_marginLeft="30dp"
+        android:gravity="center_vertical|center_horizontal">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginLeft="10dp">
+
+            <Button
+                android:id="@+id/dogen_add_bas"
+                android:layout_width="50dp"
+                android:layout_height="34dp"
+                android:layout_marginLeft="5dp"
+                android:background="@drawable/kmraddselector" />
+            <com.hcn.autocan.View.VerticalSeekBar
+                android:id="@+id/dogen_skbar_bas"
+                android:layout_width="50dp"
+                android:layout_height="310dp"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:maxHeight="100dp"
+                android:progressDrawable="@drawable/toyota_seekbar_bg"
+                android:thumb="@drawable/eq_thumb"
+                android:thumbOffset="2dp" />
+            <Button
+                android:id="@+id/dogen_sub_bas"
+                android:layout_width="50dp"
+                android:layout_height="34dp"
+                android:layout_marginLeft="5dp"
+                android:background="@drawable/kmrsubselector" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="@string/dogen_crown_bas"
+                android:textSize="24sp"/>
+            <TextView
+                android:id="@+id/dogen_show_bas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="5dp"
+                android:textSize="20sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginLeft="15dp">
+            <Button
+                android:id="@+id/dogen_add_tre"
+                android:layout_width="50dp"
+                android:layout_height="34dp"
+                android:layout_marginLeft="5dp"
+                android:background="@drawable/kmraddselector" />
+            <com.hcn.autocan.View.VerticalSeekBar
+                android:id="@+id/dogen_skbar_tre"
+                android:layout_width="50dp"
+                android:layout_height="310dp"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:maxHeight="100dp"
+                android:progressDrawable="@drawable/toyota_seekbar_bg"
+                android:thumb="@drawable/eq_thumb"
+                android:thumbOffset="2dp" />
+            <Button
+                android:id="@+id/dogen_sub_tre"
+                android:layout_width="50dp"
+                android:layout_height="34dp"
+                android:layout_marginLeft="5dp"
+                android:background="@drawable/kmrsubselector" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="@string/dogen_crown_tre"
+                android:textSize="24sp"/>
+            <TextView
+                android:id="@+id/dogen_show_tre"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="5dp"
+                android:textSize="20sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginLeft="15dp">
+            <Button
+                android:id="@+id/add_fr_ri"
+                android:layout_width="50dp"
+                android:layout_height="34dp"
+                android:layout_marginLeft="5dp"
+                android:background="@drawable/kmraddselector" />
+            <com.hcn.autocan.View.VerticalSeekBar
+                android:id="@+id/seekbar_fr_ri"
+                android:layout_width="50dp"
+                android:layout_height="310dp"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:maxHeight="100dp"
+                android:progressDrawable="@drawable/toyota_seekbar_bg"
+                android:thumb="@drawable/eq_thumb"
+                android:thumbOffset="2dp" />
+            <Button
+                android:id="@+id/sub_fr_ri"
+                android:layout_width="50dp"
+                android:layout_height="34dp"
+                android:layout_marginLeft="5dp"
+                android:background="@drawable/kmrsubselector" />
+            <TextView
+                android:id="@+id/text_show_fr_ri"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="@string/dogen_crown_vol"
+                android:textSize="24sp"/>
+            <TextView
+                android:id="@+id/show_fr_ri"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="5dp"
+                android:textSize="20sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginLeft="15dp">
+            <Button
+                android:id="@+id/add_le_ri"
+                android:layout_width="50dp"
+                android:layout_height="34dp"
+                android:layout_marginLeft="5dp"
+                android:background="@drawable/kmraddselector" />
+            <com.hcn.autocan.View.VerticalSeekBar
+                android:id="@+id/seekbar_le_ri"
+                android:layout_width="50dp"
+                android:layout_height="310dp"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:maxHeight="100dp"
+                android:progressDrawable="@drawable/toyota_seekbar_bg"
+                android:thumb="@drawable/eq_thumb"
+                android:thumbOffset="2dp" />
+            <Button
+                android:id="@+id/sub_le_ri"
+                android:layout_width="50dp"
+                android:layout_height="34dp"
+                android:layout_marginLeft="5dp"
+                android:background="@drawable/kmrsubselector" />
+            <TextView
+                android:id="@+id/text_show_le_ri"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="@string/dogen_crown_vol"
+                android:textSize="24sp"/>
+            <TextView
+                android:id="@+id/show_le_ri"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="5dp"
+                android:textSize="20sp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="450dp"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_marginLeft="20dp"
+        android:gravity="center_vertical">
+        <TextView
+            android:id="@+id/beep"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawablePadding="10dp"
+            android:drawableRight="@drawable/toggle_button_off"
+            android:text="@string/bnr_jp_beep_ctrl"
+            android:textColor="@drawable/toyota_white_text"
+            android:textSize="25sp" />
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="40dp">
+        <TextView
+            android:id="@+id/auto_volume"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawablePadding="20dp"
+            android:drawableRight="@drawable/toggle_button_off"
+            android:text="@string/auto_volume"
+            android:textColor="@drawable/toyota_white_text"
+            android:layout_gravity="center_horizontal"
+            android:textSize="25sp" />
+        <TextView
+            android:id="@+id/auto_volume_value"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawablePadding="10dp"
+            android:text="@string/deactivated"
+            android:textColor="@drawable/toyota_white_text"
+            android:layout_gravity="center_horizontal"
+            android:textSize="25sp" />
+    </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="40dp">
+            <TextView
+                android:id="@+id/distribution"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawablePadding="60dp"
+                android:drawableRight="@drawable/toggle_button_off"
+                android:text="@string/distribution"
+                android:textColor="@drawable/toyota_white_text"
+                android:layout_gravity="center_horizontal"
+                android:textSize="25sp" />
+            <TextView
+                android:id="@+id/distribution_value"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawablePadding="10dp"
+                android:text="@string/eq_driver"
+                android:textColor="@drawable/toyota_white_text"
+                android:layout_gravity="center_horizontal"
+                android:textSize="25sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
+

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" 
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/LeftLight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/x20"
+        android:textSize="@dimen/x20" />
+
+    <TextView
+        android:id="@+id/RightLight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/x20"
+        android:textSize="@dimen/x20" />
+
+    <TextView
+        android:id="@+id/RearFogLight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/x20"
+        android:textSize="@dimen/x20" />
+
+    <TextView
+        android:id="@+id/FrontFogLight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/x20"
+        android:textSize="@dimen/x20" />
+
+    <TextView
+        android:id="@+id/DistanceLight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/x20"
+        android:textSize="@dimen/x20" />
+
+    <TextView
+        android:id="@+id/DimDipLight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/x20"
+        android:textSize="@dimen/x20" />
+    
+    <TextView
+        android:id="@+id/WidthLight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/x20"
+        android:textSize="@dimen/x20" />
+
+</LinearLayout>

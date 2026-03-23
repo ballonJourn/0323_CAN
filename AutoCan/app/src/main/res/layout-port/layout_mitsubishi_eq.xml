@@ -1,0 +1,529 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="135dp"
+        android:orientation="horizontal" >
+        <LinearLayout 
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:orientation="vertical">
+            <TextView 
+                android:layout_width="120dp"
+                android:layout_height="40dp"
+                android:text="@string/Equalizer"
+                android:textSize="20sp"/>
+            <Spinner
+                android:id="@+id/spinner_equalizer"
+                android:layout_width="120dp"
+                android:layout_height="50dp"
+                android:prompt="@string/Equalizer"
+                android:entries="@array/mitsubishi_equalizer"/>
+        </LinearLayout>
+        
+        <LinearLayout 
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:orientation="vertical">
+            <TextView 
+                android:layout_width="120dp"
+                android:layout_height="40dp"
+                android:text="@string/SurroundType"
+                android:textSize="20sp"/>
+            <Spinner 
+                android:id="@+id/spinner_surround_type"
+                android:layout_width="120dp"
+                android:layout_height="50dp"
+                android:prompt="@string/SurroundType"
+                android:entries="@array/mitsubishi_surround_type"/>
+        </LinearLayout>
+        
+        <LinearLayout 
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:orientation="vertical">
+            <TextView 
+                android:layout_width="120dp"
+                android:layout_height="40dp"
+                android:text="@string/ListenningPosition"
+                android:textSize="20sp"/>
+            <Spinner 
+                android:id="@+id/spinner_listening_position"
+                android:layout_width="120dp"
+                android:layout_height="50dp"
+                android:prompt="@string/ListenningPosition"
+                android:entries="@array/mitsubishi_listening_position"/>
+        </LinearLayout>
+        
+        <LinearLayout 
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:orientation="vertical">
+            <TextView 
+                android:layout_width="120dp"
+                android:layout_height="40dp"
+                android:text="@string/PremidiaHD"
+                android:textSize="20sp"/>
+            <Spinner 
+                android:id="@+id/spinner_premidia_hd"
+                android:layout_width="120dp"
+                android:layout_height="50dp"
+                android:prompt="@string/PremidiaHD"
+                android:entries="@array/mitsubishi_premidia_hd"/>
+        </LinearLayout>
+        
+        <LinearLayout 
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:orientation="vertical">
+            <TextView 
+                android:layout_width="120dp"
+                android:layout_height="40dp"
+                android:text="@string/SCV"
+                android:textSize="20sp"/>
+            <Spinner 
+                android:id="@+id/spinner_scv"
+                android:layout_width="120dp"
+                android:layout_height="50dp"
+                android:prompt="@string/SCV"
+                android:entries="@array/mitsubishi_scv"/>
+        </LinearLayout>
+        
+        <LinearLayout 
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:orientation="vertical">
+            <TextView 
+                android:layout_width="120dp"
+                android:layout_height="40dp"
+                android:text="@string/DolbyVolume"
+                android:textSize="20sp"/>
+            <Spinner 
+                android:id="@+id/spinner_dolby_volume"
+                android:layout_width="120dp"
+                android:layout_height="50dp"
+                android:prompt="@string/DolbyVolume"
+                android:entries="@array/mitsubishi_dolby_volume"/>
+            <Spinner
+                android:id="@+id/spinner_dolby_volume_xp"
+                android:layout_width="120dp"
+                android:layout_height="50dp"
+                android:prompt="@string/DolbyVolume"
+                android:entries="@array/mitsubishi_dolby_volume_xp"
+                android:visibility="gone"/>
+        </LinearLayout>
+        
+        <LinearLayout 
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:orientation="vertical">
+            <TextView 
+                android:layout_width="120dp"
+                android:layout_height="40dp"
+                android:text="@string/EqStatus"
+                android:textSize="20sp"/>
+            <Spinner 
+                android:id="@+id/spinner_state"
+                android:layout_width="120dp"
+                android:layout_height="50dp"
+                android:prompt="@string/EqStatus"
+                android:entries="@array/mitsubishi_state"/>
+        </LinearLayout>
+        
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="400dp"
+        android:orientation="horizontal" >
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="15dp"
+            android:layout_marginTop="30dp"
+            android:gravity="center"
+            android:orientation="vertical" >
+
+            <TextView
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:text="@string/HDF1_5"
+                android:textSize="20sp" />
+
+            <TextView
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_marginTop="110dp"
+                android:text="@string/HDF1_0"
+                android:textSize="20sp" />
+
+            <TextView
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_marginTop="110dp"
+                android:text="@string/HDF1_f5"
+                android:textSize="20sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layout_tre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="3dp"
+            android:gravity="center"
+            android:orientation="vertical" >
+
+            <Button
+                android:id="@+id/mitsubishi_tre_add"
+                android:layout_width="50dp"
+                android:layout_height="34dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/kmraddselector" />
+
+            <com.hcn.autocan.View.VerticalSeekBar
+                android:id="@+id/mitsubishi_tre_bar"
+                android:layout_width="50dp"
+                android:layout_height="280dp"
+                android:maxHeight="100dp"
+                android:progressDrawable="@drawable/toyota_seekbar_bg"
+                android:thumb="@drawable/eq_thumb"
+                android:thumbOffset="2dp" />
+
+            <Button
+                android:id="@+id/mitsubishi_tre_sub"
+                android:layout_width="50dp"
+                android:layout_height="34dp"
+                android:background="@drawable/kmrsubselector" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingBottom="10dp"
+                android:text="@string/TRE"
+                android:textSize="20sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layout_mid"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:gravity="center"
+            android:orientation="vertical" >
+
+            <Button
+                android:id="@+id/mitsubishi_mid_add"
+                android:layout_width="50dp"
+                android:layout_height="34dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/kmraddselector" />
+
+            <com.hcn.autocan.View.VerticalSeekBar
+                android:id="@+id/mitsubishi_mid_bar"
+                android:layout_width="50dp"
+                android:layout_height="280dp"
+                android:maxHeight="100dp"
+                android:progressDrawable="@drawable/toyota_seekbar_bg"
+                android:thumb="@drawable/eq_thumb"
+                android:thumbOffset="2dp" />
+
+            <Button
+                android:id="@+id/mitsubishi_mid_sub"
+                android:layout_width="50dp"
+                android:layout_height="34dp"
+                android:background="@drawable/kmrsubselector" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingBottom="10dp"
+                android:text="@string/MID"
+                android:textSize="20sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layout_bass"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:gravity="center"
+            android:orientation="vertical" >
+
+            <Button
+                android:id="@+id/mitsubishi_bass_add"
+                android:layout_width="50dp"
+                android:layout_height="34dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/kmraddselector" />
+
+            <com.hcn.autocan.View.VerticalSeekBar
+                android:id="@+id/mitsubishi_bass_bar"
+                android:layout_width="50dp"
+                android:layout_height="280dp"
+                android:maxHeight="100dp"
+                android:progressDrawable="@drawable/toyota_seekbar_bg"
+                android:thumb="@drawable/eq_thumb"
+                android:thumbOffset="2dp" />
+
+            <Button
+                android:id="@+id/mitsubishi_bass_sub"
+                android:layout_width="50dp"
+                android:layout_height="34dp"
+                android:background="@drawable/kmrsubselector" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingBottom="10dp"
+                android:text="@string/BASS"
+                android:textSize="20sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="30dp"
+            android:layout_marginTop="30dp"
+            android:gravity="center"
+            android:orientation="vertical" >
+
+            <TextView
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:text="@string/forty_five"
+                android:textSize="20sp" />
+
+            <TextView
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_marginTop="110dp"
+                android:text="@string/twenty_three"
+                android:textSize="20sp" />
+
+            <TextView
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_marginTop="110dp"
+                android:text="@string/HDF1_0"
+                android:textSize="20sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layout_vol"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="3dp"
+            android:gravity="center"
+            android:orientation="vertical" >
+
+            <Button
+                android:id="@+id/mitsubishi_vol_add"
+                android:layout_width="50dp"
+                android:layout_height="34dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/kmraddselector" />
+
+            <com.hcn.autocan.View.VerticalSeekBar
+                android:id="@+id/mitsubishi_vol_bar"
+                android:layout_width="50dp"
+                android:layout_height="280dp"
+                android:maxHeight="100dp"
+                android:progressDrawable="@drawable/toyota_seekbar_bg"
+                android:thumb="@drawable/eq_thumb"
+                android:thumbOffset="2dp" />
+
+            <Button
+                android:id="@+id/mitsubishi_vol_sub"
+                android:layout_width="50dp"
+                android:layout_height="34dp"
+                android:background="@drawable/kmrsubselector" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingBottom="10dp"
+                android:text="@string/VOL"
+                android:textSize="20sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="30dp"
+            android:layout_marginTop="30dp"
+            android:gravity="center"
+            android:orientation="vertical" >
+
+            <TextView
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:text="@string/HDF1_3"
+                android:textSize="20sp" />
+
+            <TextView
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_marginTop="110dp"
+                android:text="@string/HDF1_0"
+                android:textSize="20sp" />
+
+            <TextView
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_marginTop="110dp"
+                android:text="@string/HDF1_f3"
+                android:textSize="20sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layout_punch"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="3dp"
+            android:gravity="center"
+            android:orientation="vertical" >
+
+            <Button
+                android:id="@+id/mitsubishi_punch_add"
+                android:layout_width="50dp"
+                android:layout_height="34dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/kmraddselector" />
+
+            <com.hcn.autocan.View.VerticalSeekBar
+                android:id="@+id/mitsubishi_punch_bar"
+                android:layout_width="50dp"
+                android:layout_height="280dp"
+                android:maxHeight="100dp"
+                android:progressDrawable="@drawable/toyota_seekbar_bg"
+                android:thumb="@drawable/eq_thumb"
+                android:thumbOffset="2dp" />
+
+            <Button
+                android:id="@+id/mitsubishi_punch_sub"
+                android:layout_width="50dp"
+                android:layout_height="34dp"
+                android:background="@drawable/kmrsubselector" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingBottom="10dp"
+                android:text="@string/Punch"
+                android:textSize="20sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layout_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:gravity="center"
+            android:orientation="vertical" >
+
+            <Button
+                android:id="@+id/mitsubishi_init_bal_fad"
+                android:layout_width="160dp"
+                android:layout_height="80dp"
+                android:layout_marginTop="30dp"
+                android:paddingLeft="5dp"
+                android:paddingRight="5dp"
+                android:background="@drawable/canoilbtnselctoeex"
+                android:text="@string/balance_fader_init"
+                android:textSize="18sp"
+                android:textColor="@color/white" />
+            <Button
+                android:id="@+id/mitsubishi_init_eq"
+                android:layout_width="160dp"
+                android:layout_height="80dp"
+                android:layout_marginTop="40dp"
+                android:background="@drawable/canoilbtnselctoeex"
+                android:paddingLeft="5dp"
+                android:paddingRight="7dp"
+                android:text="@string/equalizer_init"
+                android:textSize="17sp"
+                android:textColor="@color/white" />
+            <Button
+                android:id="@+id/mitsubishi_init_all"
+                android:layout_width="160dp"
+                android:layout_height="80dp"
+                android:layout_marginTop="40dp"
+                android:paddingLeft="5dp"
+                android:paddingRight="5dp"
+                android:background="@drawable/canoilbtnselctoeex"
+                android:text="@string/all_init"
+                android:textSize="18sp"
+                android:textColor="@color/white" />
+
+        </LinearLayout>
+
+        <RelativeLayout
+            android:layout_width="390dp"
+            android:layout_height="390dp"
+            android:layout_marginLeft="5dp"
+            android:layout_marginTop="0dp"
+            android:gravity="center" >
+
+            <Button
+                android:id="@+id/btn_balance_up"
+                android:layout_width="52dp"
+                android:layout_height="57dp"
+                android:layout_alignParentTop="true"
+                android:layout_centerHorizontal="true"
+                android:background="@drawable/btn_eq_up" />
+
+            <Button
+                android:id="@+id/btn_balance_down"
+                android:layout_width="52dp"
+                android:layout_height="57dp"
+                android:layout_alignParentBottom="true"
+                android:layout_centerHorizontal="true"
+                android:background="@drawable/btn_eq_down" />
+
+            <Button
+                android:id="@+id/btn_balance_left"
+                android:layout_width="52dp"
+                android:layout_height="57dp"
+                android:layout_alignParentLeft="true"
+                android:layout_centerVertical="true"
+                android:background="@drawable/btn_eq_left" />
+
+            <Button
+                android:id="@+id/btn_balance_right"
+                android:layout_width="52dp"
+                android:layout_height="57dp"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:background="@drawable/btn_eq_right" />
+
+            <com.hcn.autocan.View.EqBalanceView
+                android:id="@+id/ToyotaBalance"
+                android:layout_width="270dp"
+                android:layout_height="270dp"
+                android:layout_centerHorizontal="true"
+                android:layout_centerVertical="true"
+                android:background="@drawable/balance_bg" />
+        </RelativeLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

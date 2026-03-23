@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/layout_main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/kmrodbbg"
+    android:paddingTop="@dimen/y30">
+
+    <TextView
+        android:id="@+id/tv_display_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/x45"
+        android:gravity="center"
+        android:paddingEnd="0dp"
+        android:textColor="@android:color/white"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Statue" />
+
+    <ImageView
+        android:id="@+id/iv_display_bg"
+        android:layout_width="@dimen/x180"
+        android:layout_height="@dimen/y150"
+        android:textSize="@dimen/x25"
+        android:src="@drawable/display_sel_1"
+        app:layout_constraintTop_toBottomOf="@+id/tv_display_status"
+        android:layout_marginStart="@dimen/content_spacing_40dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="0.35"
+        />
+
+    <ScrollView
+        android:id="@+id/currentScrollView"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/y360"
+        android:layout_marginTop="@dimen/y10"
+        app:layout_constraintStart_toEndOf="@+id/iv_display_bg"
+        app:layout_constraintTop_toBottomOf="@+id/tv_display_status"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_display_radio_fm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/tv_content_55px"
+                android:gravity="left|center_vertical"
+                android:paddingEnd="0dp"
+                android:textColor="@android:color/white"
+                android:background="@drawable/password_input_line"
+                tools:text="Auto SELECT" />
+
+            <TextView
+                android:id="@+id/tv_display_radio_scan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/tv_content_55px"
+                android:gravity="left|center_vertical"
+                android:paddingEnd="0dp"
+                android:visibility="gone"
+                android:textColor="@android:color/white"
+                android:background="@drawable/password_input_line"
+                tools:text="Auto SELECT" />
+
+            <TextView
+                android:id="@+id/tv_display_radio_auto_select"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/tv_content_55px"
+                android:gravity="left|center_vertical"
+                android:paddingEnd="0dp"
+                android:visibility="gone"
+                android:textColor="@android:color/white"
+                android:background="@drawable/password_input_line"
+                tools:text="Auto SELECT" />
+
+            <TextView
+                android:id="@+id/tv_display_radio_clock"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/tv_content_55px"
+                android:gravity="left|center_vertical"
+                android:paddingEnd="0dp"
+                android:visibility="gone"
+                android:textColor="@android:color/white"
+                android:background="@drawable/password_input_line"
+                tools:text="Auto SELECT" />
+
+            <TextView
+                android:id="@+id/tv_display_music_info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/tv_content_55px"
+                android:gravity="left|center_vertical"
+                android:paddingEnd="0dp"
+                android:visibility="gone"
+                android:textColor="@android:color/white"
+                android:background="@drawable/password_input_line"
+                tools:text="Auto SELECT" />
+
+            <TextView
+                android:id="@+id/tv_display_music_author"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/tv_content_55px"
+                android:gravity="left|center_vertical"
+                android:paddingEnd="0dp"
+                android:visibility="gone"
+                android:textColor="@android:color/white"
+                android:background="@drawable/password_input_line"
+                tools:text="Auto SELECT" />
+
+            <TextView
+                android:id="@+id/tv_display_music_words"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/tv_content_55px"
+                android:gravity="left|center_vertical"
+                android:paddingEnd="0dp"
+                android:visibility="gone"
+                android:textColor="@android:color/white"
+                android:background="@drawable/password_input_line"
+                tools:text="Auto SELECT" />
+
+            <TextView
+                android:id="@+id/tv_display_music_song"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/tv_content_55px"
+                android:gravity="left|center_vertical"
+                android:paddingEnd="0dp"
+                android:visibility="gone"
+                android:textColor="@android:color/white"
+                android:background="@drawable/password_input_line"
+                tools:text="Auto SELECT" />
+
+            <TextView
+                android:id="@+id/tv_display_auto_select"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/tv_content_55px"
+                android:gravity="left|center_vertical"
+                android:paddingEnd="0dp"
+                android:visibility="gone"
+                android:textColor="@android:color/white"
+                android:background="@drawable/password_input_line"
+                tools:text="Auto SELECT" />
+
+            <TextView
+                android:id="@+id/tv_display_st_statu"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/tv_content_55px"
+                android:gravity="left|center_vertical"
+                android:paddingEnd="0dp"
+                android:visibility="gone"
+                android:textColor="@android:color/white"
+                android:background="@drawable/password_input_line"
+                tools:text="ST Statu" />
+
+            <TextView
+                android:id="@+id/tv_display_scan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/tv_content_55px"
+                android:gravity="left|center_vertical"
+                android:paddingEnd="0dp"
+                android:visibility="gone"
+                android:textColor="@android:color/white"
+                android:background="@drawable/password_input_line"
+                tools:text="SCAN" />
+
+            <TextView
+                android:id="@+id/tv_display_cd_statu"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/tv_content_55px"
+                android:gravity="left|center_vertical"
+                android:paddingEnd="0dp"
+                android:visibility="gone"
+                android:textColor="@android:color/white"
+                tools:text="CD Statu" />
+
+            <TextView
+                android:id="@+id/tv_display_play_statu"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/tv_content_55px"
+                android:gravity="left|center_vertical"
+                android:paddingEnd="0dp"
+                android:textColor="@android:color/white"
+                android:background="@drawable/password_input_line"
+                tools:text="Play Statu" />
+            <TextView
+                android:id="@+id/tv_display_usb_statu"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/tv_content_55px"
+                android:gravity="left|center_vertical"
+                android:paddingEnd="0dp"
+                android:visibility="gone"
+                android:textColor="@android:color/white"
+                android:background="@drawable/password_input_line"
+                tools:text="Usb Statu" />
+
+            <TextView
+                android:id="@+id/tv_display_usb_play_statu"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/tv_content_55px"
+                android:gravity="left|center_vertical"
+                android:paddingEnd="0dp"
+                android:visibility="gone"
+                android:textColor="@android:color/white"
+                android:background="@drawable/password_input_line"
+                tools:text="Usb Play Statu" />
+
+            <TextView
+                android:id="@+id/tv_display_bt_connect"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/tv_content_55px"
+                android:gravity="left|center_vertical"
+                android:paddingEnd="0dp"
+                android:visibility="gone"
+                android:textColor="@android:color/white"
+                android:background="@drawable/password_input_line"
+                tools:text="BT Connect Statu" />
+
+            <TextView
+                android:id="@+id/tv_display_bt_signal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/tv_content_55px"
+                android:gravity="left|center_vertical"
+                android:paddingEnd="0dp"
+                android:textColor="@android:color/white"
+                android:background="@drawable/password_input_line"
+                tools:text="BT Signal: "
+                 />
+
+            <TextView
+                android:id="@+id/tv_display_bt_power"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/tv_content_55px"
+                android:gravity="left|center_vertical"
+                android:paddingEnd="0dp"
+                android:textColor="@android:color/white"
+                android:background="@drawable/password_input_line"
+                tools:text="BT Power: " />
+
+        </LinearLayout>
+    </ScrollView>
+
+</android.support.constraint.ConstraintLayout>

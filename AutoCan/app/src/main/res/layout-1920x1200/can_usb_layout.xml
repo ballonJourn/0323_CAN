@@ -1,0 +1,280 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent" >
+
+    <Button
+        android:id="@+id/btn_usb_icon"
+        android:layout_width="217.5px"
+        android:layout_height="312.0px"
+        android:layout_marginLeft="125.0px"
+        android:layout_marginTop="108.0px"
+        android:background="@drawable/usb_img" />
+
+    <LinearLayout
+            android:id="@+id/layout_song_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@color/color_usb_id3_bg"
+            android:orientation="horizontal"
+        android:layout_marginLeft="425.0px"
+            android:layout_marginTop="@dimen/y100" >
+        <Button
+                android:id="@+id/btn_usb_song_name"
+                android:layout_width="@dimen/x36"
+                android:layout_height="@dimen/x36"
+                android:background="@drawable/usb_music" />
+        <TextView
+                android:id="@+id/tv_song_name"
+                android:layout_width="@dimen/x200"
+                android:singleLine="true"
+                android:layout_height="wrap_content"
+                android:layout_alignLeft="@+id/btn_usb_song_name"
+                android:layout_marginLeft="@dimen/x30"
+                android:text="@string/cd_msg_unkown"
+                android:gravity="left"
+                android:layout_gravity="center_horizontal"
+                android:textSize="@dimen/x25" />
+    </LinearLayout>
+
+    <LinearLayout
+            android:id="@+id/layout_album"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@color/color_usb_id3_bg"
+            android:orientation="horizontal"
+        android:layout_marginLeft="425.0px"
+            android:layout_marginTop="@dimen/y160" >
+        <Button
+                android:id="@+id/btn_usb_album"
+                android:layout_width="@dimen/x36"
+                android:layout_height="@dimen/x36"
+                android:background="@drawable/usb_album" />
+        <TextView
+                android:id="@+id/tv_album"
+                android:layout_width="@dimen/x200"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:layout_gravity="center_horizontal"
+                android:layout_alignLeft="@+id/btn_usb_album"
+                android:layout_marginLeft="@dimen/x30"
+                android:text="@string/cd_msg_unkown"
+                android:gravity="left"
+                android:textSize="@dimen/x25" />
+    </LinearLayout>
+    <LinearLayout
+            android:id="@+id/layout_artist"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@color/color_usb_id3_bg"
+            android:orientation="horizontal"
+            android:layout_marginLeft="425.0px"
+            android:layout_marginTop="@dimen/y220" >
+        <Button
+                android:id="@+id/btn_usb_artist"
+                android:layout_width="@dimen/x36"
+                android:layout_height="@dimen/x36"
+                android:background="@drawable/usb_artist" />
+        <TextView
+                android:id="@+id/tv_artist"
+                android:layout_width="@dimen/x200"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:layout_gravity="center_horizontal"
+                android:layout_alignLeft="@+id/btn_usb_artist"
+                android:layout_marginLeft="@dimen/x30"
+                android:text="@string/cd_msg_unkown"
+                android:gravity="left"
+                android:textSize="@dimen/x25" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/y155"
+        android:layout_marginLeft="@dimen/x640"
+        android:layout_marginTop="@dimen/y100"
+        android:fadeScrollbars="false">
+        <LinearLayout
+                android:id="@+id/layout_other_msg"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@color/color_usb_id3_bg"
+                android:orientation="horizontal">
+            <TextView
+                    android:id="@+id/tv_other_msg"
+                    android:layout_width="@dimen/x260"
+                    android:layout_height="@dimen/y200"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_alignLeft="@+id/btn_usb_artist"
+                    android:layout_marginLeft="@dimen/x10"
+                    android:text="@string/other"
+                    android:gravity="left"
+                    android:textSize="@dimen/x25" />
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:id="@+id/layout_time_and_bar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/layout_scrollv"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentRight="true"
+        android:layout_marginBottom="@dimen/y44">
+
+        <TextView
+            android:id="@+id/tv_current_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/x130"
+            android:text="@string/bnr_defalut_cur_time"
+            android:textSize="@dimen/x25"
+            android:visibility="gone" />
+
+        <ProgressBar
+            android:id="@+id/progressbar_time"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="@dimen/x550"
+            android:layout_height="@dimen/y30"
+            android:layout_marginLeft="@dimen/x50"
+            android:layout_marginEnd="@dimen/x20"
+            android:background="@color/color_usb_id3_bg"
+            android:max="100"
+            android:progress="50"
+            android:progressDrawable="@drawable/hondaoilprogress"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tv_total_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/x20"
+            android:text="@string/bnr_default_all_time"
+            android:textSize="@dimen/x25"
+            android:visibility="gone" />
+
+    </LinearLayout>
+    <HorizontalScrollView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:fadeScrollbars="false"
+            android:id="@+id/layout_scrollv"
+            android:layout_marginBottom="@dimen/y15"
+            android:layout_alignParentBottom="true" >
+        <LinearLayout
+            android:id="@+id/layout_button"
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            >
+        <Button
+                android:id="@+id/btn_play"
+                style="@style/style_usb_btn"
+                android:background="@drawable/btn_preset"
+                android:text="@string/bnr_jp_play"
+                android:visibility="gone"
+        />
+        <Button
+                android:id="@+id/btn_pause"
+                style="@style/style_usb_btn"
+                android:background="@drawable/btn_preset"
+                android:visibility="gone"
+                android:text="@string/bnr_jp_pause"  />
+        <Button
+                android:id="@+id/btn_pre"
+                style="@style/style_usb_btn"
+                android:background="@drawable/btn_preset"
+                android:visibility="gone"
+                android:text="@string/bnr_jp_pre" />
+
+        <Button
+                android:id="@+id/btn_next"
+                style="@style/style_usb_btn"
+                android:background="@drawable/btn_preset"
+                android:visibility="gone"
+                android:text="@string/bnr_jp_next"  />
+
+        <Button
+                android:id="@+id/btn_seek_up"
+                style="@style/style_usb_btn"
+                android:background="@drawable/btn_preset"
+                android:visibility="gone"
+                android:text="@string/bnr_jp_quick_pre" />
+
+        <Button
+                android:id="@+id/btn_seek_down"
+                style="@style/style_usb_btn"
+                android:background="@drawable/btn_preset"
+                android:visibility="gone"
+                android:text="@string/bnr_jp_quick_next"  />
+
+        <Button
+                android:id="@+id/btn_repeat"
+                style="@style/style_usb_btn"
+                android:background="@drawable/btn_preset"
+                android:text="@string/bnr_jp_cycle"
+                android:visibility="gone"  />
+
+        <Button
+                android:id="@+id/btn_random"
+                style="@style/style_usb_btn"
+                android:background="@drawable/btn_preset"
+                android:text="@string/bnr_jp_ramdom"
+                android:visibility="gone" />
+        <Button
+                android:id="@+id/btn_temp_one"
+                style="@style/style_usb_btn"
+                android:background="@drawable/btn_preset"
+                android:text="@string/bnr_jp_ramdom"
+                android:visibility="gone"  />
+        <Button
+                android:id="@+id/btn_temp_two"
+                style="@style/style_usb_btn"
+                android:background="@drawable/btn_preset"
+                android:text="@string/bnr_jp_ramdom"
+                android:visibility="gone" />
+        <Button
+                android:id="@+id/btn_temp_three"
+                style="@style/style_usb_btn"
+                android:background="@drawable/btn_preset"
+                android:text="@string/bnr_jp_ramdom"
+                android:visibility="gone"  />
+        <Button
+                android:id="@+id/btn_temp_four"
+                style="@style/style_usb_btn"
+                android:background="@drawable/btn_preset"
+                android:text="@string/bnr_jp_ramdom"
+                android:visibility="gone"  />
+    </LinearLayout>
+    </HorizontalScrollView>
+
+
+    <TextView
+            android:id="@+id/tv_usb_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/y21"
+            android:text="@string/bnr_jp_nodisk"
+            android:textSize="@dimen/tv_content_medium_text" />
+
+    <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/layout_index"
+            android:layout_above="@+id/layout_time_and_bar"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="@dimen/y31" >
+
+        <TextView
+                android:id="@+id/tv_id3_index_msg"
+                android:layout_width="wrap_content"
+                android:visibility="gone"
+                android:layout_height="wrap_content"
+                android:text="@string/bnr_default_song"
+                android:textSize="@dimen/x25" />
+
+    </LinearLayout>
+
+</RelativeLayout>

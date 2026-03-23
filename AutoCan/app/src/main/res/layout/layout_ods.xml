@@ -1,0 +1,334 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent" >
+
+    <LinearLayout
+        android:id="@+id/linearLayout1"
+        android:layout_width="@dimen/x500"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/x20"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:orientation="vertical" >
+
+        <TextView
+            
+            android:id="@+id/textView1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/y50"
+            android:text="@string/bnr_hd_ods_menu"
+            android:textSize="@dimen/x25" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/y30" >
+
+            <TextView
+                android:id="@+id/textView2"
+                android:layout_width="@dimen/x80"
+                android:layout_height="wrap_content"
+                android:text="@string/bnr_hd_ods_title"
+                android:textSize="@dimen/x25" />
+
+            
+            <com.hcn.autocan.View.MyTextView
+            android:id="@+id/tv_value_title"
+            android:layout_width="@dimen/x300"
+            android:layout_height="wrap_content" 
+            android:layout_gravity="center_horizontal" 
+            android:layout_marginLeft="@dimen/x20"
+            android:text="@string/hw_jh_str_null"
+            android:layout_centerHorizontal="true" 
+            style="@style/AudioFileInfoOverlayText" 
+            android:ellipsize="marquee"
+            android:marqueeRepeatLimit="marquee_forever"
+            android:singleLine="true"
+            android:textSize="@dimen/x25"
+                         />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/y30" >
+
+            <TextView
+                android:id="@+id/textView4"
+                android:layout_width="@dimen/x80"
+                android:layout_height="wrap_content"
+                android:text="@string/bnr_hd_ods_menu1"
+                android:textSize="@dimen/x25" />
+ 
+            <com.hcn.autocan.View.MyTextView
+            android:id="@+id/tv_menu_one"
+          android:layout_width="@dimen/x300"
+            android:layout_height="wrap_content" 
+            android:layout_gravity="center_horizontal" 
+            android:layout_marginLeft="@dimen/x20"
+              
+            android:text="@string/hw_jh_str_null"
+            android:layout_centerHorizontal="true" 
+            style="@style/AudioFileInfoOverlayText" 
+            android:ellipsize="marquee"
+            android:marqueeRepeatLimit="marquee_forever"
+            android:singleLine="true"
+            android:textSize="@dimen/x25"
+                         />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/y30" >
+
+            <TextView
+                android:id="@+id/textView6"
+                android:layout_width="@dimen/x80"
+                android:layout_height="wrap_content"
+                android:text="@string/bnr_hd_ods_menu2"
+                android:textSize="@dimen/x25" />
+
+            <com.hcn.autocan.View.MyTextView
+            android:id="@+id/tv_menu_two"
+             android:layout_width="@dimen/x300"
+            android:layout_height="wrap_content" 
+            android:layout_gravity="center_horizontal" 
+            android:layout_marginLeft="@dimen/x20"
+              
+            android:text="@string/hw_jh_str_null"
+            android:layout_centerHorizontal="true" 
+            style="@style/AudioFileInfoOverlayText" 
+            android:ellipsize="marquee"
+            android:marqueeRepeatLimit="marquee_forever"
+            android:singleLine="true"
+            android:textSize="@dimen/x25"
+                         />
+            
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/y30" >
+
+            <TextView
+                android:id="@+id/textView8"
+                android:layout_width="@dimen/x80"
+                android:layout_height="wrap_content"
+                android:text="@string/bnr_hd_ods_menu3"
+                android:textSize="@dimen/x25" />
+
+            <com.hcn.autocan.View.MyTextView
+            android:id="@+id/tv_menu_three"
+             android:layout_width="@dimen/x300"
+            android:layout_height="wrap_content" 
+            android:layout_gravity="center_horizontal" 
+            android:layout_marginLeft="@dimen/x20"
+              
+            android:text="@string/hw_jh_str_null"
+            android:layout_centerHorizontal="true" 
+            style="@style/AudioFileInfoOverlayText" 
+            android:ellipsize="marquee"
+            android:marqueeRepeatLimit="marquee_forever"
+            android:singleLine="true"
+            android:textSize="@dimen/x25"
+                         />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentTop="true"
+        android:layout_toRightOf="@+id/linearLayout1"
+        android:orientation="vertical" >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" >
+
+            <TextView
+                android:id="@+id/tv_status_radio"
+                android:layout_width="@dimen/x100"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/y50"
+                android:textSize="@dimen/x25"
+                android:text="@string/bnr_hd_radio_status" />
+
+             <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:id="@+id/tv_status_auto_select"
+                android:layout_width="@dimen/x100"
+                android:layout_height="wrap_content"
+                 android:textSize="@dimen/x25"
+                android:text="@string/bnr_hd_auto_select" />
+ 			<TextView
+                android:id="@+id/tv_status_value_auto_select"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                 android:textSize="@dimen/x25"
+                 android:layout_marginLeft="@dimen/x30"
+                android:text="@string/bnr_hd_radio_no" />
+            
+        </LinearLayout>
+          <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:id="@+id/tv_status_st"
+                android:layout_width="@dimen/x100"
+                android:layout_height="wrap_content"
+                 android:textSize="@dimen/x25"
+                android:text="@string/bnr_hd_st_status" />
+ 			<TextView
+                android:id="@+id/bnr_hd_value_st_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                 android:textSize="@dimen/x25"
+                 android:layout_marginLeft="@dimen/x30"
+                android:text="@string/bnr_hd_radio_no" />
+            
+        </LinearLayout>
+         <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:id="@+id/tv_status_scan"
+                android:layout_width="@dimen/x100"
+                android:layout_height="wrap_content"
+                 android:textSize="@dimen/x25"
+                android:text="@string/bnr_hd_scan" />
+ 			<TextView
+                android:id="@+id/bnr_hd_value_scan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                 android:textSize="@dimen/x25"
+                 android:layout_marginLeft="@dimen/x30"
+                android:text="@string/bnr_hd_radio_no" />
+            
+        </LinearLayout>
+        </LinearLayout>
+        
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/y20"
+            android:orientation="horizontal" >
+         <TextView
+                android:id="@+id/bnr_hd_volume"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                 android:textSize="@dimen/x25"
+                android:text="@string/bnr_hd_valume" /> 
+                 <TextView
+                android:id="@+id/bnr_hd_volume_value"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/x30"
+                 android:textSize="@dimen/x25"
+                android:text="@string/hw_jh_str_null" /> 
+         </LinearLayout>
+         
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/y20"
+            android:orientation="horizontal" >
+         <TextView
+                android:id="@+id/bnr_hd_cd"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                 android:textSize="@dimen/x25"
+                android:text="@string/bnr_hd_cd" /> 
+         </LinearLayout>
+  		<LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" 
+            android:orientation="horizontal" >
+         <TextView
+                android:id="@+id/bnr_hd_cd_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                 android:textSize="@dimen/x25"
+                android:text="@string/bnr_hd_cd_play" />
+         
+          <TextView
+                android:id="@+id/bnr_hd_cd_value_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                 android:textSize="@dimen/x25"
+                 android:layout_marginLeft="@dimen/x30"
+                android:text="@string/bnr_hd_cd_nomal" />
+         </LinearLayout>
+         
+  		
+  		<LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/y20"
+            android:orientation="horizontal" >
+         <TextView
+                android:id="@+id/bnr_hd_usb"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                 android:textSize="@dimen/x25"
+                android:text="@string/bnr_hd_usb" /> 
+         </LinearLayout>
+         
+  		<LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" 
+            android:orientation="horizontal" >
+          
+         <TextView
+                android:id="@+id/bnr_hd_usb_status_devices"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                 android:textSize="@dimen/x25"
+                android:text="@string/bnr_hd_usb_status_devices" />
+         
+          <TextView
+                android:id="@+id/usb_value_devices"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                 android:textSize="@dimen/x25"
+                 android:layout_marginLeft="@dimen/x30"
+                android:text="@string/bnr_hd_usb_status_no" />
+         </LinearLayout>
+         
+  		<LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" 
+            android:orientation="horizontal" >
+          
+         <TextView
+                android:id="@+id/bnr_hd_usb_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                 android:textSize="@dimen/x25"
+                android:text="@string/bnr_hd_usb_status_play" />
+         
+          <TextView
+                android:id="@+id/usb_value_status_play"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                 android:textSize="@dimen/x25"
+                 android:layout_marginLeft="@dimen/x30"
+                android:text="@string/bnr_hd_cd_nomal" />
+         </LinearLayout>
+    </LinearLayout>
+
+</RelativeLayout>

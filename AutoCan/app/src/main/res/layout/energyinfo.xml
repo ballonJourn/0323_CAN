@@ -1,0 +1,293 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent" 
+    android:orientation="horizontal" >
+
+    <LinearLayout
+        android:layout_width="@dimen/x450"
+        android:layout_height="match_parent" 
+        android:layout_weight="0.49"
+        android:orientation="vertical" >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/y30" >
+
+            <TextView
+                android:id="@+id/hw_jh_drive_mode"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/x20"
+                android:text="@string/hw_jh_drive_mode"
+                android:textSize="@dimen/x40" />
+
+            <TextView
+                android:id="@+id/hw_jh_drive_mode_value"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/x50"
+                android:text="@string/hw_jh_str_null"
+                android:textSize="@dimen/x40" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/y30" >
+
+            <TextView
+                android:id="@+id/hw_jh_gear_info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/x20"
+                android:text="@string/hw_jh_gear_info"
+                android:textSize="@dimen/x40" />
+
+            <TextView
+                android:id="@+id/hw_jh_gear_info_value"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/x50"
+                android:text="@string/hw_jh_str_null"
+                android:textSize="@dimen/x40" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/y30" >
+
+            <TextView
+                android:id="@+id/hw_jh_current"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/x20"
+                android:text="@string/hw_jh_current"
+                android:textSize="@dimen/x40" />
+
+            <TextView
+                android:id="@+id/hw_jh_current_value"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/x50"
+                android:text="@string/hw_jh_str_null"
+                android:textSize="@dimen/x40" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/y30" >
+
+            <TextView
+                android:id="@+id/hw_jh_voltage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/x20"
+                android:text="@string/hw_jh_voltage"
+                android:textSize="@dimen/x40" />
+
+            <TextView
+                android:id="@+id/hw_jh_voltage_value"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/x50"
+                android:text="@string/hw_jh_str_null"
+                android:textSize="@dimen/x40" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/y30" >
+
+            <TextView
+                android:id="@+id/hw_jh_sum_mile"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/x20"
+                android:text="@string/hw_jh_sum_mile"
+                android:textSize="@dimen/x40" />
+
+            <TextView
+                android:id="@+id/hw_jh_sum_mile_value"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/x50"
+                android:text="@string/hw_jh_str_null"
+                android:textSize="@dimen/x40" />
+        </LinearLayout>
+         <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/y30" >
+
+            <TextView
+                android:id="@+id/hw_jh_remind_mile"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/x20"
+                android:text="@string/hw_jh_remind_mile"
+                android:textSize="@dimen/x40" />
+
+            <TextView
+                android:id="@+id/hw_jh_remind_mile_value"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/x50"
+                android:text="@string/hw_jh_str_null"
+                android:textSize="@dimen/x40" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/layout_h9"
+        android:layout_width="@dimen/x450"
+        android:layout_height="wrap_content"  
+        android:orientation="vertical" >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/y50" >
+
+            <TextView
+                android:id="@+id/hw_jh_battery_percent"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" 
+                android:text="@string/hw_jh_battery_percent"
+                android:textSize="@dimen/x30"  />
+
+            <TextView
+                android:id="@+id/hw_jh_battery_percent_value"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/x50"
+                android:text="@string/hw_jh_str_null"
+                android:textSize="@dimen/x30"  />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/y30" >
+
+            <TextView
+                android:id="@+id/hw_jh_power_stream"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" 
+                android:text="@string/hw_jh_power_stream"
+                android:textSize="@dimen/x30"  />
+
+            <TextView
+                android:id="@+id/hw_jh_power_stream_value"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/x50"
+                android:text="@string/hw_jh_str_null"
+                android:textSize="@dimen/x30"  />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/y30" >
+
+            <TextView
+                android:id="@+id/hw_jh_avg_energy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" 
+                android:text="@string/hw_jh_avg_energy"
+                android:textSize="@dimen/x30"  />
+
+            <TextView
+                android:id="@+id/hw_jh_avg_energy_value"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/x50"
+                android:text="@string/hw_jh_str_null"
+                android:textSize="@dimen/x30"  />
+        </LinearLayout>
+ 		<LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/y30" >
+
+            <TextView
+                android:id="@+id/hw_jh_instant_energy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" 
+                android:text="@string/hw_jh_instant_energy"
+                android:textSize="@dimen/x30"  />
+
+            <TextView
+                android:id="@+id/hw_jh_instant_energy_value"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/x50"
+                android:text="@string/hw_jh_str_null"
+                android:textSize="@dimen/x30"  />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/y30" >
+
+            <TextView
+                android:id="@+id/hw_jh_energy_air"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" 
+                android:text="@string/hw_jh_air"
+                android:textSize="@dimen/x30"  />
+
+            <TextView
+                android:id="@+id/hw_jh_air_value"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/x50"
+                android:text="@string/hw_jh_str_null"
+                android:textSize="@dimen/x30"  />
+        </LinearLayout>
+   <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/y30" >
+
+            <TextView
+                android:id="@+id/hw_jh_energy_rec"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" 
+                android:text="@string/hw_jh_recovery"
+                android:textSize="@dimen/x30"  />
+
+            <TextView
+                android:id="@+id/hw_jh_rec_value"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/x50"
+                android:text="@string/hw_jh_str_null"
+                android:textSize="@dimen/x30"  />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/y30" >
+
+            <TextView
+                android:id="@+id/hw_jh_energy_drive"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" 
+                android:text="@string/hw_jh_drive"
+                android:textSize="@dimen/x30"  />
+
+            <TextView
+                android:id="@+id/hw_jh_drive_value"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/x50"
+                android:text="@string/hw_jh_str_null"
+                android:textSize="@dimen/x30"  />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

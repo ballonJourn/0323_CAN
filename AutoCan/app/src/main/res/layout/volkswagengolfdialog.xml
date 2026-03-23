@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/x500"
+    android:layout_height="@dimen/y100"
+    
+    android:background="@color/volkgolfwrite"
+    android:orientation="horizontal" >
+
+    <ImageButton
+        android:id="@+id/imageButtonleft"
+        android:layout_width="@dimen/x60"
+        android:layout_height="@dimen/x60"
+        android:layout_marginLeft="@dimen/x20"
+        android:layout_marginTop="@dimen/y10"
+        android:src="@drawable/dialogleft" />
+
+    <TextView
+        android:id="@+id/textValue"
+        android:layout_width="@dimen/x250"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/x20"
+        android:layout_marginTop="@dimen/y23"
+        android:gravity="center_vertical|center"
+        android:textColor="@color/loading_bg"
+        android:textSize="@dimen/x35" />
+
+    <ImageButton
+        android:id="@+id/imageButtonright"
+        android:layout_width="@dimen/x60"
+        android:layout_height="@dimen/x60"
+        android:layout_marginLeft="@dimen/x20"
+        android:layout_marginRight="@dimen/x20"
+        android:layout_marginTop="@dimen/y10"
+        android:src="@drawable/dialogright" />
+
+</LinearLayout>

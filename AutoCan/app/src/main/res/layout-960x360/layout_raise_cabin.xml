@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/clock"
+            android:layout_width="114dp"
+            android:layout_height="160dp"
+            android:layout_marginStart="20dp"
+            android:background="@drawable/cabin_clock_selector"
+            android:gravity="center_horizontal|bottom"
+            android:paddingBottom="8dp"
+            android:text="@string/time_clock"
+            android:textColor="@color/c_f0f0f0"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/recommend"
+            android:layout_width="114dp"
+            android:layout_height="160dp"
+            android:layout_marginStart="20dp"
+            android:background="@drawable/cabin_recommend_selector"
+            android:gravity="center_horizontal|bottom"
+            android:paddingBottom="8dp"
+            android:text="@string/raise_auto_recommend"
+            android:textColor="@color/c_f0f0f0"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/airOffOn"
+            android:layout_width="114dp"
+            android:layout_height="160dp"
+            android:layout_marginStart="20dp"
+            android:background="@drawable/cabin_offon_selector"
+            android:gravity="center_horizontal|bottom"
+            android:paddingBottom="8dp"
+            android:text="@string/raise_air_off_on"
+            android:textColor="@color/c_f0f0f0"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/innerChoose"
+            android:layout_width="114dp"
+            android:layout_height="160dp"
+            android:layout_marginStart="20dp"
+            android:background="@drawable/cabin_set_selector"
+            android:gravity="center_horizontal|bottom"
+            android:paddingBottom="8dp"
+            android:text="@string/raise_car_inner_settings"
+            android:textColor="@color/c_f0f0f0"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/add"
+            android:layout_width="114dp"
+            android:layout_height="160dp"
+            android:layout_marginStart="20dp"
+            android:background="@drawable/cabin_add_selector"
+            android:gravity="center_horizontal|bottom"
+            android:paddingBottom="8dp"
+            android:text="@string/add_more"
+            android:textColor="@color/c_f0f0f0"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/autoCool"
+            android:layout_width="114dp"
+            android:layout_height="160dp"
+            android:layout_marginStart="20dp"
+            android:background="@drawable/cabin_auto_cool_selector"
+            android:gravity="center_horizontal|bottom"
+            android:paddingBottom="8dp"
+            android:text="@string/raise_auto_cool"
+            android:textColor="@color/c_f0f0f0"
+            android:textSize="20sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:orientation="horizontal"
+        android:gravity="center">
+        <TextView
+            android:id="@+id/autoHeat"
+            android:layout_width="114dp"
+            android:layout_height="160dp"
+            android:text="@string/raise_auto_heat"
+            android:textSize="20sp"
+            android:textColor="@color/c_f0f0f0"
+            android:background="@drawable/cabin_auto_heat_selector"
+            android:layout_marginStart="20dp"
+            android:gravity="center_horizontal|bottom"
+            android:paddingBottom="8dp"/>
+        <TextView
+            android:id="@+id/fastCool"
+            android:layout_width="114dp"
+            android:layout_height="160dp"
+            android:text="@string/fast_lower_tempreture"
+            android:textSize="20sp"
+            android:textColor="@color/c_f0f0f0"
+            android:background="@drawable/cabin_fast_cool_selector"
+            android:layout_marginStart="20dp"
+            android:gravity="center_horizontal|bottom"
+            android:paddingBottom="8dp"/>
+        <TextView
+            android:id="@+id/defrost"
+            android:layout_width="114dp"
+            android:layout_height="160dp"
+            android:text="@string/raise_fast_defrost"
+            android:textSize="20sp"
+            android:textColor="@color/c_f0f0f0"
+            android:background="@drawable/cabin_defrost_selector"
+            android:layout_marginStart="20dp"
+            android:gravity="center_horizontal|bottom"
+            android:paddingBottom="8dp"/>
+        <TextView
+            android:id="@+id/select1"
+            android:layout_width="114dp"
+            android:layout_height="160dp"
+            android:text="@string/raise_select_1"
+            android:textSize="20sp"
+            android:textColor="@color/c_f0f0f0"
+            android:background="@drawable/cabin_chose1_selector"
+            android:layout_marginStart="20dp"
+            android:gravity="center_horizontal|bottom"
+            android:paddingBottom="8dp"/>
+        <TextView
+            android:id="@+id/select2"
+            android:layout_width="114dp"
+            android:layout_height="160dp"
+            android:text="@string/raise_select_2"
+            android:textSize="20sp"
+            android:textColor="@color/c_f0f0f0"
+            android:background="@drawable/cabin_chose2_selector"
+            android:layout_marginStart="20dp"
+            android:gravity="center_horizontal|bottom"
+            android:paddingBottom="8dp"/>
+        <TextView
+            android:id="@+id/select3"
+            android:layout_width="114dp"
+            android:layout_height="160dp"
+            android:text="@string/raise_select_3"
+            android:textSize="20sp"
+            android:textColor="@color/c_f0f0f0"
+            android:background="@drawable/cabin_chose3_selector"
+            android:layout_marginStart="20dp"
+            android:gravity="center_horizontal|bottom"
+            android:paddingBottom="8dp"/>
+    </LinearLayout>
+
+</LinearLayout>

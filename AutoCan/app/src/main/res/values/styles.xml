@@ -1,0 +1,199 @@
+<resources>
+
+    <style name="MainButtonStyle">
+        <item name="android:textSize">30.0dp</item>
+        <!-- <item name="android:textColor">@color/btn_text_color</item> -->
+        
+    </style>
+  <style name="hcn_eq_mode_btn">
+        <item name="android:textSize">26.0sp</item>
+        <item name="android:textColor">@drawable/hcn_eq_mode_textcolor</item>
+        <item name="android:layout_width">176px</item>
+        <item name="android:layout_height">53px</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:button">@null</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="hcn_eq_mode_down_btn">
+        <item name="android:textSize">26.0sp</item>
+        <item name="android:textColor">@drawable/hcn_eq_mode_textcolor</item>
+        <item name="android:layout_width">176px</item>
+        <item name="android:layout_height">55px</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:button">@null</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="scroll_layout">
+        <item name="android:gravity">center</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:layout_width">74px</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="scroll_title">
+        <item name="android:textSize">14px</item> 
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:maxWidth">200px</item>
+        <item name="android:singleLine">true</item>
+    </style>
+
+    <style name="other_eq_title">
+        <item name="android:layout_width">70px</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">10px</item>
+        <item name="android:gravity">center</item>
+        <item name="android:maxWidth">120px</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">26.0sp</item>
+    </style>
+    
+    <style name="plusdecrease_loudness_attrs">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">center</item>
+
+    </style>
+    
+    <style name="loudness_scroll_layout">
+        <item name="android:gravity">center</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">fill_parent</item>
+    </style>
+       <style name="textstyle">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+    <!-- T600 -->
+    <style name="t600_rb_style">  
+        <item name="android:layout_width">@dimen/t600_airsetting_rb_width</item>  
+        <item name="android:layout_weight">1</item>  
+        <item name="android:layout_height">@dimen/t600_airsetting_rb_height</item>  
+        <item name="android:button">@null</item>  
+        <item name="android:gravity">center</item>  
+        <item name="android:background">@null</item>  
+        <item name="android:layout_gravity">center</item>  
+        <item name="android:layout_marginStart">@dimen/t600_airsetting_rb_marginLeft</item>  
+     </style>  
+    <style name="t600_airsetting_rb_style">  
+        <item name="android:layout_width">@dimen/t600_airsetting_rb_width</item>  
+        <item name="android:layout_weight">1</item>  
+        <item name="android:layout_height">@dimen/t600_airsetting_rb_height</item>  
+        <item name="android:background"> @drawable/canoilbtnselector </item>  
+        <item name="android:layout_marginStart">@dimen/t600_airsetting_rb_marginLeft</item>  
+        <item name="android:textSize">@dimen/t600_txt_size_bt</item>  
+     </style> 
+     
+    <!--xcj just for air inport -->
+    <style name="air_last_line_style"  >
+      <item name="android:layout_width">wrap_content</item>  
+      <item name="android:layout_height">wrap_content</item>  
+      <item name="android:layout_marginRight">5dp</item>  
+      <item name="android:layout_weight">1</item>  
+      <item name="android:scaleType">fitXY</item>  
+      <item name="android:background">@drawable/air_btn_bg</item>  
+    </style>    
+    
+    <style name="eq_sp_line_style"  >
+      <item name="android:layout_width">wrap_content</item>  
+      <item name="android:layout_height">wrap_content</item>  
+      <item name="android:layout_marginRight">5dp</item>  
+      <item name="android:scaleType">fitXY</item>   
+    </style>     
+    
+     <style name="AudioFileInfoOverlayText">
+        <item name="android:paddingLeft">4px</item>
+        <item name="android:paddingBottom">4px</item>
+        <item name="android:textColor">#ffffffff</item>
+        <item name="android:shadowColor">#ff0d0d0d</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">3</item>
+        <item name="android:shadowRadius">1</item>
+    </style>
+    <style name="Theme_air" parent="android:Theme.Black.NoTitleBar">
+        <item name="android:windowAnimationStyle">@style/Animation</item>
+         <item name="android:windowBackground">@drawable/background</item>
+    </style>
+
+    <style name="Animation">
+        <item name="android:activityOpenEnterAnimation">@null</item>
+        <item name="android:activityOpenExitAnimation">@null</item>
+        <item name="android:activityCloseEnterAnimation">@null</item>
+        <item name="android:activityCloseExitAnimation">@null</item>
+        <item name="android:taskOpenEnterAnimation">@null</item>
+        <item name="android:taskOpenExitAnimation">@null</item>
+        <item name="android:taskCloseEnterAnimation">@null</item>
+        <item name="android:taskCloseExitAnimation">@null</item>
+        <item name="android:taskToFrontEnterAnimation">@null</item>
+        <item name="android:taskToFrontExitAnimation">@null</item>
+        <item name="android:taskToBackEnterAnimation">@null</item>
+        <item name="android:taskToBackExitAnimation">@null</item>
+    </style>
+    <style name="WarpLinearLayoutDefault">
+    <item name="grivate">left</item>
+    <item name="horizontal_Space">20dp</item>
+    <item name="vertical_Space">20dp</item>
+    <item name="isFull">false</item>
+</style>
+    <style name="style_radio_freq_text">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/color_radio_freq</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textSize">@dimen/x98</item>
+    </style>
+    <style name="style_radio_preset_freq">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">@dimen/y8</item>
+        <item name="android:layout_marginLeft">@dimen/x13</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/x50</item>
+        <item name="android:visibility">gone</item>
+        <item name="android:text">@string/str_default_freq</item>
+    </style>
+    <style name="style_cd_btn">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">@dimen/y8</item>
+        <item name="android:layout_marginLeft">@dimen/x13</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/x35</item>
+    </style>
+
+    <style name="style_usb_btn">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">@dimen/y8</item>
+        <item name="android:layout_marginLeft">@dimen/x13</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/x35</item>
+    </style>
+
+    <style name="style_radio_freq_text_fixed">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/color_radio_freq</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textSize">122.5px</item>
+    </style>
+
+    <style name="style_radio_preset_freq_fixed">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">@dimen/y8</item>
+        <item name="android:layout_marginLeft">@dimen/x13</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/tv_frequency_size</item>
+        <item name="android:visibility">gone</item>
+        <item name="android:text">@string/str_default_freq</item>
+    </style>
+</resources>

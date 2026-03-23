@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="@dimen/x702"
+    android:layout_height="@dimen/y416"
+    android:background="@drawable/radar_pop" >
+
+    <android.support.constraint.ConstraintLayout
+        android:layout_width="@dimen/x702"
+        android:layout_height="@dimen/y416"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+    <ImageButton
+        android:id="@+id/iv_close"
+        android:layout_width="@dimen/x80"
+        android:layout_height="@dimen/y80"
+        android:background="@android:color/transparent"
+        android:src="@drawable/doorclose"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ImageView
+        android:id="@+id/iv_chair"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/y300"
+        android:layout_marginEnd="@dimen/content_spacing_40dp"
+        android:src="@drawable/iv_massage_seat"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+    <TextView
+        android:id="@+id/tv_side_chair"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:textSize="@dimen/content_spacing_30px"
+        android:textStyle="bold"
+        android:text="@string/str_driver_massage"
+        android:layout_marginTop="@dimen/content_spacing_10dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+
+
+    <CheckBox
+        android:id="@+id/cbk_cat_paw"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="25dp"
+        android:text="@string/str_cat_paw"
+        android:textColor="@color/white"
+        android:button="@drawable/checkbox"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <CheckBox
+        android:id="@+id/cbk_wave"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="@dimen/content_spacing_10dp"
+        android:text="@string/str_wave"
+        android:textColor="@color/white"
+        android:button="@drawable/checkbox"
+        app:layout_constraintTop_toBottomOf="@id/cbk_cat_paw"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <CheckBox
+        android:id="@+id/cbk_stretch"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="@dimen/content_spacing_10dp"
+        android:text="@string/str_stretch"
+        android:textColor="@color/white"
+        android:button="@drawable/checkbox"
+        app:layout_constraintTop_toBottomOf="@id/cbk_wave"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <CheckBox
+        android:id="@+id/cbk_lumbar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="@dimen/content_spacing_10dp"
+        android:text="@string/lumbar"
+        android:textColor="@color/white"
+        android:button="@drawable/checkbox"
+        app:layout_constraintTop_toBottomOf="@id/cbk_stretch"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <CheckBox
+        android:id="@+id/cbk_shoulders"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="@dimen/content_spacing_10dp"
+        android:text="@string/str_shoulders"
+        android:textColor="@color/white"
+        android:button="@drawable/checkbox"
+        app:layout_constraintTop_toBottomOf="@id/cbk_lumbar"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <Button
+        android:id="@+id/btn_off"
+        android:layout_width="110dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/t600_avm_tb_height"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:text="@string/close"/>
+
+    <Button
+        android:id="@+id/btn_low"
+        android:layout_width="110dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/content_spacing_5px"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btn_off"
+        android:text="@string/Low"/>
+
+    <Button
+        android:id="@+id/btn_middle"
+        android:layout_width="110dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/content_spacing_5px"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btn_low"
+        android:text="@string/Middle"/>
+
+    <Button
+        android:id="@+id/btn_high"
+        android:layout_width="110dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/content_spacing_5px"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btn_middle"
+        android:text="@string/High"/>
+    </android.support.constraint.ConstraintLayout>
+</android.support.constraint.ConstraintLayout>

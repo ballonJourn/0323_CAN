@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" >
+
+
+        <LinearLayout
+            android:id="@+id/flinfo"
+            android:layout_width="@dimen/x230"
+            android:layout_height="@dimen/y140"
+            android:layout_alignParentLeft="true"
+            android:layout_marginLeft="@dimen/x60"
+            android:layout_marginTop="@dimen/y70"
+            android:background="@drawable/tempinfo"
+            android:orientation="vertical" >
+
+            <TextView
+                android:id="@+id/flpa"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+
+            <TextView
+                android:id="@+id/fltemp"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+
+            <TextView
+                android:id="@+id/flcalibration"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+
+            <TextView
+                android:id="@+id/flstate"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/rlinfo"
+            android:layout_width="@dimen/x230"
+            android:layout_height="@dimen/y140"
+            android:layout_alignParentLeft="true"
+            android:layout_marginLeft="@dimen/x60"
+            android:layout_marginTop="@dimen/y250"
+            android:background="@drawable/tempinfo"
+            android:orientation="vertical" >
+
+            <TextView
+                android:id="@+id/rlpa"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+
+            <TextView
+                android:id="@+id/rltemp"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+
+            <TextView
+                android:id="@+id/rlcalibration"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+
+            <TextView
+                android:id="@+id/rlstate"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/frinfo"
+            android:layout_width="@dimen/x230"
+            android:layout_height="@dimen/y140"
+            android:layout_alignParentRight="true"
+            android:layout_marginRight="@dimen/x60"
+            android:layout_marginTop="@dimen/y70"
+            android:background="@drawable/tempinfo"
+            android:orientation="vertical" >
+
+            <TextView
+                android:id="@+id/frpa"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+
+            <TextView
+                android:id="@+id/frtemp"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+
+            <TextView
+                android:id="@+id/frcalibration"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+
+            <TextView
+                android:id="@+id/frstate"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/rrinfo"
+            android:layout_width="@dimen/x230"
+            android:layout_height="@dimen/y140"
+            android:layout_alignParentRight="true"
+            android:layout_marginRight="@dimen/x60"
+            android:layout_marginTop="@dimen/y250"
+            android:background="@drawable/tempinfo"
+            android:orientation="vertical" >
+
+            <TextView
+                android:id="@+id/rrpa"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+
+            <TextView
+                android:id="@+id/rrtemp"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+
+            <TextView
+                android:id="@+id/rrcalibration"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+
+            <TextView
+                android:id="@+id/rrstate"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/ImageView01"
+            android:layout_width="@dimen/x190"
+            android:layout_height="@dimen/y380"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/y30"
+            android:src="@drawable/carbody" />
+</RelativeLayout>

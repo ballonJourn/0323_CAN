@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" >
+
+    <RelativeLayout
+        android:id="@+id/tpms_car_display"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" >
+
+        <LinearLayout
+            android:id="@+id/flinfo"
+            android:layout_width="@dimen/x230"
+            android:layout_height="@dimen/y150"
+            android:layout_alignParentLeft="true"
+            android:layout_marginLeft="@dimen/x60"
+            android:layout_marginTop="@dimen/y70"
+            android:background="@drawable/tempinfo"
+            android:orientation="vertical" >
+
+            <TextView
+                android:id="@+id/flpareal"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+            <TextView
+                android:id="@+id/flpa"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/rlinfo"
+            android:layout_width="@dimen/x230"
+            android:layout_height="@dimen/y150"
+            android:layout_alignParentLeft="true"
+            android:layout_marginLeft="@dimen/x60"
+            android:layout_marginTop="@dimen/y250"
+            android:background="@drawable/tempinfo"
+            android:orientation="vertical" >
+
+            <TextView
+                android:id="@+id/rlpareal"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+            <TextView
+                android:id="@+id/rlpa"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/frinfo"
+            android:layout_width="@dimen/x230"
+            android:layout_height="@dimen/y150"
+            android:layout_alignParentRight="true"
+            android:layout_marginRight="@dimen/x60"
+            android:layout_marginTop="@dimen/y70"
+            android:background="@drawable/tempinfo"
+            android:orientation="vertical" >
+
+            <TextView
+                android:id="@+id/frpareal"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+            <TextView
+                android:id="@+id/frpa"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/rrinfo"
+            android:layout_width="@dimen/x230"
+            android:layout_height="@dimen/y150"
+            android:layout_alignParentRight="true"
+            android:layout_marginRight="@dimen/x60"
+            android:layout_marginTop="@dimen/y250"
+            android:background="@drawable/tempinfo"
+            android:orientation="vertical" >
+
+            <TextView
+                android:id="@+id/rrpareal"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+              <TextView
+                android:id="@+id/rrpa"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/rl"
+            android:layout_width="@dimen/x26"
+            android:layout_height="@dimen/y48"
+            android:layout_marginLeft="@dimen/x400"
+            android:layout_marginTop="@dimen/y280"
+            android:src="@drawable/wheel" />
+
+        <ImageView
+            android:id="@+id/ImageView01"
+            android:layout_width="@dimen/x190"
+            android:layout_height="@dimen/y380"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/y30"
+            android:src="@drawable/carbody" />
+
+        <ImageView
+            android:id="@+id/rr"
+            android:layout_width="@dimen/x26"
+            android:layout_height="@dimen/y48"
+            android:layout_alignParentRight="true"
+            android:layout_marginRight="@dimen/x400"
+            android:layout_marginTop="@dimen/y280"
+            android:src="@drawable/wheel" />
+
+        <ImageView
+            android:id="@+id/fr"
+            android:layout_width="@dimen/x26"
+            android:layout_height="@dimen/y48"
+            android:layout_alignParentRight="true"
+            android:layout_marginRight="@dimen/x400"
+            android:layout_marginTop="@dimen/y150"
+            android:src="@drawable/wheel" />
+
+        <ImageView
+            android:id="@+id/fl"
+            android:layout_width="@dimen/x26"
+            android:layout_height="@dimen/y48"
+            android:layout_marginLeft="@dimen/x400"
+            android:layout_marginTop="@dimen/y150"
+            android:src="@drawable/wheel" />
+
+        <ImageView
+            android:id="@+id/bb"
+            android:layout_width="@dimen/x26"
+            android:layout_height="@dimen/y48"
+             android:visibility="gone"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="@dimen/y90"
+            android:src="@drawable/wheel" />
+
+        <LinearLayout
+            android:id="@+id/bbinfo"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/y50"
+             android:visibility="gone"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="@dimen/y30"
+            android:background="@drawable/tempinfo"
+            android:orientation="vertical" >
+
+            <TextView
+                android:id="@+id/bbpa"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center"
+               
+                android:text="@string/o"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/x25" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/TextView01"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBottom="@+id/fl"
+            android:layout_alignRight="@+id/fl"
+            android:layout_marginBottom="@dimen/y15"
+            android:layout_marginRight="@dimen/x30"
+  
+            android:gravity="center_vertical"
+            android:text="@string/FL"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/x25" />
+
+        <TextView
+            android:id="@+id/TextView02"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBottom="@+id/rl"
+            android:layout_alignRight="@+id/rl"
+            android:layout_marginBottom="@dimen/y15"
+            android:layout_marginRight="@dimen/x30"
+         
+            android:gravity="center_vertical"
+            android:text="@string/RL"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/x25" />
+
+        <TextView
+            android:id="@+id/TextView03"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBottom="@+id/fr"
+            android:layout_alignLeft="@+id/fr"
+            android:layout_marginBottom="@dimen/y15"
+            android:layout_marginLeft="@dimen/x30"
+ 
+            android:gravity="center_vertical"
+            android:text="@string/FR"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/x25" />
+
+        <TextView
+            android:id="@+id/TextView04"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBottom="@+id/rr"
+            android:layout_alignLeft="@+id/rr"
+            android:layout_marginBottom="@dimen/y15"
+            android:layout_marginLeft="@dimen/x30"
+
+            android:gravity="center_vertical"
+            android:text="@string/RR"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/x25" />
+
+        <Button
+            android:id="@+id/buttonSet"
+            android:layout_width="@dimen/x230"
+            android:layout_height="@dimen/y60"
+            android:layout_alignParentLeft="true"
+            android:layout_below="@+id/ImageView01"
+            android:text="@string/comfortable"
+            android:textSize="@dimen/x30"
+            android:layout_marginLeft="@dimen/x36"
+            android:background="@drawable/tmps_btn_golf"
+          
+            />
+
+    </RelativeLayout>
+
+</RelativeLayout>

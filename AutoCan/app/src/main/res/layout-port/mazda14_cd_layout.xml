@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent" >
+
+    <RelativeLayout
+        android:id="@+id/CanCDPage"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent" >
+        <ImageView
+                android:id="@+id/IconShuffle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_alignParentRight="true"
+                android:layout_marginRight="40dp"
+                android:background="@drawable/icon_shuffle" />
+        <ImageView
+                android:id="@+id/IconRepeat"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toLeftOf="@+id/IconShuffle"
+                android:layout_marginRight="40dp"
+                android:layout_alignTop="@+id/IconShuffle"
+                android:background="@drawable/icon_repeat" />
+
+        <Button
+            android:id="@+id/btnDiskOut"
+            android:layout_width="@dimen/x80"
+            android:layout_height="@dimen/y56"
+            android:layout_toLeftOf="@+id/IconRepeat"
+            android:layout_marginRight="@dimen/x40"
+            android:layout_alignTop="@+id/IconRepeat"
+            android:text="@string/hw_mzd_conset_diskout"
+            android:textColor="@color/white"
+            android:background="@drawable/air_btn_bg"
+            android:textSize="@dimen/x25"/>
+
+        <TextView
+            android:id="@+id/tv_cdState"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/y56"
+            android:layout_marginTop="@dimen/y20"
+            android:layout_toLeftOf="@+id/btnDiskOut"
+            android:layout_marginRight="@dimen/x40"
+            android:gravity="center"
+            android:shadowColor="#000000"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="0.6"
+            android:singleLine="true"
+            android:textColor="#ffffff"
+            android:textSize="@dimen/x18" />
+
+        <ImageView
+            android:id="@+id/DiskImage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="140dp"
+            android:layout_marginTop="100dp"
+            android:background="@drawable/albumpic" />
+
+        <TextView
+            android:id="@+id/currentTrack"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginLeft="140dp"
+            android:layout_alignTop="@+id/DiskImage"
+            android:layout_toRightOf="@+id/DiskImage"
+            android:gravity="center_vertical"
+            android:textSize="40sp" />
+
+        <ImageView
+            android:id="@+id/CDImgMusic"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_alignBottom="@+id/CDSongMusicText"
+            android:layout_toLeftOf="@+id/CDSongMusicText"
+            android:background="@drawable/usb_music"/>
+
+        <TextView
+            android:id="@+id/CDSongMusicText"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_alignLeft="@id/currentTrack"
+            android:layout_marginTop="30dp"
+            android:layout_below="@+id/currentTrack"
+            android:gravity="center_vertical"
+            android:textSize="25sp" />
+        <ImageView
+                android:id="@+id/CDImgArtist"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_alignBottom="@+id/CDSongArtistText"
+                android:layout_toLeftOf="@+id/CDSongArtistText"
+                android:background="@drawable/usb_artist"/>
+
+        <TextView
+                android:id="@+id/CDSongArtistText"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginTop="30dp"
+                android:layout_below="@+id/CDSongMusicText"
+                android:layout_alignLeft="@id/currentTrack"
+                android:gravity="center_vertical"
+                android:textSize="25sp" />
+    </RelativeLayout>
+
+    <LinearLayout
+                  android:layout_width="match_parent"
+                  android:layout_height="wrap_content"
+                  android:layout_alignParentBottom="true"
+                  android:gravity="center"
+                  android:orientation="horizontal" >
+
+        <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="4.5"
+                android:gravity="center"
+                android:orientation="horizontal" >
+
+            <Button
+                    android:id="@+id/btnPrev"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/button_prev" />
+
+            <Button
+                    android:id="@+id/btnPlay"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_gravity="center_vertical"
+                    android:background="@drawable/button_play" />
+
+            <Button
+                    android:id="@+id/btnNext"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/button_next" />
+        </LinearLayout>
+
+        <LinearLayout
+                android:id="@+id/layout_progress"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="6.5"
+                android:background="@drawable/video_progress_bg"
+                android:orientation="horizontal" >
+
+            <TextView
+                    android:id="@+id/tvCurrentTime"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_gravity="center_vertical"
+                    android:gravity="center"
+                    android:shadowColor="#000000"
+                    android:shadowDx="2"
+                    android:shadowDy="2"
+                    android:shadowRadius="0.6"
+                    android:singleLine="true"
+                    android:textColor="#ffffff"
+                    android:textSize="18.0sp" />
+
+            <ProgressBar
+                    android:id="@+id/progressBar_music"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="3"
+                    android:layout_gravity="center_vertical"
+                    android:paddingLeft="10.0dp"
+                    android:paddingRight="10.0dp"
+                    android:maxHeight="2dp"
+                    android:minHeight="2dp"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:progressDrawable="@drawable/seekbar_bg"/>
+            <TextView
+                    android:id="@+id/tvTotalTime"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_gravity="center_vertical"
+                    android:gravity="center"
+                    android:shadowColor="#000000"
+                    android:shadowDx="2"
+                    android:shadowDy="2"
+                    android:shadowRadius="0.6"
+                    android:singleLine="true"
+                    android:textColor="#ffffff"
+                    android:textSize="18.0sp" />
+        </LinearLayout>
+
+        <Button
+                android:id="@+id/btnRepeat"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/button_playmode_repeat" />
+
+        <Button
+                android:id="@+id/btnShuffle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1.5"
+                android:background="@drawable/button_video_palyemode_shuffle" />
+
+    </LinearLayout>
+</RelativeLayout>

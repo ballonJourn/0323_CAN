@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/hondajiedeoilpage"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="0dp"
+    android:layout_marginLeft="0dp"
+    android:layout_marginRight="0dp"
+    android:layout_marginTop="0dp"
+    android:background="@drawable/kmrodbbg"
+    android:gravity="top" >
+
+    <FrameLayout
+        android:id="@+id/hondajiedeoilbackground"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginBottom="@dimen/y20"
+        android:layout_marginLeft="@dimen/x40"
+        android:layout_marginRight="@dimen/x20"
+        android:layout_marginTop="@dimen/y20"
+        android:background="@drawable/kmrodbbg" >
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" 
+            android:layout_marginTop="@dimen/y30">
+
+            <LinearLayout
+               
+                   android:layout_width="@dimen/x960"
+                android:layout_marginTop="@dimen/y140"
+                android:layout_height="wrap_content"
+                android:layout_alignParentTop="true"
+                android:layout_centerHorizontal="true" 
+                >
+
+                <TextView
+                    android:id="@+id/tv_volt_value"
+                    android:layout_width="@dimen/x130"
+                    android:layout_height="@dimen/y40"
+                   android:gravity="left|center_vertical"
+                    android:layout_marginLeft="@dimen/x30"
+                    android:textSize="@dimen/x20"
+                    android:text="@string/xbs_bnbn_volt_value"
+                     />
+
+                <ProgressBar
+                    android:id="@+id/bar_volt_value"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="@dimen/x580"
+                    android:layout_height="@dimen/y40"
+                    android:layout_marginEnd="@dimen/x20"
+                    android:alpha="10"
+                    android:background="@drawable/hondaprogressbackgrund"
+                    android:max="500"
+                    android:progress="250"
+                    android:progressDrawable="@drawable/hondaoilprogress"
+                    android:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/tv_volt_info"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/y40"
+                     android:gravity="left|center_vertical"
+                    android:textSize="@dimen/x20"
+                    android:text="@string/xbs_bnbn_unitv" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="@dimen/x960"
+                android:layout_marginTop="@dimen/y80"
+                android:layout_height="wrap_content"
+                android:layout_alignParentTop="true"
+                android:layout_centerHorizontal="true" 
+                >
+
+                <TextView
+                    android:id="@+id/tv_current_value"
+                    android:layout_width="@dimen/x130"
+                    android:layout_height="@dimen/y40"
+                    android:gravity="left|center_vertical"
+                    android:layout_marginLeft="@dimen/x30"
+                    android:textSize="@dimen/x20"
+                    android:text="@string/xbs_bnbn_current_value"
+                     />
+
+                <ProgressBar
+                    android:id="@+id/bar_current_value"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="@dimen/x580"
+                    android:layout_height="@dimen/y40"
+                    android:layout_marginEnd="@dimen/x20"
+                    android:alpha="10"
+                    android:background="@drawable/hondaprogressbackgrund"
+                    android:max="1200"
+                    android:progress="0"
+                    android:progressDrawable="@drawable/hondaoilprogress"
+                    android:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/tv_current_info"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/y40"
+                     android:gravity="left|center_vertical"
+                    android:textSize="@dimen/x20"
+                    android:text="@string/xbs_bnbn_unita" />
+            </LinearLayout>
+            
+            <LinearLayout
+                android:layout_width="@dimen/x960"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_height="wrap_content"
+                android:layout_alignParentTop="true"
+                android:layout_centerHorizontal="true" 
+                >
+
+                <TextView
+                    android:id="@+id/tv_residual_battery"
+                    android:layout_width="@dimen/x130"
+                    android:layout_height="@dimen/y40"
+                    android:gravity="left|center_vertical"
+                    android:layout_marginLeft="@dimen/x30"
+                    android:text="@string/xbs_bnbn_residual_battery"
+                    android:textSize="@dimen/x20"
+                     />
+
+                <ProgressBar
+                    android:id="@+id/bar_soc_battery"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="@dimen/x580"
+                    android:layout_height="@dimen/y40"
+                    android:layout_marginEnd="@dimen/x20"
+                    android:alpha="10"
+                    android:background="@drawable/hondaprogressbackgrund"
+                    android:max="100"
+                    android:progress="50"
+                    android:progressDrawable="@drawable/hondaoilprogress"
+                    android:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/tv_soc_info"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/y40"
+                     android:gravity="left|center_vertical"
+                    android:textSize="@dimen/x20"
+                    android:text="@string/xbs_bnbn_unit_bfb" />
+            </LinearLayout>
+             <LinearLayout
+                android:layout_width="@dimen/x960"
+                android:layout_marginTop="@dimen/y200"
+                android:layout_height="wrap_content"
+                android:layout_alignParentTop="true"
+                android:layout_centerHorizontal="true" 
+                >
+
+                <TextView
+                    android:id="@+id/tv_mile"
+                    android:layout_width="@dimen/x130"
+                    android:layout_height="@dimen/y40"
+                     android:gravity="left|center_vertical"
+                    android:layout_marginLeft="@dimen/x30"
+                    android:text="@string/xbs_bnbn_mile"
+                    android:textSize="@dimen/x20"
+                     />
+
+                <ProgressBar
+                    android:id="@+id/bar_mile"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="@dimen/x580"
+                    android:layout_height="@dimen/y40"
+                    android:layout_marginEnd="@dimen/x20"
+                    android:alpha="10"
+                    android:background="@drawable/hondaprogressbackgrund"
+                    android:max="999"
+                    android:progress="500"
+                    android:progressDrawable="@drawable/hondaoilprogress"
+                    android:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/tv_mile_info"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/y40"
+                     android:gravity="left|center_vertical"
+                    android:textSize="@dimen/x20"
+                    android:text="@string/xbs_bnbn_unitkm" />
+            </LinearLayout>
+            
+             <LinearLayout
+                android:layout_width="@dimen/x960"
+                android:layout_marginTop="@dimen/y260"
+                android:layout_height="wrap_content"
+                android:layout_alignParentTop="true"
+                android:layout_centerHorizontal="true" 
+                >
+
+                <TextView
+                    android:id="@+id/tv_avg_energy"
+                    android:layout_width="@dimen/x130"
+                    android:layout_height="@dimen/y40"
+                     android:gravity="left|center_vertical"
+                    android:layout_marginLeft="@dimen/x30"
+                    android:text="@string/xbs_bnbn_energy"
+                    android:textSize="@dimen/x20"
+                     />
+
+                <ProgressBar
+                    android:id="@+id/bar_avg_energy"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="@dimen/x580"
+                    android:layout_height="@dimen/y40"
+                    android:layout_marginEnd="@dimen/x20"
+                    android:alpha="10"
+                    android:background="@drawable/hondaprogressbackgrund"
+                    android:max="51"
+                    android:progress="25"
+                    android:progressDrawable="@drawable/hondaoilprogress"
+                    android:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/tv_energy_info"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/y40"
+                     android:gravity="left|center_vertical"
+                    android:textSize="@dimen/x20"
+                    android:text="@string/xbs_bnbn_unitkm" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="@dimen/x960"
+                android:layout_marginTop="@dimen/y320"
+                android:layout_height="wrap_content"
+                android:layout_alignParentTop="true"
+                android:layout_centerHorizontal="true" 
+                >
+
+                <TextView
+                    android:id="@+id/tv_mechine_w"
+                    android:layout_width="@dimen/x130"
+                    android:layout_height="@dimen/y40"
+                     android:gravity="left|center_vertical"
+                    android:layout_marginLeft="@dimen/x30"
+                    android:textSize="@dimen/x20"
+                    android:text="@string/xbs_bnbn_mechine"
+                     />
+
+                <ProgressBar
+                    android:id="@+id/bar_machine"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="@dimen/x580"
+                    android:layout_height="@dimen/y40"
+                    android:layout_marginEnd="@dimen/x20"
+                    android:alpha="10"
+                    android:background="@drawable/hondaprogressbackgrund"
+                    android:max="240"
+                    android:progress="120"
+                    android:progressDrawable="@drawable/hondaoilprogress"
+                    android:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/tv_mechine_info"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/y40"
+                     android:gravity="left|center_vertical"
+                    android:textSize="@dimen/x20"
+                    android:text="@string/xbs_bnbn_unitkw" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="@dimen/x960"
+                android:layout_marginTop="@dimen/y380"
+                android:layout_height="wrap_content"
+                android:layout_alignParentTop="true"
+                android:layout_centerHorizontal="true" 
+                >
+
+                <TextView
+                    android:id="@+id/tv_bnbn_air_power"
+                    android:layout_width="@dimen/x130"
+                    android:layout_height="@dimen/y40"
+                    android:gravity="left|center_vertical"
+                    android:layout_marginLeft="@dimen/x20"
+                    android:text="@string/xbs_bnbn_air_power"
+                    android:textSize="@dimen/x20"
+                     />
+
+                <ProgressBar
+                    android:id="@+id/bar_air_power"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="@dimen/x580"
+                    android:layout_height="@dimen/y40"
+                    android:layout_marginEnd="@dimen/x20"
+                    android:alpha="10"
+                    android:background="@drawable/hondaprogressbackgrund"
+                    android:max="2"
+                    android:progress="0"
+                    android:progressDrawable="@drawable/hondaoilprogress"
+                    android:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/tv_air_info"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/y40"
+                     android:gravity="left|center_vertical"
+                    android:textSize="@dimen/x20"
+                    android:text="@string/xbs_bnbn_unitkw" />
+            </LinearLayout>
+        </RelativeLayout>
+
+        <Button
+            android:id="@+id/btnupdate"
+            android:layout_width="@dimen/x100"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/x650"
+            android:layout_marginTop="@dimen/y400"
+            android:background="@drawable/canoilbtnselector"
+            android:text="@string/xl_update"
+            android:visibility="gone"
+            android:textColor="@color/main_menu_txt_color"
+            android:textSize="@dimen/x30" />
+
+    </FrameLayout>
+
+</RelativeLayout>

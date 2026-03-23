@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/CanUsbPage"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent" >
+
+    <RelativeLayout
+        android:id="@+id/CanUsbErrorPage"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent" >
+
+        <TextView
+            android:id="@+id/UsbErrorInfo"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/y155"
+            android:layout_marginTop="@dimen/y180"
+            android:gravity="center"
+            android:textSize="@dimen/x80" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/CanUsbNomalPage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" >
+
+        <ImageView
+            android:id="@+id/UsbImage"
+            android:layout_width="@dimen/x174"
+            android:layout_height="@dimen/y260"
+            android:layout_marginLeft="@dimen/x140"
+            android:layout_marginTop="@dimen/y60"
+            android:background="@drawable/usb" />
+
+        <TextView
+            android:id="@+id/UsbSongNameText"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/y60"
+            android:layout_alignLeft="@+id/UsbImage"
+            android:layout_marginLeft="@dimen/x260"
+            android:layout_marginTop="@dimen/y60"
+            android:gravity="left"
+            android:textSize="@dimen/x45" />
+
+        <TextView
+            android:id="@+id/tv_pos"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/y60"
+            android:layout_alignLeft="@id/UsbSongNameText"
+            android:layout_below="@id/UsbSongNameText"
+            android:layout_marginTop="@dimen/y30"
+            android:singleLine="true"
+            android:textSize="@dimen/x40" />
+
+        <ImageView
+            android:id="@+id/UsbImgAlbum"
+            android:layout_width="@dimen/x36"
+            android:layout_height="@dimen/y36"
+            android:layout_alignTop="@+id/UsbSongNameText"
+            android:layout_marginLeft="@dimen/x400"
+            android:layout_marginTop="@dimen/y100"
+            android:background="@drawable/usb_album" 
+            android:visibility="gone"/>
+
+        <TextView
+            android:id="@+id/UsbSongAlbumText"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/y30"
+            android:layout_alignLeft="@+id/UsbImgAlbum"
+            android:layout_marginLeft="@dimen/x30"
+            android:layout_marginTop="@dimen/y160"
+            android:gravity="left"
+            android:textSize="@dimen/x25" 
+            android:visibility="gone"/>
+
+        <ImageView
+            android:id="@+id/UsbImgMusic"
+            android:layout_width="@dimen/x36"
+            android:layout_height="@dimen/y36"
+            android:layout_alignTop="@+id/UsbImgAlbum"
+            android:layout_marginLeft="@dimen/x400"
+            android:layout_marginTop="@dimen/y80"
+            android:background="@drawable/usb_music" 
+            android:visibility="gone"/>
+
+        <TextView
+            android:id="@+id/UsbSongMusicText"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/y30"
+            android:layout_alignLeft="@+id/UsbImgMusic"
+            android:layout_marginLeft="@dimen/x30"
+            android:layout_marginTop="@dimen/y240"
+            android:gravity="left"
+            android:textSize="@dimen/x25" 
+            android:visibility="gone"/>
+
+        <LinearLayout
+            android:id="@+id/ctrlbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true">
+
+            <Button
+                android:id="@+id/bt_prev"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/y81"
+                android:layout_weight="1"
+                android:background="@drawable/fiat_prev_bg" />
+
+            <Button
+                android:id="@+id/bt_play"
+               android:layout_width="0dp"
+                android:layout_height="@dimen/y81"
+                android:layout_weight="1"
+                android:background="@drawable/fiat_playpause_bg" />
+
+            <Button
+                android:id="@+id/bt_next"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/y81"
+                android:layout_weight="1"
+                android:background="@drawable/fiat_next_bg" />
+
+            <Button
+                android:id="@+id/bt_eq"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/y81"
+                android:layout_weight="1"
+                android:background="@drawable/fiat_eq_bg" />
+        </LinearLayout>
+    </RelativeLayout>
+
+</RelativeLayout>

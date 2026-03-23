@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/hondajiedehistoryoilpage"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+     android:background="@drawable/kmrodbbg" >
+
+ 	<FrameLayout
+ 	    android:id="@+id/hondajiedehistoryoilbackground"
+ 	    android:layout_width="wrap_content"
+ 	    android:layout_height="wrap_content"
+ 	    android:layout_alignParentLeft="true"
+ 	    android:layout_alignParentTop="true"
+ 	    android:layout_marginBottom="@dimen/y20"
+ 	    android:layout_marginLeft="@dimen/x40"
+ 	    android:layout_marginRight="@dimen/x40"
+ 	    android:layout_marginTop="@dimen/y20">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" >
+
+            <TextView
+                android:id="@+id/firsttimetext"
+                android:layout_width="@dimen/x150"
+                android:layout_height="wrap_content"
+                android:layout_alignParentLeft="true"
+                android:layout_alignParentTop="true"
+                android:layout_marginBottom="@dimen/y40"
+                android:layout_marginLeft="@dimen/x50"
+                android:layout_marginRight="@dimen/x40"
+                android:layout_marginTop="@dimen/y130"
+                android:text="@string/firsttime"
+                android:textSize="@dimen/x20" />
+
+            <ProgressBar
+                android:id="@+id/firsttimebar"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="@dimen/x350"
+                android:layout_height="@dimen/y30"
+                android:layout_alignBottom="@id/firsttimetext"
+                android:layout_alignLeft="@id/firsttimetext"
+                android:layout_marginEnd="@dimen/x20"
+                android:layout_marginLeft="@dimen/x150"
+                android:background="@drawable/hondaprogressbackgrund"
+                android:max="6553"
+                android:progress="1000"
+                android:progressDrawable="@drawable/hondaoilprogress" />
+
+            <TextView
+                android:id="@+id/secondtimetext"
+                android:layout_width="@dimen/x150"
+                android:layout_height="wrap_content"
+                android:layout_alignLeft="@+id/firsttimetext"
+                android:layout_below="@+id/firsttimetext"
+                android:layout_marginBottom="@dimen/y40"
+                android:layout_marginLeft="0dp"
+                android:layout_marginTop="0dp"
+                android:text="@string/secondtime"
+                android:textSize="@dimen/x20" />
+
+            <ProgressBar
+                android:id="@+id/secondtimebar"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="@dimen/x350"
+                android:layout_height="@dimen/y30"
+                android:layout_alignBottom="@+id/secondtimetext"
+                android:layout_alignLeft="@+id/firsttimebar"
+                android:layout_marginEnd="@dimen/x20"
+                android:background="@drawable/hondaprogressbackgrund"
+                android:max="6553"
+                android:progress="1000"
+                android:progressDrawable="@drawable/hondaoilprogress" />
+
+            <TextView
+                android:id="@+id/oil2unittext"
+                android:layout_width="@dimen/x100"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@id/secondtimebar"
+                android:layout_toEndOf="@id/secondtimebar"
+                android:textSize="@dimen/x20"
+                android:gravity="right"
+                android:text="@string/L100km" />
+
+            <TextView
+                android:id="@+id/thirdtimetext"
+                android:layout_width="@dimen/x150"
+                android:layout_height="wrap_content"
+                android:layout_alignLeft="@+id/firsttimetext"
+                android:layout_below="@+id/secondtimetext"
+                android:layout_marginBottom="@dimen/y40"
+                android:text="@string/thirdtime"
+                android:textSize="@dimen/x20" />
+
+            <ProgressBar
+                android:id="@+id/thirdtimebar"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="@dimen/x350"
+                android:layout_height="@dimen/y30"
+                android:layout_alignBottom="@+id/thirdtimetext"
+                android:layout_alignLeft="@+id/firsttimebar"
+                android:layout_marginEnd="@dimen/x20"
+                android:background="@drawable/hondaprogressbackgrund"
+                android:max="6553"
+                android:progress="3000"
+                android:progressDrawable="@drawable/hondaoilprogress" />
+
+            <Button
+                android:id="@+id/agoupdate"
+                android:layout_width="@dimen/x100"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_alignBottom="@+id/curinfo"
+                android:layout_alignLeft="@+id/curinfo"
+                android:layout_alignTop="@+id/curinfo"
+                android:layout_centerVertical="false"
+                android:layout_marginLeft="@dimen/x400"
+                android:layout_toEndOf="@+id/curinfo"
+                android:background="@drawable/canoilbtnselector"
+                android:text="@string/update"
+                android:textColor="@color/main_menu_txt_color"
+                android:textSize="@dimen/btn_medium_text" />
+
+            <Button
+                android:id="@+id/agoclear"
+                android:layout_width="@dimen/x100"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_alignBottom="@+id/curinfo"
+                android:layout_marginLeft="@dimen/x800"
+                android:layout_marginTop="0dp"
+                android:background="@drawable/canoilbtnselctoeex"
+                android:text="@string/xl_clear"
+                android:textColor="@color/main_menu_txt_color"
+                android:textSize="@dimen/btn_medium_text" />
+
+            <Button
+                android:id="@+id/curinfo"
+                android:layout_width="@dimen/x200"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginLeft="@dimen/x80"
+                android:layout_marginTop="@dimen/y400"
+                android:background="@drawable/canoilbtnselector"
+                android:text="@string/curinfo"
+                android:textColor="@color/main_menu_txt_color"
+                android:textSize="@dimen/btn_medium_text" />
+
+            <Button
+                android:id="@+id/btnTrip"
+                android:layout_width="@dimen/x120"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_toEndOf="@id/curinfo"
+                android:layout_marginStart="@dimen/x25"
+                android:layout_marginTop="@dimen/y400"
+                android:background="@drawable/canoilbtnselector"
+                android:text="@string/TRIPA"
+                android:textColor="@color/main_menu_txt_color"
+                android:textSize="@dimen/btn_medium_text" />
+
+            <TextView
+                android:id="@+id/oil1unittext"
+                android:layout_width="@dimen/x100"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@id/firsttimebar"
+                android:layout_toEndOf="@id/firsttimebar"
+                android:gravity="right"
+                android:textSize="@dimen/x20"
+                android:text="@string/L100km" />
+
+            <TextView
+                android:id="@+id/text_trip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_above="@+id/firsttimebar"
+                android:layout_alignBottom="@+id/firsttimetext"
+                android:layout_marginLeft="@dimen/x50"
+                android:layout_marginBottom="@dimen/y60"
+                android:text="@string/TRIPA"
+                android:textSize="@dimen/x30" />
+
+            <TextView
+                android:id="@+id/fltemp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_above="@+id/firsttimebar"
+                android:layout_alignRight="@+id/firsttimebar"
+                android:layout_marginRight="@dimen/x130"
+                android:layout_marginBottom="@dimen/y30"
+                android:text="@string/oil"
+                android:textSize="@dimen/x30" />
+
+            <TextView
+                android:id="@+id/flpa"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@id/fltemp"
+                android:layout_marginLeft="@dimen/x200"
+                android:layout_toEndOf="@id/fltemp"
+                android:text="@string/trip"
+                android:textSize="@dimen/x30" />
+
+            <TextView
+                android:id="@+id/trip1unittext"
+                android:layout_width="@dimen/x150"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@id/oil1unittext"
+                android:layout_alignParentRight="false"
+                android:textSize="@dimen/x20"
+                android:layout_toEndOf="@id/oil1unittext"
+                android:gravity="right"
+                android:text="@string/L100km" />
+
+            <TextView
+                android:id="@+id/trip2unittext"
+                android:layout_width="@dimen/x150"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@id/oil2unittext"
+                android:layout_toEndOf="@id/oil2unittext"
+                android:gravity="right"
+                android:textSize="@dimen/x20"
+                android:text="@string/L100km" />
+
+            <TextView
+                android:id="@+id/oil3unittext"
+                android:layout_width="@dimen/x100"
+                android:layout_height="wrap_content"
+                android:layout_alignBaseline="@+id/thirdtimetext"
+                android:layout_alignBottom="@+id/thirdtimetext"  
+                android:layout_marginLeft="@dimen/x570"
+                android:textSize="@dimen/x20"
+                android:gravity="right"
+                android:text="@string/L100km" />
+
+            <TextView
+                android:id="@+id/trip3unittext"
+                android:layout_width="@dimen/x150"
+                android:layout_height="wrap_content"
+                android:layout_alignBaseline="@+id/oil3unittext"
+                android:layout_alignBottom="@+id/oil3unittext"
+                android:layout_toRightOf="@+id/oil3unittext"
+                android:gravity="right"
+                android:textSize="@dimen/x20"
+                android:text="@string/L100km" />
+
+        </RelativeLayout>
+
+    </FrameLayout>
+
+</RelativeLayout>

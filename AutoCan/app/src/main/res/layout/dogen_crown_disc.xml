@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" 
+    android:orientation="vertical"
+    android:background="@drawable/bg">
+    
+    <LinearLayout 
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/y60"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/y10">
+        <Button 
+             android:id="@+id/dogen_rpt"
+             android:layout_width="@dimen/x118"
+             android:layout_height="@dimen/y74"
+             android:text="@string/dogen_crown_rpt"
+             android:textColor="@color/white"
+             android:background="@drawable/air_btn_bg"
+             android:textSize="@dimen/x25"/>
+        
+        <Button 
+             android:id="@+id/dogen_rand"
+             android:layout_width="@dimen/x118"
+             android:layout_height="@dimen/y74"
+             android:text="@string/dogen_crown_rand"
+             android:textColor="@color/white"
+             android:background="@drawable/air_btn_bg"
+             android:textSize="@dimen/x25"
+             android:layout_marginLeft="@dimen/x30"/>
+        
+        <Button 
+             android:id="@+id/dogen_scan"
+             android:layout_width="@dimen/x118"
+             android:layout_height="@dimen/y74"
+             android:text="@string/dogen_crown_scan"
+             android:textColor="@color/white"
+             android:background="@drawable/air_btn_bg"
+             android:textSize="@dimen/x25"
+             android:layout_marginLeft="@dimen/x30"/>
+        
+        <Button 
+             android:id="@+id/dogen_disc_rpt"
+             android:layout_width="@dimen/x140"
+             android:layout_height="@dimen/y74"
+             android:text="@string/dogen_crown_disc_rpt"
+             android:textColor="@color/white"
+             android:background="@drawable/air_btn_bg"
+             android:textSize="@dimen/x25"
+             android:layout_marginLeft="@dimen/x30"/>
+        
+        <Button 
+             android:id="@+id/dogen_disc_rand"
+             android:layout_width="@dimen/x160"
+             android:layout_height="@dimen/y74"
+             android:text="@string/dogen_crown_disc_rand"
+             android:textColor="@color/white"
+             android:background="@drawable/air_btn_bg"
+             android:textSize="@dimen/x25"
+             android:layout_marginLeft="@dimen/x30"/>
+
+    </LinearLayout>
+
+    <LinearLayout 
+      android:layout_width="@dimen/x420"
+        android:layout_height="wrap_content"
+      	 android:layout_marginTop="@dimen/y20"
+      	 android:layout_marginLeft="@dimen/x50">
+        <TextView
+            android:layout_width="@dimen/x150"
+            android:layout_height="wrap_content"
+            android:text="@string/disk_1"
+            android:textSize="@dimen/x25"
+            android:textColor="@drawable/toyota_white_text"/>
+        
+        <TextView
+            android:id="@+id/dogen_disk1_state"
+            android:layout_width="@dimen/x100"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/x25"
+            android:textColor="@drawable/toyota_white_text"/>
+    </LinearLayout>
+    
+    <LinearLayout 
+      android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+      	 android:layout_marginTop="@dimen/y20"
+      	 android:layout_marginLeft="@dimen/x50">
+        <TextView
+            android:layout_width="@dimen/x150"
+            android:layout_height="wrap_content"
+            android:text="@string/disk_2"
+            android:textSize="@dimen/x25"
+            android:textColor="@drawable/toyota_white_text"/>
+        
+        <TextView
+            android:id="@+id/dogen_disk2_state"
+            android:layout_width="@dimen/x100"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/x25"
+            android:textColor="@drawable/toyota_white_text"/>
+        
+        <TextView
+            android:layout_width="@dimen/x150"
+            android:layout_height="wrap_content"
+            android:text="@string/dogen_crown_cd_num"
+            android:textSize="@dimen/x25"
+            android:textColor="@drawable/toyota_white_text"
+            android:layout_marginLeft="@dimen/x200"/>
+        <TextView
+            android:id="@+id/dogen_cd_num"
+            android:layout_width="@dimen/x100"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/x25"
+            android:textColor="@drawable/toyota_white_text"/>
+        
+    </LinearLayout>
+    
+    <LinearLayout 
+      android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+      	 android:layout_marginTop="@dimen/y20"
+      	 android:layout_marginLeft="@dimen/x50">
+        <TextView
+            android:layout_width="@dimen/x150"
+            android:layout_height="wrap_content"
+            android:text="@string/disk_3"
+            android:textSize="@dimen/x25"
+            android:textColor="@drawable/toyota_white_text"/>
+        
+        <TextView
+            android:id="@+id/dogen_disk3_state"
+            android:layout_width="@dimen/x100"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/x25"
+            android:textColor="@drawable/toyota_white_text"/>
+        
+        <TextView
+            android:layout_width="@dimen/x150"
+            android:layout_height="wrap_content"
+            android:text="@string/bnr_mazda_current_total_song"
+            android:textSize="@dimen/x25"
+            android:textColor="@drawable/toyota_white_text"
+            android:layout_marginLeft="@dimen/x200"/>
+        <TextView
+            android:id="@+id/dogen_cur_num"
+            android:layout_width="@dimen/x100"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/x25"
+            android:textColor="@drawable/toyota_white_text"/>
+    </LinearLayout>
+    
+    <LinearLayout 
+      android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+      	 android:layout_marginTop="@dimen/y20"
+      	 android:layout_marginLeft="@dimen/x50">
+        <TextView
+            android:layout_width="@dimen/x150"
+            android:layout_height="wrap_content"
+            android:text="@string/disk_4"
+            android:textSize="@dimen/x25"
+            android:textColor="@drawable/toyota_white_text"/>
+        
+        <TextView
+            android:id="@+id/dogen_disk4_state"
+            android:layout_width="@dimen/x100"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/x25"
+            android:textColor="@drawable/toyota_white_text"/>
+        
+        <TextView
+            android:layout_width="@dimen/x150"
+            android:layout_height="wrap_content"
+            android:text="@string/dogen_crown_minute"
+            android:textSize="@dimen/x25"
+            android:textColor="@drawable/toyota_white_text"
+            android:layout_marginLeft="@dimen/x200"/>
+        <TextView
+            android:id="@+id/dogen_minute"
+            android:layout_width="@dimen/x100"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/x25"
+            android:textColor="@drawable/toyota_white_text"/>
+    </LinearLayout>
+    
+    <LinearLayout 
+      android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+      	 android:layout_marginTop="@dimen/y20"
+      	 android:layout_marginLeft="@dimen/x50">
+        <TextView
+            android:layout_width="@dimen/x150"
+            android:layout_height="wrap_content"
+            android:text="@string/disk_5"
+            android:textSize="@dimen/x25"
+            android:textColor="@drawable/toyota_white_text"/>
+        
+        <TextView
+            android:id="@+id/dogen_disk5_state"
+            android:layout_width="@dimen/x100"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/x25"
+            android:textColor="@drawable/toyota_white_text"/>
+        
+        <TextView
+            android:layout_width="@dimen/x150"
+            android:layout_height="wrap_content"
+            android:text="@string/dogen_crown_second"
+            android:textSize="@dimen/x25"
+            android:textColor="@drawable/toyota_white_text"
+            android:layout_marginLeft="@dimen/x200"/>
+        <TextView
+            android:id="@+id/dogen_second"
+            android:layout_width="@dimen/x100"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/x25"
+            android:textColor="@drawable/toyota_white_text"/>
+    </LinearLayout>
+    
+    <LinearLayout 
+      android:layout_width="@dimen/x420"
+        android:layout_height="wrap_content"
+      	 android:layout_marginTop="@dimen/y20"
+      	 android:layout_marginLeft="@dimen/x50">
+        <TextView
+            android:layout_width="@dimen/x150"
+            android:layout_height="wrap_content"
+            android:text="@string/disk_6"
+            android:textSize="@dimen/x25"
+            android:textColor="@drawable/toyota_white_text"/>
+        
+        <TextView
+            android:id="@+id/dogen_disk6_state"
+            android:layout_width="@dimen/x100"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/x25"
+            android:textColor="@drawable/toyota_white_text"/>
+    </LinearLayout>
+    
+</LinearLayout>

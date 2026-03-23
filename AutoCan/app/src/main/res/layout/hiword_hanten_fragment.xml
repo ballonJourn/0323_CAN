@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" >
+    
+    <RelativeLayout 
+        android:id="@+id/car_rel"
+        android:layout_width="@dimen/x400"
+        android:layout_height="@dimen/y400"
+        android:layout_centerInParent="true">
+        
+      
+    
+	    <TextView 
+	        android:id="@+id/car"
+	        android:layout_width="@dimen/x190"
+	        android:layout_height="@dimen/y380"
+	        android:layout_centerInParent="true"
+	        android:background="@drawable/carbody"
+	        />
+	    
+	      <TextView android:id="@+id/lfstate"
+            android:layout_width="@dimen/x40"
+            android:layout_height="@dimen/y60"
+            android:layout_toLeftOf="@id/car"
+            android:layout_marginTop="@dimen/y80"
+            android:layout_marginRight="@dimen/x30"
+            android:background="@color/green"
+            />
+	    
+	     <TextView android:id="@+id/lbstate"
+            android:layout_width="@dimen/x40"
+            android:layout_height="@dimen/y60"
+            android:layout_toLeftOf="@id/car"
+            android:layout_marginTop="@dimen/y250"
+            android:layout_marginRight="@dimen/x30"
+            android:background="@color/green"
+            />
+	     
+	       <TextView android:id="@+id/rfstate"
+            android:layout_width="@dimen/x40"
+            android:layout_height="@dimen/y60"
+            android:layout_toRightOf="@id/car"
+            android:layout_marginTop="@dimen/y80"
+            android:layout_marginLeft="@dimen/x30"
+            android:background="@color/green"
+            />
+	    
+	      <TextView android:id="@+id/rbstate"
+            android:layout_width="@dimen/x40"
+            android:layout_height="@dimen/y60"
+            android:layout_toRightOf="@id/car"
+            android:layout_marginTop="@dimen/y250"
+            android:layout_marginLeft="@dimen/x30"
+            android:background="@color/green"
+            />
+    </RelativeLayout>
+    
+    <LinearLayout 
+        android:layout_width="@dimen/x180"
+        android:layout_height="@dimen/y150"
+        android:orientation="vertical"
+        android:layout_toLeftOf="@id/car_rel"
+        android:layout_alignTop="@id/car_rel"
+        android:background="@drawable/ford_msg_bk">
+        <TextView android:id="@+id/lfpresure"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:textSize="@dimen/x25"
+            android:layout_weight="1"
+            android:layout_marginTop="@dimen/y15"
+            android:layout_gravity="center_horizontal"
+            android:textColor="@color/white"/>
+         <TextView android:id="@+id/lftemp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:textSize="@dimen/x25"
+             android:layout_weight="1"
+             android:layout_gravity="center_horizontal"
+            android:textColor="@color/white"/>
+          <TextView android:id="@+id/lfsensor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:textSize="@dimen/x25"
+             android:layout_weight="1"
+             android:layout_gravity="center_horizontal"
+            android:textColor="@color/white"/>
+        </LinearLayout>
+        
+     <LinearLayout 
+        android:layout_width="@dimen/x180"
+        android:layout_height="@dimen/y150"
+        android:orientation="vertical"
+        android:layout_toLeftOf="@id/car_rel"
+        android:layout_alignBottom="@id/car_rel"
+        android:background="@drawable/ford_msg_bk">
+        <TextView android:id="@+id/lbpresure"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:textSize="@dimen/x25"
+            android:layout_weight="1"
+            android:layout_marginTop="@dimen/y15"
+            android:layout_gravity="center_horizontal"
+            android:textColor="@color/white"/>
+         <TextView android:id="@+id/lbtemp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:textSize="@dimen/x25"
+             android:layout_weight="1"
+             android:layout_gravity="center_horizontal"
+            android:textColor="@color/white"/>
+          <TextView android:id="@+id/lbsensor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:textSize="@dimen/x25"
+             android:layout_weight="1"
+             android:layout_gravity="center_horizontal"
+            android:textColor="@color/white"/>
+        </LinearLayout>
+        
+     
+      <LinearLayout 
+        android:layout_width="@dimen/x180"
+        android:layout_height="@dimen/y150"
+        android:orientation="vertical"
+        android:layout_toRightOf="@id/car_rel"
+        android:layout_alignTop="@id/car_rel"
+        android:background="@drawable/ford_msg_bk">
+        <TextView android:id="@+id/rfpresure"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:textSize="@dimen/x25"
+            android:layout_weight="1"
+            android:layout_marginTop="@dimen/y15"
+            android:layout_gravity="center_horizontal"
+            android:textColor="@color/white"/>
+         <TextView android:id="@+id/rftemp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:textSize="@dimen/x25"
+             android:layout_weight="1"
+             android:layout_gravity="center_horizontal"
+            android:textColor="@color/white"/>
+          <TextView android:id="@+id/rfsensor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:textSize="@dimen/x25"
+             android:layout_weight="1"
+             android:layout_gravity="center_horizontal"
+            android:textColor="@color/white"/>
+        </LinearLayout>
+        
+     <LinearLayout 
+        android:layout_width="@dimen/x180"
+        android:layout_height="@dimen/y150"
+        android:orientation="vertical"
+        android:layout_toRightOf="@id/car_rel"
+        android:layout_alignBottom="@id/car_rel"
+        android:background="@drawable/ford_msg_bk">
+        <TextView android:id="@+id/rbpresure"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:textSize="@dimen/x25"
+            android:layout_weight="1"
+            android:layout_marginTop="@dimen/y15"
+            android:layout_gravity="center_horizontal"
+            android:textColor="@color/white"/>
+         <TextView android:id="@+id/rbtemp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:textSize="@dimen/x25"
+             android:layout_weight="1"
+             android:layout_gravity="center_horizontal"
+            android:textColor="@color/white"/>
+          <TextView android:id="@+id/rbsensor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:textSize="@dimen/x25"
+             android:layout_weight="1"
+             android:layout_gravity="center_horizontal"
+            android:textColor="@color/white"/>
+        </LinearLayout>
+    
+
+</RelativeLayout>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/hondajiedeoilpage"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="0dp"
+    android:layout_marginLeft="0dp"
+    android:layout_marginRight="0dp"
+    android:layout_marginTop="0dp"
+    android:gravity="top" >
+
+    <TextView
+        android:id="@+id/LeftMileTitle"
+        android:layout_width="@dimen/x150"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_centerVertical="true"
+        android:layout_margin="20dp"
+        android:text="@string/lefttrip"
+        android:textSize="@dimen/x30" />
+
+    <TextView
+        android:id="@+id/LeftMile"
+        android:layout_width="@dimen/x150"
+        android:layout_height="wrap_content"
+		android:layout_alignParentTop="true"
+        android:layout_toRightOf="@id/LeftMileTitle"
+        android:layout_alignBottom="@id/LeftMileTitle"
+        android:layout_marginTop="@dimen/y20"
+        android:textSize="@dimen/x25"
+        android:text="@string/km" />
+
+    <TextView
+        android:id="@+id/SumMileTitle"
+        android:layout_width="@dimen/x150"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_below="@id/LeftMileTitle"
+        android:layout_margin="20dp"
+        android:text="@string/mileage"
+        android:textSize="@dimen/x30" />
+
+    <TextView
+        android:id="@+id/SumMile"
+        android:layout_width="@dimen/x150"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/LeftMile"
+        android:layout_alignLeft="@+id/LeftMile"
+        android:layout_alignBottom="@id/SumMileTitle"
+        android:layout_marginTop="@dimen/y50"
+        android:textSize="@dimen/x25"
+        android:text="@string/km" />
+
+</RelativeLayout>

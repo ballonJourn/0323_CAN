@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+    
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/b70_car_time"
+        android:layout_marginTop="@dimen/y40"
+        android:layout_marginLeft="@dimen/x30"
+        android:textSize="@dimen/x36"/>
+    
+    <LinearLayout 
+        android:layout_width = "match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/y40"
+        android:layout_marginLeft="@dimen/x30"
+        android:orientation="horizontal">
+        <TextView
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:text="@string/b70_set_hour"
+	        android:textSize="@dimen/x28"/>
+        <Button
+            android:id="@+id/btn_add_hour"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:layout_marginLeft="@dimen/x30"
+	        android:text="@string/b70_add"
+	        android:textSize="@dimen/x24"/>
+        
+        <Button
+            android:id="@+id/btn_dec_hour"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:layout_marginLeft="@dimen/x30"
+	        android:text="@string/b70_dec"
+	        android:textSize="@dimen/x24"/>
+    </LinearLayout>
+    
+    <LinearLayout 
+        android:layout_width = "match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/y40"
+        android:layout_marginLeft="@dimen/x30"
+        android:orientation="horizontal">
+        <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/b70_set_min"
+        android:textSize="@dimen/x28"/>
+        <Button
+            android:id="@+id/btn_add_min"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:layout_marginLeft="@dimen/x30"
+	        android:text="@string/b70_add"
+	        android:textSize="@dimen/x24"/>
+        <Button
+            android:id="@+id/btn_dec_min"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:layout_marginLeft="@dimen/x30"
+	        android:text="@string/b70_dec"
+	        android:textSize="@dimen/x24"/>
+    </LinearLayout>
+    
+	<LinearLayout 
+        android:layout_width = "match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/x40"
+        android:layout_marginLeft="@dimen/x30"
+        android:orientation="horizontal">
+        <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/b70_set_mode"
+        android:textSize="@dimen/x28"/>
+        <Button
+            android:id="@+id/btn_mode24"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:layout_marginLeft="@dimen/x30"
+	        android:text="@string/b70_mode_24"
+	        android:textSize="@dimen/x24"/>
+        <Button
+            android:id="@+id/btn_mode12"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:layout_marginLeft="@dimen/x30"
+	        android:text="@string/b70_mode_12"
+	        android:textSize="@dimen/x24"/>
+    </LinearLayout>
+    
+</LinearLayout>

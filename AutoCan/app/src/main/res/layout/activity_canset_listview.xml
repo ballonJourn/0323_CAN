@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/x1024"
+    android:layout_height="@dimen/y600"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:background="@drawable/bg">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="@dimen/x600"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_app_update"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/y40"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/btn_update"
+            android:paddingLeft="@dimen/x5"
+            android:paddingRight="@dimen/x5"
+            android:paddingBottom="@dimen/y5"
+            android:text="@string/str_app_update"
+            android:textColor="@android:color/white"
+            android:textSize="@dimen/x20" />
+
+        <TextView
+            android:id="@+id/tv_app_version"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/x10"
+            android:layout_marginTop="@dimen/y15"
+            android:singleLine="true"
+            android:textColor="@android:color/white"
+            android:textSize="@dimen/x18" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/x10"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/canset_info"
+            android:textSize="@dimen/x23" />
+
+        <TextView
+            android:id="@+id/info"
+            android:layout_width="@dimen/x450"
+            android:layout_height="wrap_content"
+            android:maxLines="2"
+            android:textColor="@color/cartype_click_color"
+            android:textSize="@dimen/x23" />
+
+    </LinearLayout>
+
+    <ListView
+        android:id="@+id/listview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/y60" />
+
+    <ListView
+        android:id="@+id/listview_can_box"
+        android:layout_width="@dimen/x140"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/y60"
+        android:visibility="gone" />
+
+    <ListView
+        android:id="@+id/listview_car_type"
+        android:layout_width="@dimen/x160"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="@dimen/x160"
+        android:layout_marginTop="@dimen/y60"
+        android:visibility="gone" />
+
+    <ListView
+        android:id="@+id/listview_car_childType"
+        android:layout_width="@dimen/x160"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="@dimen/x320"
+        android:layout_marginTop="@dimen/y60"
+        android:visibility="gone" />
+
+    <ListView
+        android:id="@+id/listview_car_subtype"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="@dimen/x490"
+        android:layout_marginTop="@dimen/y60"
+        android:visibility="gone" />
+
+</RelativeLayout>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/x250"
+    android:layout_height="@dimen/y180"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/bg_turn_pop">
+
+        <android.support.constraint.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+           <ImageView
+               android:id="@+id/iv_turnLeft"
+               android:layout_width="@dimen/x180"
+               android:layout_height="@dimen/y120"
+               android:src="@drawable/turn_left_n"
+               android:scaleType="fitCenter"
+               app:layout_constraintTop_toTopOf="parent"
+               app:layout_constraintBottom_toBottomOf="parent"
+               app:layout_constraintStart_toStartOf="parent"
+               app:layout_constraintEnd_toStartOf="@+id/iv_turnRight" />
+
+            <ImageView
+                android:id="@+id/iv_turnRight"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y120"
+                android:src="@drawable/turn_right_n"
+                android:scaleType="fitCenter"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/iv_turnLeft"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+        </android.support.constraint.ConstraintLayout>
+</FrameLayout>

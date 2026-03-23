@@ -1,0 +1,4 @@
+include ':app'
+rootProject.name = "AutoCan_8257"
+include ':app-overlay'
+include ':app-language'

@@ -1,0 +1,103 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.hcn.autocan.overlay'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.hcn.autocan.overlay"
+        minSdk 27
+        targetSdk 30
+        versionCode 1
+        versionName "1.0." + new Date().format("yyyyMMddHHmmss")
+        vectorDrawables.useSupportLibrary = true
+    }
+
+    signingConfigs {
+        //调试时或者有单独更新APK时候使用，发版本集成到系统，不需要签名,由Android.mk签名
+        MT8163 {
+            keyAlias 'hcnrd'
+            keyPassword 'hcnrd123'
+            storeFile file('../signature/platform_8163.jks')
+            storePassword 'hcnrd123'
+        }
+        MT8321 {
+            keyAlias 'hcnrd'
+            keyPassword 'hcnrd123'
+            storeFile file('../signature/platform_8321.jks')
+            storePassword 'hcnrd123'
+        }
+        AC8257 {
+            keyAlias 'hcnrd'
+            keyPassword 'hcnrd123'
+            storeFile file('../signature/platform_8257.jks')
+            storePassword 'hcnrd123'
+        }
+        AC8227L {
+            keyAlias 'hcnrd'
+            keyPassword 'hcnrd123'
+            storeFile file('../signature/platform_8227.jks')
+            storePassword 'hcnrd123'
+        }
+        UIS8581 {
+            keyAlias 'hcnrd'
+            keyPassword 'hcnrd123'
+            storeFile file('../signature/platform_8581.jks')
+            storePassword 'hcnrd123'
+        }
+        SM6225 {
+            keyAlias 'hcnrd'
+            keyPassword 'hcnrd123'
+            storeFile file('../signature/platform_6225.jks')
+            storePassword 'hcnrd123'
+        }
+        RK3326 {
+            keyAlias 'hcnrd'
+            keyPassword 'hcnrd123'
+            storeFile file('../signature/platform_rk3326.jks')
+            storePassword 'hcnrd123'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.txt'
+            signingConfig signingConfigs.MT8163
+//            signingConfig signingConfigs.UIS8581
+//            signingConfig signingConfigs.AC8227L
+//            signingConfig signingConfigs.AC8257
+//            signingConfig signingConfigs.MT8321
+//              signingConfig signingConfigs.SM6225
+//            signingConfig signingConfigs.RK3326
+        }
+
+        debug {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.txt'
+            signingConfig signingConfigs.MT8163
+//            signingConfig signingConfigs.UIS8581
+//            signingConfig signingConfigs.AC8227L
+//            signingConfig signingConfigs.AC8257
+//            signingConfig signingConfigs.MT8321
+//              signingConfig signingConfigs.SM6225
+//            signingConfig signingConfigs.RK3326
+        }
+    }
+    android.applicationVariants.all {
+        variant ->
+            variant.outputs.all {
+                outputFileName = "autocan-overlay-lang.apk"
+            }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    implementation project(path: ':app-language')
+}

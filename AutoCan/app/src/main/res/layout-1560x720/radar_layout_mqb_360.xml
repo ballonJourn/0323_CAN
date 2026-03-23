@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+		android:layout_width="@dimen/x652"
+		android:layout_height="@dimen/y316"
+		android:layout_marginBottom="@dimen/x270"
+		>
+	<ImageView
+		android:id="@+id/radarbg"
+		android:layout_width="@dimen/x502"
+		android:layout_height="@dimen/y240"
+		android:layout_marginTop="@dimen/y30"
+		android:layout_marginLeft="@dimen/x84"
+		android:background="@drawable/bg_tiguan"
+		android:layout_alignParentRight="true"
+		android:layout_alignParentTop="true" />
+	<com.hcn.autocan.View.RadarView
+	         android:id="@+id/radarview1"
+	         android:layout_width="@dimen/x650"
+			 android:layout_height="@dimen/y316"
+				android:layout_marginLeft="@dimen/x20"
+			 android:layout_marginBottom="@dimen/y52"/>
+
+	<ImageButton
+			android:id="@+id/closeradar"
+			android:layout_width="@dimen/x50"
+			android:layout_height="@dimen/y50"
+			android:layout_marginLeft="@dimen/x530"
+			android:layout_marginTop="@dimen/y38"
+			android:visibility="gone"
+			android:background="@android:color/transparent"
+			android:src="@drawable/doorclose" />
+
+</FrameLayout>

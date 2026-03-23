@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/x350"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+        <RelativeLayout
+            android:layout_width="@dimen/x350"
+            android:layout_height="wrap_content"
+            android:background="@drawable/window_msg_bg">
+
+            <TextView
+                android:id="@+id/tv_warning"
+                android:layout_width="@dimen/x300"
+                android:layout_height="@dimen/x100"
+                android:layout_centerInParent="true"
+                android:gravity="center"
+                android:text="@string/raise_chery_5x_cabin_active_ventilation_tip"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:textSize="25sp"/>
+
+        </RelativeLayout>
+</FrameLayout>

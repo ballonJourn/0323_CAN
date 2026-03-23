@@ -1,0 +1,517 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/air_bg_cyan"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/air_layout_set_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/x15"
+        android:gravity="center_horizontal">
+
+        <GridLayout
+            android:id="@+id/ly_gridlayout_rear"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/y10"
+            android:layout_marginEnd="@dimen/x7"
+            android:columnCount="12">
+
+            <ImageButton
+                android:id="@+id/air_set_air_off_on_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:background="@drawable/btn_circle"
+                android:src="@drawable/air_power_on"/>
+
+            <ImageButton
+                android:id="@+id/air_set_air_lock_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:background="@drawable/btn_circle"
+                android:visibility="gone"
+                android:src="@drawable/rear_lock"/>
+
+            <ImageButton
+                android:id="@+id/air_set_dual_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:background="@drawable/btn_circle"
+                android:src="@drawable/raise_vvv_dual"/>
+
+            <ImageButton
+                android:id="@+id/air_set_auto_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:background="@drawable/btn_circle"
+                android:src="@drawable/air_auto"/>
+
+            <ImageButton
+                android:id="@+id/air_set_manual_status_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:background="@drawable/btn_circle"
+                android:visibility="gone"
+                android:src="@drawable/air_manual_off"/>
+
+            <ImageButton
+                android:id="@+id/air_set_ac_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:background="@drawable/btn_circle"
+                android:src="@drawable/air_ac"/>
+            <ImageButton
+                android:id="@+id/air_set_wind_palle_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:background="@drawable/btn_circle"
+                android:src="@drawable/raise_wind_horizontal"
+                />
+            <ImageButton
+                android:id="@+id/air_set_wind_up_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:background="@drawable/btn_circle"
+                android:src="@drawable/raise_wind_up"
+                />
+            <ImageButton
+                android:id="@+id/air_set_wind_down_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:background="@drawable/btn_circle"
+                android:src="@drawable/raise_wind_down"
+                />
+            <ImageButton
+                android:id="@+id/air_set_wind_pall_down_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:background="@drawable/btn_circle"
+                android:src="@drawable/raise_wind_horizontal_down"
+                />
+            <ImageButton
+                android:id="@+id/air_set_wind_up_down_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:background="@drawable/btn_circle"
+                android:src="@drawable/raise_wind_up_down"
+                />
+
+
+            <ImageButton
+                android:id="@+id/air_set_wind_right_palle_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:background="@drawable/btn_circle"
+                android:src="@drawable/raise_wind_right_horizontal"
+                android:visibility="gone"
+                />
+
+            <ImageButton
+                android:id="@+id/air_set_wind_right_up_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:background="@drawable/btn_circle"
+                android:src="@drawable/raise_wind_right_up"
+                android:visibility="gone"/>
+
+            <ImageButton
+                android:id="@+id/air_set_wind_right_down_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:background="@drawable/btn_circle"
+                android:src="@drawable/raise_wind_right_down"
+                android:visibility="gone"/>
+
+            <ImageButton
+                android:id="@+id/air_set_fornt_heat_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:background="@drawable/btn_circle"
+                android:src="@drawable/raise_vvv_fornt1"/>
+
+            <ImageButton
+                android:id="@+id/air_set_back_heat_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:background="@drawable/btn_circle"
+                android:src="@drawable/raise_vvv_rear1"
+                />
+            <ImageButton
+                android:id="@+id/air_set_mode_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:background="@drawable/btn_circle"
+                android:visibility="gone"
+                android:src="@drawable/raise_wind_horizontal"/>
+
+            <ImageButton
+                android:id="@+id/air_set_sync_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:visibility="gone"
+                android:background="@drawable/btn_circle"
+                android:src="@drawable/raise_sync"/>
+
+            <ImageButton
+                android:id="@+id/air_set_steer_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:visibility="gone"
+                android:background="@drawable/btn_circle"
+                android:src="@drawable/steeringwheelheating"/>
+
+            <ImageButton
+                android:id="@+id/air_set_left_heat_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:visibility="gone"
+                android:background="@drawable/btn_circle"
+                android:src="@drawable/raise_vvv_heat_left1"/>
+
+            <ImageButton
+                android:id="@+id/air_set_left_chair_wind_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:visibility="gone"
+                android:background="@drawable/btn_circle"
+                android:src="@drawable/aerationleft_null"/>
+            <ImageButton
+                android:id="@+id/air_set_cycle_btn_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:visibility="gone"
+                android:background="@drawable/btn_circle"
+                android:src="@drawable/raise_cycle_in"/>
+
+            <ImageButton
+                android:id="@+id/air_set_right_chair_wind_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:visibility="gone"
+                android:background="@drawable/btn_circle"
+                android:src="@drawable/aerationright_0"/>
+            <ImageButton
+                android:id="@+id/air_set_right_heat_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:visibility="gone"
+                android:background="@drawable/btn_circle"
+                android:src="@drawable/raise_vvv_heat_right1"
+                />
+            <ImageButton
+                android:id="@+id/air_set_wind_mode_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:visibility="gone"
+                android:background="@drawable/btn_circle"
+                android:src="@drawable/raise_wind_horizontal"
+                />
+
+            <ImageButton
+                android:id="@+id/air_set_cool_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:visibility="gone"
+                android:background="@drawable/btn_circle"
+                android:src="@drawable/air_cool" />
+
+            <ImageButton
+                android:id="@+id/air_set_ac_max_rear"
+                android:layout_width="@dimen/x55"
+                android:layout_height="@dimen/x55"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginTop="@dimen/y20"
+                android:visibility="gone"
+                android:background="@drawable/btn_circle"
+                android:src="@drawable/raise_wind_horizontal"
+                />
+
+        </GridLayout>
+    </LinearLayout>
+
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/y180">
+
+        <LinearLayout
+            android:layout_width="@dimen/x90"
+            android:layout_height="@dimen/y220"
+            android:layout_marginLeft="@dimen/x72"
+            android:layout_marginTop="@dimen/y30"
+            android:background="@drawable/temp_bg"
+            android:orientation="vertical">
+
+            <ImageButton
+                android:id="@+id/air_set_left_t_add_rear"
+                android:layout_width="@dimen/x72"
+                android:layout_height="@dimen/y60"
+                android:layout_gravity="center_horizontal"
+                android:background="#00000000"
+                android:src="@drawable/btn_temp_add_bg" />
+
+            <TextView
+                android:id="@+id/air_set_left_t_show_rear"
+                android:layout_width="@dimen/x80"
+                android:layout_height="@dimen/y84"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="@dimen/y8"
+                android:gravity="center"
+                android:textSize="@dimen/x28" />
+
+            <ImageButton
+                android:id="@+id/air_set_left_t_dec_rear"
+                android:layout_width="@dimen/x72"
+                android:layout_height="@dimen/y60"
+                android:layout_gravity="center_horizontal"
+                android:background="#00000000"
+                android:src="@drawable/btn_temp_dec_bg" />
+        </LinearLayout>
+
+
+        <Button
+            android:id="@+id/air_set_wind_mode_show_rear"
+            android:layout_width="@dimen/x350"
+            android:layout_height="@dimen/x200"
+            android:layout_marginLeft="@dimen/x317"
+            android:background="@drawable/ac_icon_mode_null" />
+
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="@dimen/x95"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:id="@+id/air_set_fun_layout_8_rear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:id="@+id/air_set_fan_view_rear"
+                    android:layout_width="@dimen/x150"
+                    android:layout_height="@dimen/y150"
+                    android:layout_marginLeft="@dimen/x15"
+                    android:layout_marginTop="@dimen/y30"
+                    android:layout_marginBottom="@dimen/y30"
+                    android:background="#00000000"
+                    android:src="@drawable/air_fan_0" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="@dimen/x90"
+            android:layout_height="@dimen/y220"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="@dimen/y30"
+            android:layout_marginRight="@dimen/x72"
+            android:background="@drawable/temp_bg"
+            android:orientation="vertical">
+
+            <ImageButton
+                android:id="@+id/air_set_right_t_add_rear"
+                android:layout_width="@dimen/x72"
+                android:layout_height="@dimen/y60"
+                android:layout_gravity="center_horizontal"
+                android:background="#00000000"
+                android:src="@drawable/btn_temp_add_bg" />
+
+            <TextView
+                android:id="@+id/air_set_right_t_show_rear"
+                android:layout_width="@dimen/x80"
+                android:layout_height="@dimen/y84"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="@dimen/y8"
+                android:gravity="center"
+                android:textSize="@dimen/x28" />
+
+            <ImageButton
+                android:id="@+id/air_set_right_t_dec_rear"
+                android:layout_width="@dimen/x72"
+                android:layout_height="@dimen/y60"
+                android:layout_gravity="center_horizontal"
+                android:background="#00000000"
+                android:src="@drawable/btn_temp_dec_bg" />
+        </LinearLayout>
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/x100"
+        android:layout_alignParentBottom="true"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="@dimen/y10">
+
+        <ImageButton
+            android:id="@+id/air_set_fan_dec_rear"
+            android:layout_width="@dimen/x84"
+            android:layout_height="@dimen/x84"
+            android:layout_gravity="bottom"
+            android:layout_marginLeft="@dimen/x20"
+            android:layout_marginTop="@dimen/y10"
+            android:layout_toLeftOf="@+id/progressBar1_rear"
+            android:background="#00000000"
+            android:src="@drawable/btn_fan_dec_bg" />
+
+
+        <ProgressBar
+            android:id="@+id/progressBar1_rear"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="@dimen/x276"
+            android:layout_height="@dimen/y51"
+            android:layout_centerInParent="true"
+            android:max="7"
+            android:progress="3"
+            android:progressDrawable="@drawable/windprogress" />
+
+        <ProgressBar
+            android:id="@+id/progressBar6_rear"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="@dimen/x273"
+            android:layout_height="@dimen/y51"
+            android:layout_centerInParent="true"
+            android:max="6"
+            android:progress="3"
+            android:progressDrawable="@drawable/windprogress6"
+            android:visibility="gone" />
+
+        <ProgressBar
+            android:id="@+id/progressBar8_rear"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="@dimen/x280"
+            android:layout_height="@dimen/y51"
+            android:layout_centerInParent="true"
+            android:max="8"
+            android:progress="8"
+            android:progressDrawable="@drawable/windprogress8"
+            android:visibility="gone" />
+
+        <ProgressBar
+            android:id="@+id/progressBar9_rear"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="@dimen/x276"
+            android:layout_height="@dimen/y51"
+            android:layout_centerInParent="true"
+            android:max="9"
+            android:progress="9"
+            android:progressDrawable="@drawable/windprogress9"
+            android:visibility="gone" />
+
+        <ProgressBar
+            android:id="@+id/progressBar12_rear"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="@dimen/x296"
+            android:layout_height="@dimen/y51"
+            android:layout_centerInParent="true"
+            android:max="12"
+            android:progress="12"
+            android:progressDrawable="@drawable/windprogress12"
+            android:visibility="gone" />
+
+        <ProgressBar
+            android:id="@+id/progressBar5_rear"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="@dimen/x276"
+            android:layout_height="@dimen/y51"
+            android:layout_centerInParent="true"
+            android:max="5"
+            android:progress="5"
+            android:progressDrawable="@drawable/windprogress5"
+            android:visibility="gone" />
+
+        <ProgressBar
+            android:id="@+id/progressBar4_rear"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="@dimen/x276"
+            android:layout_height="@dimen/y51"
+            android:layout_centerInParent="true"
+            android:max="4"
+            android:progress="4"
+            android:progressDrawable="@drawable/windprogress4"
+            android:visibility="gone" />
+
+        <ImageButton
+            android:id="@+id/air_set_fan_add_rear"
+            android:layout_width="@dimen/x84"
+            android:layout_height="@dimen/x84"
+            android:layout_gravity="bottom"
+            android:layout_marginLeft="@dimen/x15"
+            android:layout_marginTop="@dimen/y10"
+            android:layout_toRightOf="@id/progressBar1_rear"
+            android:background="#00000000"
+            android:src="@drawable/btn_fan_add_bg" />
+
+    </RelativeLayout>
+
+
+    <Button
+        android:id="@+id/air_set_front"
+        android:layout_width="@dimen/x42"
+        android:layout_height="@dimen/y86"
+        android:layout_alignParentLeft="true"
+        android:layout_marginTop="@dimen/y250"
+        android:background="@drawable/back_to_front" />
+</RelativeLayout>

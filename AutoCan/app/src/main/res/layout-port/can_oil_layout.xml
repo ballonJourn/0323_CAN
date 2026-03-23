@@ -1,0 +1,541 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/hondajiedeoilpage"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginLeft="0dp"
+    android:layout_marginTop="0dp"
+    android:layout_marginRight="0dp"
+    android:layout_marginBottom="0dp"
+    android:background="@drawable/kmrodbbg_port"
+    android:gravity="top">
+
+    <FrameLayout
+        android:id="@+id/oilBackGround"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginLeft="@dimen/x40"
+        android:layout_marginTop="@dimen/y20"
+        android:layout_marginRight="@dimen/x40"
+        android:layout_marginBottom="@dimen/y20"
+        >
+
+        <RelativeLayout
+            android:id="@+id/currentPageLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="@dimen/y60"
+            android:visibility="visible">
+
+            <ScrollView
+                android:id="@+id/currentScrollView"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/x600">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:id="@+id/instantLayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="@dimen/x50"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/instantOilTitle"
+                            android:layout_width="@dimen/x150"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.2"
+                            android:text="@string/instantoil"
+                            android:textSize="@dimen/x20" />
+
+                        <ProgressBar
+                            android:id="@+id/instantOilProBar"
+                            style="?android:attr/progressBarStyleHorizontal"
+                            android:layout_width="@dimen/x350"
+                            android:layout_height="@dimen/y30"
+                            android:layout_gravity="center_horizontal"
+                            android:layout_marginLeft="@dimen/x20"
+                            android:layout_weight="0.4"
+                            android:alpha="10"
+                            android:background="@drawable/hondaprogressbackgrund"
+                            android:max="21"
+                            android:progress="5"
+                            android:progressDrawable="@drawable/hondaoilprogress" />
+
+                        <TextView
+                            android:id="@+id/instantOilVaule"
+                            android:layout_width="@dimen/x150"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/x50"
+                            android:layout_weight="0.2"
+                            android:textSize="@dimen/x19" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/currentAveOillayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/instantLayout"
+                        android:layout_marginBottom="@dimen/x50"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/currentAverOilTitle"
+                            android:layout_width="@dimen/x150"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.2"
+                            android:text="@string/curaverageoil"
+                            android:textSize="@dimen/x20" />
+
+                        <ProgressBar
+                            android:id="@+id/currentOilProBar"
+                            style="?android:attr/progressBarStyleHorizontal"
+                            android:layout_width="@dimen/x350"
+                            android:layout_height="@dimen/y30"
+                            android:layout_marginLeft="@dimen/x20"
+                            android:layout_weight="0.4"
+                            android:background="@drawable/hondaprogressbackgrund"
+                            android:max="20"
+                            android:progress="5"
+                            android:progressDrawable="@drawable/hondaoilprogress" />
+
+                        <TextView
+                            android:id="@+id/currentAverOilValue"
+                            android:layout_width="@dimen/x150"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/x50"
+                            android:layout_weight="0.2"
+                            android:textSize="@dimen/x20" />
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:id="@+id/lastAveOillayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/currentAveOillayout"
+                        android:layout_marginBottom="@dimen/x50"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/lastAverOilTitle"
+                            android:layout_width="@dimen/x150"
+                            android:layout_height="27dp"
+                            android:layout_weight="0.2"
+                            android:text="@string/lastaverageoil"
+                            android:textSize="@dimen/x20" />
+
+                        <ProgressBar
+                            android:id="@+id/lastAverOilProBar"
+                            style="?android:attr/progressBarStyleHorizontal"
+                            android:layout_width="@dimen/x350"
+                            android:layout_height="@dimen/y30"
+                            android:layout_marginLeft="@dimen/x20"
+                            android:layout_weight="0.4"
+                            android:background="@drawable/hondaprogressbackgrund"
+                            android:max="20"
+                            android:progress="5"
+                            android:progressDrawable="@drawable/hondaoilprogress" />
+
+                        <TextView
+                            android:id="@+id/lastAverOilValue"
+                            android:layout_width="@dimen/x150"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/x50"
+                            android:layout_weight="0.2"
+                            android:textSize="@dimen/x20" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/averageOillayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/lastAveOillayout"
+                        android:layout_marginBottom="@dimen/x50"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/averageOilTitle"
+                            android:layout_width="@dimen/x150"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.2"
+                            android:text="@string/avrageoil"
+                            android:textSize="@dimen/x20" />
+
+                        <ProgressBar
+                            android:id="@+id/averageOilProBar"
+                            style="?android:attr/progressBarStyleHorizontal"
+                            android:layout_width="@dimen/x350"
+                            android:layout_height="@dimen/y30"
+                            android:layout_marginLeft="@dimen/x20"
+                            android:layout_weight="0.4"
+                            android:background="@drawable/hondaprogressbackgrund"
+                            android:max="20"
+                            android:progress="5"
+                            android:progressDrawable="@drawable/hondaoilprogress" />
+
+                        <TextView
+                            android:id="@+id/averageOilValue"
+                            android:layout_width="@dimen/x150"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/x50"
+                            android:layout_weight="0.2"
+                            android:textSize="@dimen/x20" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/driveDistancelayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/averageOillayout"
+                        android:layout_marginBottom="@dimen/x50"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/driveDistanceTitle"
+                            android:layout_width="@dimen/x150"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/lefttrip"
+                            android:textSize="@dimen/x25" />
+
+                        <TextView
+                            android:id="@+id/driveDistanceValue"
+                            android:layout_width="@dimen/x150"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/km"
+                            android:textSize="@dimen/x19" />
+
+                        <TextView
+                            android:id="@+id/tripATitle"
+                            android:layout_width="@dimen/x150"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/TRIPA"
+                            android:textSize="@dimen/x25" />
+
+                        <TextView
+                            android:id="@+id/tripAValue"
+                            android:layout_width="@dimen/x150"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/km"
+                            android:textSize="@dimen/x19" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/averageSpeedlayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/driveDistancelayout"
+                        android:layout_marginBottom="@dimen/x50"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:visibility="gone">
+
+                        <TextView
+                            android:id="@+id/averageSpeedTitle"
+                            android:layout_width="@dimen/x150"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/HWN_AverageSpeed"
+                            android:textSize="@dimen/x25" />
+
+                        <TextView
+                            android:id="@+id/averageSpeedValue"
+                            android:layout_width="@dimen/x150"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/km"
+                            android:textSize="@dimen/x19" />
+
+                        <TextView
+                            android:id="@+id/timeTitle"
+                            android:layout_width="@dimen/x150"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/str_by_time"
+                            android:textSize="@dimen/x25" />
+
+                        <TextView
+                            android:id="@+id/timeTitleValue"
+                            android:layout_width="@dimen/x150"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/hw_mzd_conset_hour"
+                            android:textSize="@dimen/x19" />
+
+                    </LinearLayout>
+                </LinearLayout>
+            </ScrollView>
+
+            <Button
+                android:id="@+id/historyBtn"
+                android:layout_width="@dimen/x200"
+                android:layout_height="@dimen/y74"
+                android:layout_below="@id/currentScrollView"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/canoilbtnselector"
+                android:gravity="center"
+                android:text="@string/historyinfo"
+                android:textColor="@color/main_menu_txt_color"
+                android:textSize="@dimen/x30" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/historyPageLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/y60"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/fltemp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:gravity="center"
+                android:text="@string/oil"
+                android:textSize="@dimen/x30" />
+
+            <TextView
+                android:id="@+id/flpa"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentRight="true"
+                android:layout_marginRight="@dimen/y10"
+                android:layout_marginBottom="@dimen/y30"
+                android:gravity="center"
+                android:text="@string/trip"
+                android:textSize="@dimen/x30" />
+
+            <ScrollView
+                android:id="@+id/historyScrollView"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/x560"
+                android:layout_below="@id/flpa">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:id="@+id/historyLayout1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/flpa"
+                        android:layout_marginBottom="@dimen/x50"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/historyTitle1"
+                            android:layout_width="@dimen/x150"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.2"
+                            android:text="@string/honda_HistoryOil1"
+                            android:textSize="@dimen/x20" />
+
+                        <ProgressBar
+                            android:id="@+id/historyProBar1"
+                            style="?android:attr/progressBarStyleHorizontal"
+                            android:layout_width="@dimen/x350"
+                            android:layout_height="@dimen/y30"
+                            android:layout_marginLeft="@dimen/x20"
+                            android:layout_weight="0.4"
+                            android:background="@drawable/hondaprogressbackgrund"
+                            android:max="6553"
+                            android:progress="1000"
+                            android:progressDrawable="@drawable/hondaoilprogress" />
+
+                        <TextView
+                            android:id="@+id/historyOilValue1"
+                            android:layout_width="@dimen/x100"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.2"
+                            android:gravity="right"
+                            android:textSize="@dimen/x19" />
+
+                        <TextView
+                            android:id="@+id/historyDistance1"
+                            android:layout_width="@dimen/x100"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.2"
+                            android:gravity="right"
+                            android:textSize="@dimen/x19" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/historyLayout2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/historyLayout1"
+                        android:layout_marginBottom="@dimen/x50"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/historyTitle2"
+                            android:layout_width="@dimen/x150"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.2"
+                            android:text="@string/honda_HistoryOil2"
+                            android:textSize="@dimen/x20" />
+
+                        <ProgressBar
+                            android:id="@+id/historyProBar2"
+                            style="?android:attr/progressBarStyleHorizontal"
+                            android:layout_width="@dimen/x350"
+                            android:layout_height="@dimen/y30"
+                            android:layout_marginLeft="@dimen/x20"
+                            android:layout_weight="0.4"
+                            android:background="@drawable/hondaprogressbackgrund"
+                            android:max="6553"
+                            android:progress="1000"
+                            android:progressDrawable="@drawable/hondaoilprogress" />
+
+                        <TextView
+                            android:id="@+id/historyOilValue2"
+                            android:layout_width="@dimen/x100"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.2"
+                            android:gravity="right"
+                            android:textSize="@dimen/x19" />
+
+                        <TextView
+                            android:id="@+id/historyDistance2"
+                            android:layout_width="@dimen/x100"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.2"
+                            android:gravity="right"
+                            android:textSize="@dimen/x19" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/historyLayout3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/historyLayout2"
+                        android:layout_marginBottom="@dimen/x50"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/historyTitle3"
+                            android:layout_width="@dimen/x150"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.2"
+                            android:text="@string/honda_HistoryOil3"
+                            android:textSize="@dimen/x20" />
+
+                        <ProgressBar
+                            android:id="@+id/historyProBar3"
+                            style="?android:attr/progressBarStyleHorizontal"
+                            android:layout_width="@dimen/x350"
+                            android:layout_height="@dimen/y30"
+                            android:layout_marginLeft="@dimen/x20"
+                            android:layout_weight="0.4"
+                            android:background="@drawable/hondaprogressbackgrund"
+                            android:max="6553"
+                            android:progress="1000"
+                            android:progressDrawable="@drawable/hondaoilprogress" />
+
+                        <TextView
+                            android:id="@+id/historyOilValue3"
+                            android:layout_width="@dimen/x100"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.2"
+                            android:gravity="right"
+                            android:textSize="@dimen/x19" />
+
+                        <TextView
+                            android:id="@+id/historyDistance3"
+                            android:layout_width="@dimen/x100"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.2"
+                            android:gravity="right"
+                            android:textSize="@dimen/x19" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/historyLayout4"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/historyLayout3"
+                        android:layout_marginBottom="@dimen/x50"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:visibility="gone">
+
+                        <TextView
+                            android:id="@+id/historyTitle4"
+                            android:layout_width="@dimen/x150"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.2"
+                            android:text="@string/honda_HistoryOil3"
+                            android:textSize="@dimen/x20" />
+
+                        <ProgressBar
+                            android:id="@+id/historyProBar4"
+                            style="?android:attr/progressBarStyleHorizontal"
+                            android:layout_width="@dimen/x350"
+                            android:layout_height="@dimen/y30"
+                            android:layout_marginLeft="@dimen/x20"
+                            android:layout_weight="0.4"
+                            android:background="@drawable/hondaprogressbackgrund"
+                            android:max="6553"
+                            android:progress="1000"
+                            android:progressDrawable="@drawable/hondaoilprogress" />
+
+                        <TextView
+                            android:id="@+id/historyOilValue4"
+                            android:layout_width="@dimen/x120"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.2"
+                            android:gravity="right"
+                            android:textSize="@dimen/x19" />
+
+                        <TextView
+                            android:id="@+id/historyDistance4"
+                            android:layout_width="@dimen/x120"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.2"
+                            android:gravity="right"
+                            android:textSize="@dimen/x19" />
+                    </LinearLayout>
+
+                </LinearLayout>
+            </ScrollView>
+
+            <Button
+                android:id="@+id/curCanInfo"
+                android:layout_width="@dimen/x200"
+                android:layout_height="@dimen/y74"
+                android:layout_below="@id/historyScrollView"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/canoilbtnselector"
+                android:gravity="center"
+                android:text="@string/curinfo"
+                android:textColor="@color/main_menu_txt_color"
+                android:textSize="@dimen/x30" />
+
+        </RelativeLayout>
+    </FrameLayout>
+</RelativeLayout>

@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/CanCDPage"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg"
+    android:orientation="vertical" >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:orientation="horizontal" >
+
+        <Button
+            android:id="@+id/power"
+            android:layout_width="240dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="50dp"
+            android:background="@drawable/air_btn_bg"
+            android:text="@string/screen_power"
+            android:textColor="@color/white"
+            android:textSize="25sp" />
+
+        <Button
+            android:id="@+id/lock"
+            android:layout_width="240dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="50dp"
+            android:background="@drawable/air_btn_bg"
+            android:text="@string/screen_lock"
+            android:textColor="@color/white"
+            android:textSize="25sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="100dp"
+        android:layout_marginTop="50dp" >
+
+        <TextView
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:text="@string/screen_status"
+            android:textColor="@drawable/toyota_white_text"
+            android:textSize="25sp" />
+
+        <TextView
+            android:id="@+id/screen_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="100dp"
+            android:textColor="@drawable/toyota_white_text"
+            android:textSize="25sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="100dp"
+        android:layout_marginTop="50dp"
+        android:orientation="horizontal" >
+
+        <TextView
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:text="@string/screen_media_status"
+            android:textColor="@drawable/toyota_white_text"
+            android:textSize="25sp" />
+
+        <TextView
+            android:id="@+id/screen_media_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="100dp"
+            android:textColor="@drawable/toyota_white_text"
+            android:textSize="25sp" />
+    </LinearLayout>
+
+    <HorizontalScrollView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fadeScrollbars="false"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="@dimen/y34"
+        android:layout_marginLeft="@dimen/x50">
+        <LinearLayout
+            android:id="@+id/lin1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/stop"
+                android:layout_width="@dimen/x204"
+                android:layout_height="@dimen/y74"
+                android:textSize="@dimen/x28"
+                android:gravity="center"
+                android:textColor="@color/white"
+                android:background="@drawable/air_btn_black_bg"
+                android:text="@string/stop" />
+
+            <Button
+                android:id="@+id/play_pause"
+                android:layout_width="@dimen/x204"
+                android:layout_height="@dimen/y74"
+                android:textSize="@dimen/x28"
+                android:gravity="center"
+
+                android:textColor="@color/white"
+                android:background="@drawable/air_btn_black_bg"
+                android:text="@string/screen_play_pause" />
+
+            <Button
+                android:id="@+id/rear"
+                android:layout_width="@dimen/x178"
+                android:layout_height="@dimen/y74"
+                android:textSize="@dimen/x28"
+
+                android:textColor="@color/white"
+                android:background="@drawable/air_btn_black_bg"
+                android:text="@string/screen_rear" />
+
+            <Button
+                android:id="@+id/eq"
+                android:layout_width="@dimen/x204"
+                android:layout_height="@dimen/y74"
+                android:textSize="@dimen/x28"
+                android:gravity="center"
+
+                android:textColor="@color/white"
+                android:background="@drawable/air_btn_black_bg"
+                android:text="@string/Equalizer" />
+            <Button
+                android:id="@+id/fast_back"
+                android:layout_width="@dimen/x204"
+                android:layout_height="@dimen/y74"
+                android:textSize="@dimen/x28"
+                android:gravity="center"
+
+                android:textColor="@color/white"
+                android:background="@drawable/air_btn_black_bg"
+                android:text="@string/bnr_jp_quick_pre" />
+
+            <Button
+                android:id="@+id/fast_forward"
+                android:layout_width="@dimen/x204"
+                android:layout_height="@dimen/y74"
+                android:textSize="@dimen/x28"
+                android:gravity="center"
+
+                android:textColor="@color/white"
+                android:background="@drawable/air_btn_black_bg"
+                android:text="@string/bnr_mazda_fast_forward" />
+
+            <Button
+                android:id="@+id/menu"
+                android:layout_width="@dimen/x178"
+                android:layout_height="@dimen/y74"
+                android:textSize="@dimen/x28"
+                android:gravity="center"
+                android:textColor="@color/white"
+                android:background="@drawable/air_btn_black_bg"
+                android:text="@string/menu" />
+
+            <Button
+                android:id="@+id/up"
+                android:layout_width="@dimen/x204"
+                android:layout_height="@dimen/y74"
+                android:textSize="@dimen/x28"
+                android:gravity="center"
+
+                android:textColor="@color/white"
+                android:background="@drawable/air_btn_black_bg"
+                android:text="up" />
+            <Button
+                android:id="@+id/down"
+                android:layout_width="@dimen/x204"
+                android:layout_height="@dimen/y74"
+                android:textSize="@dimen/x28"
+                android:gravity="center"
+
+                android:textColor="@color/white"
+                android:background="@drawable/air_btn_black_bg"
+                android:text="down" />
+
+            <Button
+                android:id="@+id/left"
+                android:layout_width="@dimen/x204"
+                android:layout_height="@dimen/y74"
+                android:textSize="@dimen/x28"
+                android:gravity="center"
+
+                android:textColor="@color/white"
+                android:background="@drawable/air_btn_black_bg"
+                android:text="left" />
+
+            <Button
+                android:id="@+id/right"
+                android:layout_width="@dimen/x178"
+                android:layout_height="@dimen/y74"
+                android:textSize="@dimen/x28"
+                android:gravity="center"
+                android:textColor="@color/white"
+                android:background="@drawable/air_btn_black_bg"
+                android:text="right" />
+
+            <Button
+                android:id="@+id/enter"
+                android:layout_width="@dimen/x204"
+                android:layout_height="@dimen/y74"
+                android:textSize="@dimen/x28"
+                android:gravity="center"
+
+                android:textColor="@color/white"
+                android:background="@drawable/air_btn_black_bg"
+                android:text="enter" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+</LinearLayout>

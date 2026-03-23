@@ -1,0 +1,668 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/e10_ui"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/x80"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+        <TextView
+                android:text="@string/str_setting_tips"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/x400"
+                android:id="@+id/textView"
+                android:textSize="@dimen/x25"  />
+
+        <Button
+                android:layout_width="@dimen/x35"
+                android:layout_height="@dimen/x35"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginEnd="@dimen/x10"
+                android:background="@drawable/icon_tips"
+                android:id="@+id/button"  />
+    </LinearLayout>
+    <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none">
+
+        <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+            <RelativeLayout
+                    android:visibility="gone"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/x130">
+
+                <TextView
+                        android:layout_marginLeft="@dimen/x20"
+                        android:textSize="@dimen/x30"
+                        style="?attr/Attr_Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/y20"
+                        android:text="@string/energy_level" />
+
+                <SeekBar
+                        android:id="@+id/seekbar_energy_level"
+                        android:layout_width="@dimen/x410"
+                        android:layout_height="@dimen/y22"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginRight="10dp"
+                        android:layout_marginTop="@dimen/y30"
+                        android:max="100"
+                        android:maxHeight="@dimen/x22"
+                        android:maxWidth="@dimen/x410"
+                        android:minHeight="@dimen/y22"
+                        android:minWidth="@dimen/x410"
+                        android:progressDrawable="@drawable/selector_seekbars"
+                        android:thumb="@drawable/seekbar_thumb" />
+
+                <TextView
+                        android:id="@+id/seekbar_value"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_toLeftOf="@id/seekbar_energy_level"
+                        android:gravity="center"
+                        android:textColor="@color/c_808080"
+                        android:textSize="@dimen/x26" />
+            </RelativeLayout>
+
+            <TextView
+                    android:visibility="gone"
+                    android:layout_width="@dimen/x1024"
+                    android:layout_height="@dimen/y2"
+                    android:background="@drawable/divider"></TextView>
+
+            <!-- sport -->
+
+            <RelativeLayout
+                    android:visibility="gone"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/y130">
+
+                <TextView
+                        android:layout_marginLeft="@dimen/x20"
+                        android:textSize="@dimen/x30"
+                        style="?attr/Attr_Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/y40"
+                        android:text="@string/driver_mode" />
+
+                <TextView
+                        style="?attr/Attr_SubTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="@dimen/y70"
+                        android:gravity="bottom"
+                        android:text="@string/sport_intr"
+                        android:visibility="gone" />
+
+                <RadioGroup
+                        android:id="@+id/radiogroup"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_marginTop="@dimen/y30"
+                        android:orientation="horizontal">
+
+                    <com.hcn.autocan.ui.TabRadioButton
+                            android:id="@+id/radio_mode_1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/radio_switch_selector"
+                            android:button="@null"
+                            android:paddingLeft="@dimen/x15"
+                            android:paddingRight="@dimen/x15"
+                            android:text="@string/mode_1"
+                            android:textSize="@dimen/x26" />
+
+                    <com.hcn.autocan.ui.TabRadioButton
+                            android:id="@+id/radio_mode_2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/radio_switch_selector"
+                            android:button="@null"
+                            android:paddingLeft="@dimen/x15"
+                            android:paddingRight="@dimen/x15"
+                            android:text="@string/mode_2"
+                            android:textSize="@dimen/x26" />
+
+                    <com.hcn.autocan.ui.TabRadioButton
+                            android:id="@+id/radio_mode_3"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/radio_switch_selector"
+                            android:button="@null"
+                            android:paddingLeft="@dimen/x15"
+                            android:paddingRight="@dimen/x15"
+                            android:text="@string/mode_3"
+                            android:textSize="@dimen/x26" />
+                </RadioGroup>
+            </RelativeLayout>
+
+            <TextView
+                    android:visibility="gone"
+                    android:layout_width="@dimen/x1024"
+                    android:layout_height="@dimen/y2"
+                    android:background="@drawable/divider"></TextView>
+            <!-- daike -->
+
+            <RelativeLayout
+                    android:visibility="gone"
+                    android:layout_width="match_parent"
+                    android:id="@+id/daike_root"
+                    android:layout_height="@dimen/y130">
+
+                <TextView
+                        android:layout_marginLeft="@dimen/x20"
+                        android:textSize="@dimen/x30"
+                        style="?attr/Attr_Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/y40"
+                        android:text="@string/Daike_mode" />
+
+                <LinearLayout
+                        android:id="@+id/group_daike"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_marginTop="@dimen/y30"
+                        android:orientation="horizontal">
+
+                    <Button
+                            android:id="@+id/daike_no_limit_speed"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/radio_switch_selector"
+                            android:paddingLeft="@dimen/x15"
+                            android:paddingRight="@dimen/x15"
+                            android:textColor="@color/btn_color_selector"
+                            android:text="@string/Daike_NoLimit"
+                            android:textSize="@dimen/x26" />
+
+                    <Button
+                            android:id="@+id/daike_one"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/radio_switch_selector"
+                            android:paddingLeft="@dimen/x15"
+                            android:paddingRight="@dimen/x15"
+                            android:textColor="@color/btn_color_selector"
+                            android:text="@string/Daike_1"
+                            android:textSize="@dimen/x26" />
+
+                    <Button
+                            android:id="@+id/daike_two"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/radio_switch_selector"
+                            android:paddingLeft="@dimen/x15"
+                            android:paddingRight="@dimen/x15"
+                            android:textColor="@color/btn_color_selector"
+                            android:text="@string/Daike_2"
+                            android:textSize="@dimen/x26" />
+
+                    <Button
+                            android:id="@+id/daike_three"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/radio_switch_selector"
+                            android:paddingLeft="@dimen/x15"
+                            android:paddingRight="@dimen/x15"
+                            android:textColor="@color/btn_color_selector"
+                            android:text="@string/Daike_3"
+                            android:textSize="@dimen/x26" />
+
+                    <Button
+                            android:id="@+id/daike_thour"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/radio_switch_selector"
+                            android:paddingLeft="@dimen/x15"
+                            android:paddingRight="@dimen/x15"
+                            android:textColor="@color/btn_color_selector"
+                            android:text="@string/Daike_4"
+                            android:textSize="@dimen/x26" />
+                </LinearLayout>
+            </RelativeLayout>
+
+            <TextView
+                    android:layout_width="@dimen/x1024"
+                    android:layout_height="@dimen/y2"
+                    android:background="@drawable/divider"></TextView>
+            <RelativeLayout
+                    android:visibility="gone"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/y130">
+
+                <TextView
+                        android:layout_marginLeft="@dimen/x20"
+                        android:textSize="@dimen/x30"
+                        style="?attr/Attr_Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/y20"
+                        android:text="@string/deep_energy" />
+
+                <TextView
+                        android:layout_marginLeft="@dimen/x20"
+                        android:textSize="@dimen/x30"
+                        style="?attr/Attr_SubTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="@dimen/y70"
+                        android:gravity="bottom"
+                        android:text="@string/deep_energy_int" />
+
+                <Button
+                        android:id="@+id/btn_deep"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_marginRight="@dimen/x20"
+                        android:layout_marginTop="@dimen/y30"
+                        android:background="@drawable/hcn_settings_switch_off" />
+            </RelativeLayout>
+
+            <TextView
+                    android:visibility="gone"
+                    android:layout_width="@dimen/x1024"
+                    android:layout_height="@dimen/y2"
+                    android:background="@drawable/divider"></TextView>
+            <!-- esp -->
+
+            <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:visibility="gone"
+                    android:layout_height="@dimen/y130">
+
+                <TextView
+                        android:layout_marginLeft="@dimen/x20"
+                        android:textSize="@dimen/x30"
+                        style="?attr/Attr_Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/y20"
+                        android:text="@string/esp" />
+
+                <TextView
+                        android:id="@+id/esp_intr"
+                        style="?attr/Attr_SubTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="@dimen/y70"
+                        android:gravity="bottom"
+                        android:text="@string/esp_on" />
+
+                <Button
+                        android:id="@+id/btn_esp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_marginTop="@dimen/y30"
+                        android:background="@drawable/hcn_settings_switch_on"
+                        android:textSize="@dimen/x30" />
+            </RelativeLayout>
+
+            <TextView
+                    android:visibility="gone"
+                    android:layout_width="@dimen/x1024"
+                    android:layout_height="@dimen/y2"
+                    android:background="@drawable/divider"></TextView>
+            <include
+                    android:layout_width="match_parent"
+                    android:visibility="gone"
+                    android:layout_height="@dimen/y130"
+                    layout="@layout/item_limitspeed" />
+
+
+            <include
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/y130"
+                    android:visibility="gone"
+                    layout="@layout/item_worm" />
+
+
+            <!-- lock -->
+
+            <RelativeLayout
+                    android:visibility="gone"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/y130">
+
+                <TextView
+                        android:layout_marginLeft="@dimen/x20"
+                        android:textSize="@dimen/x30"
+                        style="?attr/Attr_Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/y20"
+                        android:text="@string/electric_lock" />
+
+                <TextView
+                        android:layout_marginLeft="@dimen/x20"
+                        android:textSize="@dimen/x30"
+                        android:id="@+id/lock_intr"
+                        style="?attr/Attr_SubTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="@dimen/y70"
+                        android:gravity="bottom"
+                        android:text="@string/lock_on" />
+
+                <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_marginTop="@dimen/y30"
+                        android:orientation="horizontal">
+
+                    <Button
+                            android:id="@+id/btn_lock"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/btn_switch_selector"
+                            android:text="@string/btn_lock"
+                            android:textSize="@dimen/x30" />
+
+                    <Button
+                            android:id="@+id/btn_unlock"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/x30"
+                            android:background="@drawable/btn_switch_selector"
+                            android:text="@string/btn_unlock"
+                            android:textColor="@color/c_ffffff"
+                            android:textSize="@dimen/x30" />
+                </LinearLayout>
+            </RelativeLayout>
+
+            <TextView
+                    android:visibility="gone"
+                    android:layout_width="@dimen/x1024"
+                    android:layout_height="@dimen/y2"
+                    android:background="@drawable/divider"></TextView>
+            <RelativeLayout
+                    android:visibility="gone"
+                    android:id="@+id/timer_content"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/y130">
+
+                <TextView
+                        android:layout_marginLeft="@dimen/x20"
+                        android:textSize="@dimen/x30"
+                        style="?attr/Attr_Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/y20"
+                        android:text="@string/reservation_charging" />
+
+                <TextView
+                        android:id="@+id/timer_txt"
+                        style="?attr/Attr_SubTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="@dimen/y70"
+                        android:gravity="bottom" />
+
+                <Button
+                        android:id="@+id/timer_order"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_marginTop="@dimen/y30"
+                        android:background="@drawable/btn_switch_selector"
+                        android:paddingLeft="@dimen/x20"
+                        android:paddingRight="@dimen/x20"
+                        android:text="@string/reservation_charging_time"
+                        android:textColor="@color/c_ffffff"
+                        android:textSize="@dimen/x30"
+                        android:visibility="gone" />
+
+                <Button
+                        android:id="@+id/timer_close"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_marginTop="@dimen/y30"
+                        android:background="@drawable/btn_switch_selector"
+                        android:text="@string/switch_off"
+                        android:textColor="@color/c_ffffff"
+                        android:textSize="@dimen/x30"
+                        android:visibility="gone" />
+            </RelativeLayout>
+
+            <TextView
+                    android:layout_width="@dimen/x1024"
+                    android:layout_height="@dimen/y2"
+                    android:background="@drawable/divider"></TextView>
+            <!-- 伴我回家 -->
+            <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/y110">
+
+                <TextView
+                        android:layout_marginLeft="@dimen/x20"
+                        android:textSize="@dimen/x30"
+                        style="?attr/Attr_Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/y40"
+                        android:text="@string/car_body_home" />
+
+                <Button
+                        android:id="@+id/id_fllowmehome_before"
+                        android:layout_width="@dimen/x60"
+                        android:layout_height="@dimen/x60"
+                        android:layout_centerVertical="true"
+                        android:layout_marginLeft="@dimen/x735"
+                        android:background="@drawable/btn_atm_color_before" />
+
+                <TextView
+                        android:id="@+id/id_fllowmehome_txt"
+                        android:layout_width="@dimen/x170"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:textColor="#ffffffff"
+                        android:layout_centerVertical="true"
+                        android:layout_toEndOf="@id/id_fllowmehome_before"
+                        android:textSize="@dimen/x30" />
+
+                <Button
+                        android:id="@+id/id_fllowmehome_after"
+                        android:layout_width="@dimen/x60"
+                        android:layout_height="@dimen/x60"
+                        android:layout_centerVertical="true"
+                        android:layout_toEndOf="@id/id_fllowmehome_txt"
+                        android:background="@drawable/btn_atm_color_after" />
+            </RelativeLayout>
+
+            <TextView
+                    android:layout_width="@dimen/x1024"
+                    android:layout_height="@dimen/y2"
+                    android:background="@drawable/divider"></TextView>
+            <!-- 后自动雨刮 -->
+            <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/y110">
+
+                <TextView
+                        android:layout_marginLeft="@dimen/x20"
+                        android:textSize="@dimen/x30"
+                        style="?attr/Attr_Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/y40"
+                        android:text="@string/car_body_wiper" />
+
+                <Button
+                        android:id="@+id/id_carbody_autowiper"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_marginRight="@dimen/x20"
+                        android:layout_marginTop="@dimen/y30"
+                        android:background="@drawable/hcn_settings_switch_off" />
+            </RelativeLayout>
+
+            <TextView
+                    android:layout_width="@dimen/x1024"
+                    android:layout_height="@dimen/y2"
+                    android:background="@drawable/divider"></TextView>
+            <!-- 二次解锁 -->
+            <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/y110">
+
+                <TextView
+                        android:layout_marginLeft="@dimen/x20"
+                        android:textSize="@dimen/x30"
+                        style="?attr/Attr_Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/y40"
+                        android:text="@string/car_body_unlock" />
+
+                <Button
+                        android:id="@+id/id_carbody_unlock"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_marginTop="@dimen/y30"
+                        android:layout_marginRight="@dimen/x20"
+                        android:background="@drawable/hcn_settings_switch_off" />
+            </RelativeLayout>
+
+            <TextView
+                    android:layout_width="@dimen/x1024"
+                    android:layout_height="@dimen/y2"
+                    android:background="@drawable/divider"></TextView>
+            <!-- 下雨自动关闭天窗 -->
+            <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/y110">
+
+                <TextView
+                        android:layout_marginLeft="@dimen/x20"
+                        android:textSize="@dimen/x30"
+                        style="?attr/Attr_Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/y40"
+                        android:text="@string/car_body_rain_sunroof" />
+
+                <Button
+                        android:id="@+id/id_carbody_rainsunroof"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_marginTop="@dimen/y30"
+                        android:layout_marginRight="@dimen/x20"
+                        android:background="@drawable/hcn_settings_switch_off" />
+            </RelativeLayout>
+
+            <TextView
+                    android:layout_width="@dimen/x1024"
+                    android:layout_height="@dimen/y2"
+                    android:background="@drawable/divider"></TextView>
+            <!-- 高速自动关闭天窗 -->
+            <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/y110">
+
+                <TextView
+                        android:layout_marginLeft="@dimen/x20"
+                        android:textSize="@dimen/x30"
+                        style="?attr/Attr_Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/y40"
+                        android:text="@string/car_body_speed_sunroof" />
+
+                <Button
+                        android:id="@+id/id_carbody_speedsunroof"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_marginTop="@dimen/y30"
+                        android:layout_marginRight="@dimen/x20"
+                        android:background="@drawable/hcn_settings_switch_off" />
+            </RelativeLayout>
+
+            <TextView
+                    android:layout_width="@dimen/x1024"
+                    android:layout_height="@dimen/y2"
+                    android:background="@drawable/divider"></TextView>
+            <!-- 迎客解锁 -->
+            <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/y110">
+
+                <TextView
+                        android:layout_marginLeft="@dimen/x20"
+                        android:textSize="@dimen/x30"
+                        style="?attr/Attr_Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/y40"
+                        android:text="@string/car_body_welcome_unlock" />
+
+                <Button
+                        android:id="@+id/id_carbody_welcome"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_marginTop="@dimen/y30"
+                        android:layout_marginRight="@dimen/x20"
+                        android:background="@drawable/hcn_settings_switch_off" />
+            </RelativeLayout>
+            <TextView
+                    android:visibility="gone"
+                    android:layout_width="@dimen/x1024"
+                    android:layout_height="@dimen/y2"
+                    android:background="@drawable/divider"></TextView>
+            <!--   -->
+            <!-- 智能座舱清洁系统 -->
+            <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:visibility="gone"
+                    android:layout_height="@dimen/y110">
+
+                <TextView
+                        android:layout_marginLeft="@dimen/x20"
+                        android:textSize="@dimen/x30"
+                        style="?attr/Attr_Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/y40"
+                        android:text="@string/car_body_czis" />
+
+                <com.hcn.autocan.ui.ItemView
+                        android:id="@+id/id_carbody_czis"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/y100" />
+            </RelativeLayout>
+
+            <LinearLayout
+                    android:visibility="gone"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/y30"
+                    android:orientation="vertical"
+                    android:paddingLeft="@dimen/x30"
+                    android:paddingRight="@dimen/x30"></LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/layout_main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <android.support.constraint.ConstraintLayout
+        android:id="@+id/layout_mem"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/tv_start"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/hw_bk_start"
+            android:textSize="@dimen/tv_content_medium_text"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <CheckBox
+            android:id="@+id/ckb_on_off"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:button="@drawable/checkbox"
+            app:layout_constraintStart_toEndOf="@id/tv_start"
+            app:layout_constraintTop_toTopOf="@id/tv_start"
+            app:layout_constraintBottom_toBottomOf="@id/tv_start"/>
+
+        <TextView
+            android:id="@+id/tv_mem1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/hw_bk_speed1"
+            android:textSize="@dimen/tv_content_medium_text"
+            android:layout_marginTop="@dimen/content_font_line_spacing"
+            app:layout_constraintTop_toBottomOf="@id/tv_start"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+        <NumberPicker
+            android:id="@+id/num_pk_mem1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:orientation="horizontal"
+            android:layout_marginStart="@dimen/content_spacing_5px"
+            app:layout_constraintStart_toEndOf="@id/tv_mem1"
+            app:layout_constraintTop_toTopOf="@id/tv_mem1"
+            app:layout_constraintBottom_toBottomOf="@id/tv_mem1"/>
+
+        <CheckBox
+            android:id="@+id/ckb_mem1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:button="@drawable/checkbox"
+            android:layout_marginStart="@dimen/content_spacing_5px"
+            app:layout_constraintStart_toEndOf="@id/num_pk_mem1"
+            app:layout_constraintTop_toTopOf="@id/tv_mem1"
+            app:layout_constraintBottom_toBottomOf="@id/tv_mem1"/>
+
+        <TextView
+            android:id="@+id/tv_mem2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/hw_bk_speed2"
+            android:textSize="@dimen/tv_content_medium_text"
+            android:layout_marginStart="@dimen/content_spacing_60px"
+            app:layout_constraintStart_toEndOf="@id/ckb_mem1"
+            app:layout_constraintBottom_toBottomOf="@id/tv_mem1" />
+
+        <NumberPicker
+            android:id="@+id/num_pk_mem2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginStart="@dimen/content_spacing_5px"
+            app:layout_constraintTop_toTopOf="@id/tv_mem2"
+            app:layout_constraintBottom_toBottomOf="@id/tv_mem2"
+            app:layout_constraintStart_toEndOf="@id/tv_mem2"/>
+
+        <CheckBox
+            android:id="@+id/ckb_mem2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:button="@drawable/checkbox"
+            android:layout_marginStart="@dimen/content_spacing_5px"
+            app:layout_constraintTop_toTopOf="@id/tv_mem2"
+            app:layout_constraintBottom_toBottomOf="@id/tv_mem2"
+            app:layout_constraintStart_toEndOf="@id/num_pk_mem2"/>
+
+        <TextView
+            android:id="@+id/tv_mem3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/hw_bk_speed3"
+            android:textSize="@dimen/tv_content_medium_text"
+            android:layout_marginTop="@dimen/content_font_line_spacing"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_mem1" />
+
+        <NumberPicker
+            android:id="@+id/num_pk_mem3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginStart="@dimen/content_spacing_5px"
+            app:layout_constraintTop_toTopOf="@id/tv_mem3"
+            app:layout_constraintBottom_toBottomOf="@id/tv_mem3"
+            app:layout_constraintStart_toEndOf="@id/tv_mem3"/>
+
+        <CheckBox
+            android:id="@+id/ckb_mem3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:button="@drawable/checkbox"
+            android:layout_marginStart="@dimen/content_spacing_5px"
+            app:layout_constraintTop_toTopOf="@id/tv_mem3"
+            app:layout_constraintBottom_toBottomOf="@id/tv_mem3"
+            app:layout_constraintStart_toEndOf="@id/num_pk_mem3"/>
+
+        <TextView
+            android:id="@+id/tv_mem4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/hw_bk_speed4"
+            android:textSize="@dimen/tv_content_medium_text"
+            android:layout_marginStart="@dimen/content_spacing_60px"
+            app:layout_constraintStart_toEndOf="@id/ckb_mem3"
+            app:layout_constraintBottom_toBottomOf="@id/tv_mem3"/>
+
+        <NumberPicker
+            android:id="@+id/num_pk_mem4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginStart="@dimen/content_spacing_5px"
+            app:layout_constraintTop_toTopOf="@id/tv_mem4"
+            app:layout_constraintBottom_toBottomOf="@id/tv_mem4"
+            app:layout_constraintStart_toEndOf="@id/tv_mem4"/>
+
+        <CheckBox
+            android:id="@+id/ckb_mem4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:button="@drawable/checkbox"
+            android:layout_marginStart="@dimen/content_spacing_5px"
+            app:layout_constraintTop_toTopOf="@id/tv_mem4"
+            app:layout_constraintBottom_toBottomOf="@id/tv_mem4"
+            app:layout_constraintStart_toEndOf="@id/num_pk_mem4" />
+
+        <TextView
+            android:id="@+id/tv_mem5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/hw_bk_speed5"
+            android:textSize="@dimen/tv_content_medium_text"
+            android:layout_marginTop="@dimen/content_font_line_spacing"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_mem3"/>
+
+        <NumberPicker
+            android:id="@+id/num_pk_mem5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginStart="@dimen/content_spacing_5px"
+            app:layout_constraintTop_toTopOf="@id/tv_mem5"
+            app:layout_constraintBottom_toBottomOf="@id/tv_mem5"
+            app:layout_constraintStart_toEndOf="@id/tv_mem5"/>
+
+        <CheckBox
+            android:id="@+id/ckb_mem5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:button="@drawable/checkbox"
+            android:layout_marginStart="@dimen/content_spacing_5px"
+            app:layout_constraintTop_toTopOf="@id/tv_mem5"
+            app:layout_constraintBottom_toBottomOf="@id/tv_mem5"
+            app:layout_constraintStart_toEndOf="@id/num_pk_mem5"/>
+
+        <TextView
+            android:id="@+id/tv_mem6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/tv_content_medium_text"
+            android:layout_marginStart="@dimen/content_spacing_60px"
+            android:text="@string/hw_bk_speed6"
+            app:layout_constraintTop_toTopOf="@id/tv_mem5"
+            app:layout_constraintBottom_toBottomOf="@id/tv_mem5"
+            app:layout_constraintStart_toEndOf="@id/ckb_mem5"
+            android:visibility="gone"/>
+
+        <NumberPicker
+            android:id="@+id/num_pk_mem6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginStart="@dimen/content_spacing_5px"
+            app:layout_constraintTop_toTopOf="@id/tv_mem6"
+            app:layout_constraintBottom_toBottomOf="@id/tv_mem6"
+            app:layout_constraintStart_toEndOf="@id/tv_mem6"
+            android:visibility="gone"/>
+
+        <CheckBox
+            android:id="@+id/ckb_mem6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:button="@drawable/checkbox"
+            android:layout_marginStart="@dimen/content_spacing_5px"
+            app:layout_constraintTop_toTopOf="@id/tv_mem6"
+            app:layout_constraintBottom_toBottomOf="@id/tv_mem6"
+            app:layout_constraintStart_toEndOf="@id/num_pk_mem6"
+            android:visibility="gone"/>
+    </android.support.constraint.ConstraintLayout>
+
+    <android.support.constraint.ConstraintLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/content_spacing_30px"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <Button
+            android:id="@+id/btn_mem_reset"
+            android:layout_width="@dimen/btn_medium_width"
+            android:layout_height="@dimen/y74"
+            android:gravity="center"
+            android:background="@drawable/canoilbtnselctoeex"
+            android:text="@string/hw_bk_set_reset"
+            android:textColor="@color/white"
+            android:textSize="@dimen/btn_medium_text"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+        <Button
+            android:id="@+id/btn_mem_set"
+            android:layout_width="@dimen/btn_medium_width"
+            android:layout_height="@dimen/y74"
+            android:gravity="center"
+            android:layout_gravity="center_horizontal"
+            android:background="@drawable/canoilbtnselctoeex"
+            android:text="@string/hw_bk_mem_speed"
+            android:enabled="false"
+            android:textColor="@color/white"
+            android:textSize="@dimen/btn_medium_text"
+            app:layout_constraintStart_toEndOf="@id/btn_mem_reset"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+        <Button
+            android:id="@+id/btn_cru_set"
+            android:layout_width="@dimen/btn_medium_width"
+            android:layout_height="@dimen/y74"
+            android:gravity="center"
+            android:background="@drawable/canoilbtnselctoeex"
+            android:text="@string/hw_bk_cru_speed"
+            android:textColor="@color/white"
+            android:textSize="@dimen/btn_medium_text"
+            app:layout_constraintStart_toEndOf="@id/btn_mem_set"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+        <Button
+            android:id="@+id/btn_speed_limit"
+            android:layout_width="@dimen/btn_medium_width"
+            android:layout_height="@dimen/y74"
+            android:gravity="center"
+            android:background="@drawable/canoilbtnselctoeex"
+            android:text="@string/peugeot_speed_limit"
+            android:textColor="@color/white"
+            android:textSize="@dimen/btn_medium_text"
+            app:layout_constraintStart_toEndOf="@id/btn_cru_set"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+    </android.support.constraint.ConstraintLayout>
+</android.support.constraint.ConstraintLayout>

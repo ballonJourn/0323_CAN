@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+             android:layout_width="@dimen/x702"
+             android:layout_height="@dimen/y416"
+             android:background="@drawable/radar_pop" >
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <TextView
+            android:layout_marginLeft="@dimen/x10"
+            android:id="@+id/byd_title"
+            android:layout_width="@dimen/x400"
+            android:layout_height="@dimen/y60"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentTop="true"
+            android:background="@android:color/transparent"
+            android:text="@string/cartype_select"
+            android:textSize="@dimen/x36"
+            android:drawableLeft="@drawable/warnicon"
+            android:drawablePadding="@dimen/x15"
+            android:gravity="center_vertical"/>
+        <ImageButton
+            android:id="@+id/closeWindow"
+            android:layout_width="@dimen/x60"
+            android:layout_height="@dimen/y60"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentTop="true"
+            android:layout_centerVertical="true"
+            android:background="@android:color/transparent"
+            android:contentDescription="@string/app_name"
+            android:src="@drawable/doorclose" />
+        <ListView
+            android:layout_below="@id/closeWindow"
+            android:id="@+id/windowList"
+            android:layout_marginLeft="@dimen/x5"
+            android:layout_marginRight="@dimen/x5"
+            android:layout_marginBottom="@dimen/y10"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:divider="@drawable/divider_horizontal_bg"/>
+    </RelativeLayout>
+</FrameLayout>

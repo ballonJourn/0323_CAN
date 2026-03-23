@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="702dp"
+    android:layout_height="416dp"
+    android:background="@drawable/radar_pop" >
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <TextView
+                 android:layout_marginLeft="10dp"
+                 android:id="@+id/byd_title"
+                 android:layout_width="400dp"
+                 android:layout_height="80dp"
+                 android:layout_alignParentLeft="true"
+                 android:layout_alignParentTop="true"
+                 android:background="@android:color/transparent"
+                 android:text="@string/byd_popwindow_title"
+                 android:textSize="45sp"
+                 android:drawableLeft="@drawable/warnicon"
+                 android:drawablePadding="15dp"
+                 android:gravity="center_vertical"/>
+            <ImageButton
+                 android:id="@+id/closedoor"
+                 android:layout_width="80dp"
+                 android:layout_height="80dp"
+                 android:layout_alignParentRight="true"
+                 android:layout_alignParentTop="true"
+                 android:layout_centerVertical="true"
+                 android:background="@android:color/transparent"
+                 android:contentDescription="@string/app_name"
+                 android:src="@drawable/doorclose" />
+            <ScrollView 
+			    android:layout_width="match_parent"
+			    android:layout_height="320dp"
+			    android:layout_below="@id/closedoor">
+			    <TextView 
+			        android:layout_width="580dp"
+			        android:layout_height="400dp"
+			        android:id="@+id/byd_message"
+			        android:text="@string/byd_popwindow_content"
+			        android:textSize="45sp"
+			        android:layout_gravity="center"
+			        android:gravity="left|center_vertical"
+					android:textColor="@color/white"/>
+            </ScrollView>
+        </RelativeLayout>
+</FrameLayout>
+
+

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?> 
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" 
+      android:layout_width="match_parent" 
+      android:layout_height="wrap_content">
+      
+    
+  <Button android:id="@+id/rightbtn" 
+      android:layout_width="@dimen/x300"
+      android:layout_height="@dimen/y66"
+      android:layout_alignParentRight="true" 
+      android:background="@drawable/settingselector" /> 
+      
+  
+  <TextView android:id="@+id/cansettext" 
+      android:layout_width="match_parent" 
+      android:layout_height="wrap_content" 
+      android:layout_alignParentLeft="true" 
+      android:layout_centerVertical="true" 
+      android:textSize="@dimen/x25"
+      android:textColor="#ffffffff" /> 
+      
+  
+  </RelativeLayout>

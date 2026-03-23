@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+
+    <TextView
+        android:id="@+id/EqSwitch"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/y10"
+        android:layout_marginLeft="@dimen/x30"
+        android:layout_marginRight="@dimen/x30"
+        android:layout_marginTop="@dimen/y30"
+        android:drawablePadding="@dimen/x10"
+        android:drawableRight="@drawable/toggle_button_off"
+        android:text="@string/EqStatus"
+        android:textColor="@drawable/toyota_white_text"
+        android:textSize="@dimen/x25" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/EqSwitch"
+        android:gravity="center_vertical"
+        android:orientation="horizontal" >
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/x10"
+            android:orientation="vertical" >
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" >
+
+                <TextView
+                    android:layout_width="@dimen/x150"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/Equalizer"
+                    android:textSize="@dimen/x18" />
+
+                <Spinner
+                    android:id="@+id/spEqualizer"
+                    android:layout_width="@dimen/x120"
+                    android:layout_height="wrap_content"
+                    android:entries="@array/equalizerArrays"
+                    android:prompt="@string/Equalizer"
+                    android:spinnerMode="dropdown" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" >
+
+                <TextView
+                    android:layout_width="@dimen/x150"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/SurroundType"
+                    android:textSize="@dimen/x18" />
+
+                <Spinner
+                    android:id="@+id/spSurroundType"
+                    android:layout_width="@dimen/x120"
+                    android:layout_height="wrap_content"
+                    android:entries="@array/surroundTypeArrays"
+                    android:prompt="@string/SurroundType"
+                    android:spinnerMode="dropdown" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" >
+
+                <TextView
+                    android:layout_width="@dimen/x150"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/ListenningPosition"
+                    android:textSize="@dimen/x18" />
+
+                <Spinner
+                    android:id="@+id/spListenPosition"
+                    android:layout_width="@dimen/x120"
+                    android:layout_height="wrap_content"
+                    android:entries="@array/listenPositionArrays"
+                    android:prompt="@string/ListenningPosition"
+                    android:spinnerMode="dropdown" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" >
+
+                <TextView
+                    android:layout_width="@dimen/x150"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/PremidiaHD"
+                    android:textSize="@dimen/x18" />
+
+                <Spinner
+                    android:id="@+id/spPremidiaHD"
+                    android:layout_width="@dimen/x120"
+                    android:layout_height="wrap_content"
+                    android:entries="@array/PremidiaHDArrays"
+                    android:prompt="@string/PremidiaHD"
+                    android:spinnerMode="dropdown" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" >
+
+                <TextView
+                    android:layout_width="@dimen/x150"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/SCV"
+                    android:textSize="@dimen/x18" />
+
+                <Spinner
+                    android:id="@+id/spSCV"
+                    android:layout_width="@dimen/x120"
+                    android:layout_height="wrap_content"
+                    android:entries="@array/ScvArrays"
+                    android:prompt="@string/SCV"
+                    android:spinnerMode="dropdown" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" >
+
+                <TextView
+                    android:layout_width="@dimen/x150"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/DolbyVolume"
+                    android:textSize="@dimen/x18" />
+
+                <Spinner
+                    android:id="@+id/spDolbyVolume"
+                    android:layout_width="@dimen/x120"
+                    android:layout_height="wrap_content"
+                    android:entries="@array/DolbyVolumeArrays"
+                    android:prompt="@string/DolbyVolume"
+                    android:spinnerMode="dropdown" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginLeft="@dimen/x50"
+            android:gravity="center" >
+
+            <TextView
+                android:id="@+id/eq_scale5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/TreSeekBar"
+                android:gravity="top"
+                android:textSize="@dimen/x14" />
+
+            <TextView
+                android:id="@+id/eq_scale0"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:gravity="top"
+                android:textSize="@dimen/x14" />
+
+            <TextView
+                android:id="@+id/eq_scale_negative5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@+id/TreSeekBar"
+                android:gravity="bottom"
+                android:textSize="@dimen/x14" />
+
+            <TextView
+                android:id="@+id/TextTRE"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignLeft="@+id/TreSeekBar"
+                android:layout_below="@+id/TreSeekBar"
+                android:paddingBottom="@dimen/y10"
+                android:text="@string/TRE"
+                android:textSize="@dimen/x16" />
+
+            <TextView
+                android:id="@+id/TextMID"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignLeft="@+id/MidSeekBar"
+                android:layout_below="@+id/MidSeekBar"
+                android:paddingBottom="@dimen/y10"
+                android:text="@string/MID"
+                android:textSize="@dimen/x16" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@id/TextTRE"
+                android:layout_alignLeft="@+id/BassSeekBar"
+                android:layout_below="@+id/BassSeekBar"
+                android:paddingBottom="@dimen/y10"
+                android:text="@string/BASS"
+                android:textSize="@dimen/x16" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@id/TextTRE"
+                android:layout_alignLeft="@+id/PunchSeekBar"
+                android:layout_below="@+id/PunchSeekBar"
+                android:paddingBottom="@dimen/y10"
+                android:text="@string/Punch"
+                android:textSize="@dimen/x16" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@id/TextTRE"
+                android:layout_alignLeft="@+id/VolSeekBar"
+                android:layout_below="@+id/VolSeekBar"
+                android:paddingBottom="@dimen/y10"
+                android:text="@string/volume"
+                android:textSize="@dimen/x16" />
+
+            <com.hcn.autocan.View.VerticalSeekBar
+                android:id="@+id/TreSeekBar"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/y310"
+                android:layout_marginLeft="@dimen/x16"
+                android:layout_marginTop="@dimen/y36"
+                android:maxHeight="@dimen/x100"
+                android:progressDrawable="@drawable/toyota_seekbar_bg"
+                android:thumb="@drawable/eq_thumb"
+                android:thumbOffset="@dimen/x2" />
+
+            <com.hcn.autocan.View.VerticalSeekBar
+                android:id="@+id/MidSeekBar"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/y310"
+                android:layout_marginLeft="@dimen/x16"
+                android:layout_marginTop="@dimen/y36"
+                android:layout_toRightOf="@id/TreSeekBar"
+                android:maxHeight="@dimen/x100"
+                android:progressDrawable="@drawable/toyota_seekbar_bg"
+                android:thumb="@drawable/eq_thumb"
+                android:thumbOffset="@dimen/x2" />
+
+            <com.hcn.autocan.View.VerticalSeekBar
+                android:id="@+id/BassSeekBar"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/y310"
+                android:layout_below="@id/btn_bass_add"
+                android:layout_marginLeft="@dimen/x16"
+                android:layout_marginRight="@dimen/x16"
+                android:layout_marginTop="@dimen/y36"
+                android:layout_toRightOf="@id/MidSeekBar"
+                android:maxHeight="@dimen/x100"
+                android:progressDrawable="@drawable/toyota_seekbar_bg"
+                android:thumb="@drawable/eq_thumb"
+                android:thumbOffset="@dimen/x2" />
+
+            <TextView
+                android:id="@+id/scale3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/PunchSeekBar"
+                android:layout_toRightOf="@+id/BassSeekBar"
+                android:gravity="top"
+                android:textSize="@dimen/x14" />
+
+            <TextView
+                android:id="@+id/scale0"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_toRightOf="@+id/BassSeekBar"
+                android:gravity="top"
+                android:textSize="@dimen/x14" />
+
+            <TextView
+                android:id="@+id/scale_negative3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@+id/PunchSeekBar"
+                android:layout_toRightOf="@+id/BassSeekBar"
+                android:gravity="bottom"
+                android:textSize="@dimen/x14" />
+
+            <com.hcn.autocan.View.VerticalSeekBar
+                android:id="@+id/PunchSeekBar"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/y310"
+                android:layout_below="@id/btn_bass_add"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y36"
+                android:layout_toRightOf="@id/BassSeekBar"
+                android:maxHeight="@dimen/x100"
+                android:progressDrawable="@drawable/toyota_seekbar_bg"
+                android:thumb="@drawable/eq_thumb"
+                android:thumbOffset="@dimen/x2" />
+
+            <com.hcn.autocan.View.VerticalSeekBar
+                android:id="@+id/VolSeekBar"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/y310"
+                android:layout_marginLeft="@dimen/x16"
+                android:layout_marginTop="@dimen/y36"
+                android:layout_toRightOf="@id/PunchSeekBar"
+                android:maxHeight="@dimen/x100"
+                android:progressDrawable="@drawable/toyota_seekbar_bg"
+                android:thumb="@drawable/eq_thumb"
+                android:thumbOffset="@dimen/x2" />
+
+            <TextView
+                android:id="@+id/vol_scale40"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/TreSeekBar"
+                android:layout_toRightOf="@id/VolSeekBar"
+                android:gravity="top"
+                android:textSize="@dimen/x14" />
+
+            <TextView
+                android:id="@+id/vol_scale20"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_toRightOf="@id/VolSeekBar"
+                android:gravity="center_vertical"
+                android:textSize="@dimen/x14" />
+
+            <TextView
+                android:id="@+id/vol_scale0"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@+id/TreSeekBar"
+                android:layout_toRightOf="@id/VolSeekBar"
+                android:gravity="bottom"
+                android:textSize="@dimen/x14" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="@dimen/x20"
+            android:gravity="center" >
+
+            <Button
+                android:id="@+id/btn_balance_left"
+                android:layout_width="@dimen/y53"
+                android:layout_height="@dimen/y53"
+                android:layout_centerVertical="true"
+                android:layout_toLeftOf="@+id/ToyotaBalance"
+                android:background="@drawable/btn_eq_left" />
+
+            <Button
+                android:id="@+id/btn_balance_right"
+                android:layout_width="@dimen/y53"
+                android:layout_height="@dimen/y53"
+                android:layout_centerVertical="true"
+                android:layout_toRightOf="@+id/ToyotaBalance"
+                android:background="@drawable/btn_eq_right" />
+
+            <com.hcn.autocan.View.EqBalanceView
+                android:id="@+id/ToyotaBalance"
+                android:layout_width="@dimen/x204"
+                android:layout_height="@dimen/y256"
+                android:layout_centerInParent="true"
+                android:background="@drawable/balance_bg" />
+
+            <Button
+                android:id="@+id/btn_balance_up"
+                android:layout_width="@dimen/y53"
+                android:layout_height="@dimen/y53"
+                android:layout_above="@+id/ToyotaBalance"
+                android:layout_centerHorizontal="true"
+                android:background="@drawable/btn_eq_up" />
+
+            <Button
+                android:id="@+id/btn_balance_down"
+                android:layout_width="@dimen/y53"
+                android:layout_height="@dimen/y53"
+                android:layout_below="@+id/ToyotaBalance"
+                android:layout_centerHorizontal="true"
+                android:background="@drawable/btn_eq_down" />
+        </RelativeLayout>
+    </LinearLayout>
+
+</RelativeLayout>

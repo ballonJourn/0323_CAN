@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">מידע על רכב</string>
+    <string name="carVersion">מידע על הגרסה לא זוהה!</string>
+</resources>

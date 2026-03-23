@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/y70"
+        android:layout_marginTop="@dimen/y20"
+        android:gravity="center_vertical"
+        android:orientation="horizontal" >
+
+        <CheckBox
+            android:id="@+id/display_RDM"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/x10"
+            android:text="@string/raise_peugeot_disp_rdm"
+            android:textColor="@color/white"
+            android:textSize="@dimen/x24" />
+
+        <CheckBox
+            android:id="@+id/display_RPT"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/x10"
+            android:text="@string/raise_peugeot_disp_rpt"
+            android:textColor="@color/white"
+            android:textSize="@dimen/x24" />
+
+        <CheckBox
+            android:id="@+id/display_ST"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/x20"
+            android:text="@string/raise_peugeot_disp_st"
+            android:textColor="@color/white"
+            android:textSize="@dimen/x24" />
+
+        <CheckBox
+            android:id="@+id/display_SDcard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/x20"
+            android:text="@string/raise_peugeot_sdcard"
+            android:textColor="@color/white"
+            android:textSize="@dimen/x24" />
+
+        <CheckBox
+            android:id="@+id/display_disc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/x20"
+            android:text="@string/raise_peugeot_Disc"
+            android:textColor="@color/white"
+            android:textSize="@dimen/x24" />
+    </LinearLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_marginTop="@dimen/y10"
+        android:layout_height="0dp"
+        android:layout_weight="0.89" >
+
+        <Button
+            android:id="@+id/btn_right"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBaseline="@+id/btn_left"
+            android:layout_alignBottom="@+id/btn_left"
+            android:layout_marginLeft="@dimen/x106"
+            android:layout_toRightOf="@+id/btn_left"
+            android:text="@string/raise_peugeot_right" 
+            android:textColor="@color/black"
+            android:textSize="@dimen/x22"  />
+
+        <Button
+            android:id="@+id/btn_up"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignLeft="@+id/btn_ok"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="@dimen/y21"
+            android:text="@string/raise_peugeot_up"
+            android:textColor="@color/black"
+            android:textSize="@dimen/x22"  />
+
+        <Button
+            android:id="@+id/btn_ok"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBaseline="@+id/btn_left"
+            android:layout_alignBottom="@+id/btn_left"
+            android:layout_marginLeft="@dimen/x29"
+            android:layout_toRightOf="@+id/btn_left"
+            android:text="@string/raise_peugeot_ok"
+            android:textColor="@color/black"
+            android:textSize="@dimen/x22"  />
+
+        <Button
+            android:id="@+id/btn_left"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/btn_up"
+            android:layout_alignParentLeft="true"
+            android:layout_marginBottom="@dimen/y30"
+            android:layout_marginLeft="@dimen/x33"
+            android:text="@string/raise_peugeot_left"
+            android:textColor="@color/black"
+            android:textSize="@dimen/x22" />
+
+        <Button
+            android:id="@+id/btn_menu"
+            android:layout_width="@dimen/x100"
+            android:layout_height="@dimen/y60"
+            android:layout_above="@+id/btn_right"
+            android:layout_centerHorizontal="true"
+            android:text="@string/raise_peugeot_menu"
+            android:textColor="@color/black"
+            android:textSize="@dimen/x25" />
+
+        <Button
+            android:id="@+id/btn_mode"
+            android:layout_width="@dimen/x100"
+            android:layout_height="@dimen/y60"
+            android:layout_above="@+id/btn_down"
+            android:layout_alignLeft="@+id/btn_menu"
+            android:text="@string/raise_peugeot_mode"
+            android:textColor="@color/black"
+            android:textSize="@dimen/x25" />
+
+        <Button
+            android:id="@+id/btn_dark"
+            android:layout_width="@dimen/x100"
+            android:layout_height="@dimen/y60"
+            android:layout_above="@+id/btn_right"
+            android:layout_marginLeft="@dimen/x62"
+            android:layout_toRightOf="@+id/btn_menu"
+            android:text="@string/raise_peugeot_dark"
+            android:textColor="@color/black"
+            android:textSize="@dimen/x25" />
+
+        <Button
+            android:id="@+id/btn_esc"
+            android:layout_width="@dimen/x100"
+            android:layout_height="@dimen/y60"
+            android:layout_alignBaseline="@+id/btn_mode"
+            android:layout_alignBottom="@+id/btn_mode"
+            android:layout_alignLeft="@+id/btn_dark"
+            android:text="@string/raise_peugeot_esc"
+            android:textColor="@color/black"
+            android:textSize="@dimen/x25" />
+
+        <Button
+            android:id="@+id/btn_down"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/btn_ok"
+            android:layout_alignLeft="@id/btn_ok"
+            android:layout_centerVertical="true"
+            android:text="@string/raise_peugeot_down"
+            android:textColor="@color/black"
+            android:textSize="@dimen/x22" />
+        
+    </RelativeLayout>
+
+</LinearLayout>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="wrap_content"
+	android:layout_height="wrap_content">
+
+	<android.support.constraint.ConstraintLayout
+		android:layout_width="877.5px"
+		android:layout_height="499.2px"
+		android:background="@drawable/radar_pop">
+
+		<com.hcn.autocan.View.RadarView
+			android:id="@+id/radarview1"
+			android:layout_marginTop="50.0px"
+			android:layout_marginStart="16.0px"
+			android:layout_width="812.5px"
+			android:layout_height="379.2px"
+			app:layout_constraintStart_toStartOf="parent"
+			app:layout_constraintEnd_toEndOf="parent"
+			app:layout_constraintTop_toTopOf="parent"
+			app:layout_constraintBottom_toBottomOf="parent"/>
+		<TextView
+			android:id="@+id/radar_text"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_gravity="bottom"
+			android:textColor="@color/white"
+			android:text="----"
+			android:visibility="gone"
+			tools:ignore="MissingConstraints" />
+		<ImageButton
+			android:id="@+id/closeradar"
+			android:layout_width="100.0px"
+			android:layout_height="96.0px"
+			android:layout_gravity="right"
+			android:background="@android:color/transparent"
+			android:src="@drawable/doorclose"
+			app:layout_constraintEnd_toEndOf="parent"
+			app:layout_constraintTop_toTopOf="parent"/>
+
+
+	</android.support.constraint.ConstraintLayout>
+</FrameLayout>

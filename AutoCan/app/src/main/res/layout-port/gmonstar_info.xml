@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" >
+ <Button
+        android:id="@+id/btn_reboot_onstar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+         android:layout_marginLeft="20dp"
+        android:layout_marginTop="32dp"
+        android:background="@drawable/can_onstar"
+          />
+    
+
+    <TextView
+        android:id="@+id/tv_boot_onstar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="@string/hw_gm_onstar_boot"
+        android:layout_below="@+id/btn_reboot_onstar"
+        android:textColor="@color/white"
+        android:layout_marginLeft="30dp"
+        android:textSize="22sp" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true" 
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="250dp"
+        android:layout_marginLeft="20dp"
+        android:orientation="vertical"
+         >
+ <LinearLayout
+        android:layout_width="wrap_content"
+       android:layout_height="40dp" 
+       android:layout_marginTop="10dp" >
+
+        <TextView
+            android:id="@+id/textView1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="30dp"
+            android:text="@string/hw_gm_onstar_warn_info" />
+
+        <TextView
+            android:id="@+id/tv_warn_info"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="30dp"  />
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="wrap_content"
+       android:layout_height="40dp"
+       android:layout_marginTop="10dp"  >
+
+        <TextView
+            android:id="@+id/textView4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="30dp"
+            android:text="@string/hw_gm_onstar_priv_num" />
+
+        <TextView
+            android:id="@+id/tv_onstar_priv_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="30dp" />
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:visibility="gone"  >
+
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="30dp"
+            android:text="@string/hw_gm_onstar_bt_name" />
+
+        <TextView
+            android:id="@+id/tv_onstar_bt_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="30dp"  />
+
+    </LinearLayout>
+     <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp" 
+        android:visibility="gone"  >
+
+        <TextView
+            android:id="@+id/textView3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="30dp"
+            android:text="@string/hw_gm_onstar_bt_pwd" />
+
+        <TextView
+            android:id="@+id/tv_onstar_bt_pwd"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="30dp"/>
+
+    </LinearLayout>
+     <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"  
+        android:layout_marginTop="10dp" 
+        android:orientation="horizontal"
+        android:visibility="gone" >
+
+          <Button
+            android:id="@+id/btn_onstar_bt_pair"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="30dp"
+            android:text="@string/hw_gm_onstar_bt_pair" />
+  		<Button
+            android:id="@+id/btn_onstar_bt_del"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="30dp"
+            android:text="@string/hw_gm_onstar_bt_del" />
+
+    </LinearLayout>
+    
+    </LinearLayout>
+
+   
+
+</RelativeLayout>

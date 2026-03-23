@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+    
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal" >
+
+        <Button
+            android:id="@+id/btn_key1"
+            style="@style/MainButtonStyle"
+            android:layout_width="@dimen/x121"
+            android:layout_height="@dimen/y90"
+            android:background="@drawable/key01_bg" />
+
+        <Button
+            android:id="@+id/btn_key2"
+            style="@style/MainButtonStyle"
+            android:layout_width="@dimen/x120"
+            android:layout_height="@dimen/y90"
+            android:background="@drawable/key02_bg" />
+
+        <Button
+            android:id="@+id/btn_key3"
+            style="@style/MainButtonStyle"
+            android:layout_width="@dimen/x122"
+            android:layout_height="@dimen/y90"
+            android:background="@drawable/key03_bg" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal" >
+
+        <Button
+            android:id="@+id/btn_key4"
+            style="@style/MainButtonStyle"
+            android:layout_width="@dimen/x121"
+            android:layout_height="@dimen/y90"
+            android:background="@drawable/key04_bg" />
+
+        <Button
+            android:id="@+id/btn_key5"
+            style="@style/MainButtonStyle"
+            android:layout_width="@dimen/x120"
+            android:layout_height="@dimen/y90"
+            android:background="@drawable/key05_bg" />
+
+        <Button
+            android:id="@+id/btn_key6"
+            style="@style/MainButtonStyle"
+            android:layout_width="@dimen/x122"
+            android:layout_height="@dimen/y90"
+            android:background="@drawable/key06_bg" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal" >
+
+        <Button
+            android:id="@+id/btn_key7"
+            style="@style/MainButtonStyle"
+            android:layout_width="@dimen/x121"
+            android:layout_height="@dimen/y90"
+            android:background="@drawable/key07_bg" />
+
+        <Button
+            android:id="@+id/btn_key8"
+            style="@style/MainButtonStyle"
+            android:layout_width="@dimen/x120"
+            android:layout_height="@dimen/y90"
+            android:background="@drawable/key08_bg" />
+
+        <Button
+            android:id="@+id/btn_key9"
+            style="@style/MainButtonStyle"
+            android:layout_width="@dimen/x122"
+            android:layout_height="@dimen/y90"
+            android:background="@drawable/key09_bg" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal" >
+
+        <Button
+            android:id="@+id/btn_keya"
+            style="@style/MainButtonStyle"
+            android:layout_width="@dimen/x121"
+            android:layout_height="@dimen/y90"
+            android:background="@drawable/key0a_bg" />
+
+        <Button
+            android:id="@+id/btn_key0"
+            style="@style/MainButtonStyle"
+            android:layout_width="@dimen/x120"
+            android:layout_height="@dimen/y90"
+            android:background="@drawable/key00_bg" />
+
+        <Button
+            android:id="@+id/btn_keyb"
+            style="@style/MainButtonStyle"
+            android:layout_width="@dimen/x122"
+            android:layout_height="@dimen/y90"
+            android:background="@drawable/key0b_bg" />
+    </LinearLayout>
+    
+
+</LinearLayout>

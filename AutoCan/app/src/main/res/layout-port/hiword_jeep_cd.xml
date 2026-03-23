@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/CanCDPage"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center" >
+
+    <RelativeLayout
+        android:id="@+id/CanCDLoadingPage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:visibility="invisible" >
+
+        <TextView
+            android:id="@+id/CD_Remind"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_centerVertical="true"
+            android:textSize="60dp" />
+
+        <ProgressBar
+            android:id="@+id/CD_Remind_Pro"
+            style="?android:attr/progressBarStyleLarge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_above="@+id/CD_Remind"
+            android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/CanCDNomalPage"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:visibility="visible" >
+
+          <ImageView
+            android:id="@+id/CD_Image"
+            android:layout_width="174dp"
+            android:layout_height="260dp"
+            android:layout_marginLeft="40dp"
+            android:layout_marginTop="60dp"
+            android:background="@drawable/cd_img" />
+         <TextView
+            android:id="@+id/CD_SongNameText"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_alignLeft="@+id/CD_Image"
+            android:layout_marginLeft="230dp"
+            android:layout_marginTop="60dp"
+            android:gravity="left"
+            android:textSize="45px" />
+        
+         <ImageView
+            android:id="@+id/CD_ImgAlbum"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_alignTop="@+id/CD_SongNameText"
+            android:layout_marginLeft="300dp"
+            android:layout_marginTop="100dp"
+            android:background="@drawable/usb_album" />
+
+        <TextView
+            android:id="@+id/CD_SongAlbumText"
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:layout_alignLeft="@+id/CD_ImgAlbum"
+            android:layout_marginLeft="30dp"
+            android:layout_marginTop="160dp"
+            android:gravity="left"
+            android:textSize="25px" />
+
+          <ImageView
+            android:id="@+id/CD_ImgMusic"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_alignTop="@+id/CD_ImgAlbum"
+            android:layout_marginLeft="300dp"
+            android:layout_marginTop="80dp"
+            android:background="@drawable/usb_music" />
+
+        <TextView
+            android:id="@+id/CD_SongMusicText"
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:layout_alignLeft="@+id/CD_ImgMusic"
+            android:layout_marginLeft="30dp"
+            android:layout_marginTop="240dp"
+            android:gravity="left"
+            android:textSize="25px" />
+        <TextView
+            android:id="@+id/CD_FileNum"
+            android:layout_width="100dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="30dp"
+            android:layout_marginTop="325dp"
+            android:textSize="20sp" />
+         <ProgressBar
+            android:id="@+id/cd_TimeProgressBar"
+            style="@android:style/Widget.ProgressBar.Horizontal"
+            android:layout_width="500dp"
+            android:layout_height="20dp"
+                 android:layout_marginLeft="140dp"
+            android:layout_marginTop="330dp"
+            android:background="@drawable/usb_progressbar"
+            android:max="100" />
+        <TextView
+            android:id="@+id/CD_CurrTime"
+            android:layout_width="120dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="15dp"
+            android:layout_marginTop="325dp"
+            android:layout_toRightOf="@+id/cd_TimeProgressBar"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/CD_TotalNum"
+            android:layout_width="100dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="30dp"
+            android:layout_marginTop="385dp"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/CD_TotalCDNum"
+            android:layout_width="100dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="140dp"
+            android:layout_marginTop="385dp"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/CD_MusicPrev"
+            android:layout_width="153dp"
+            android:layout_height="83dp"
+            android:layout_alignParentBottom="true"
+            android:layout_alignParentLeft="true"
+            android:background="@drawable/usb_frbtn" />
+
+        <Button
+            android:id="@+id/CD_MusicNext"
+            android:layout_width="153dp"
+            android:layout_height="83dp"
+            android:layout_alignParentBottom="true"
+            android:layout_toRightOf="@+id/CD_MusicPlay"
+            android:background="@drawable/usb_ffbtn" />
+
+
+
+        <Button
+            android:id="@+id/CD_MusicShowList"
+            android:layout_width="153dp"
+            android:layout_height="83dp"
+            android:layout_alignParentBottom="true"
+            android:layout_toRightOf="@+id/CD_MusicPlayMode"
+            android:background="@drawable/usb_list"
+            />
+        <Button
+            android:id="@+id/CD_MusicPlay"
+            android:layout_width="153dp"
+            android:layout_height="83dp"
+            android:layout_alignParentBottom="true"
+            android:layout_toRightOf="@+id/CD_MusicPrev"
+            android:background="@drawable/usb_play" />
+
+   
+
+         <Button
+            android:id="@+id/CD_MusicPlayMode"
+            android:layout_width="155dp"
+            android:layout_height="83dp"
+            android:layout_alignParentBottom="true"
+            android:layout_toRightOf="@+id/CD_MusicNext"
+            android:background="@drawable/usb_cycle" />
+
+        
+
+    </RelativeLayout>
+
+</RelativeLayout>

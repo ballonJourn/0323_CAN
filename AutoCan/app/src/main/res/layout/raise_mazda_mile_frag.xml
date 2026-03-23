@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/page_reserve"
+        android:layout_width="match_parent"
+        android:gravity="center"
+        android:layout_height="@dimen/y465"
+        android:layout_marginTop="@dimen/y25"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_marginTop="@dimen/y25"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <TextView
+                android:layout_width="@dimen/x160"
+                android:layout_height="@dimen/y80"
+                android:layout_centerVertical="true"
+                android:textSize="@dimen/x26"
+                android:layout_marginRight="@dimen/x60"
+                android:textColor="@color/white"
+                android:text="@string/next_service_distance"
+                android:gravity="center"/>
+            <EditText
+                android:id="@+id/service_distance"
+                android:textSize="@dimen/x26"
+                android:textColor="@color/black"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y50"
+                android:digits="0123456789."
+                android:gravity="center"
+                android:imeOptions="flagNoFullscreen|flagNoExtractUi"
+                android:text="@string/mazda_input_defual"
+                android:maxLength="5"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:textSize="@dimen/x26"
+                android:textColor="@color/white"
+                android:text="@string/km"
+                android:gravity="center"/>
+            <Button
+                android:id="@+id/service_distance_ok"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginLeft="@dimen/x20"
+                android:text="@string/OK"
+                android:textSize="@dimen/x24"
+                android:textColor="@color/white"
+                android:background="@drawable/air_btn_bg"/>
+        </LinearLayout>
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/y180"
+            android:layout_marginTop="@dimen/y15">
+
+            <TextView
+                android:id="@+id/text_preserve_time"
+                android:layout_width="@dimen/x160"
+                android:layout_height="@dimen/y80"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="@dimen/x10"
+                android:textSize="@dimen/x26"
+                android:textColor="@color/white"
+                android:text="@string/next_service_date"
+                android:gravity="center"/>
+
+            <TextView
+                android:id="@+id/service_year"
+                android:layout_width="@dimen/x80"
+                android:layout_height="@dimen/y60"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="@dimen/x25"
+                android:layout_toRightOf="@id/text_preserve_time"
+                android:background="#2F3F58"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x24"
+                android:gravity="center"/>
+
+            <TextView
+                android:id="@+id/from_diveder"
+                android:layout_width="@dimen/x40"
+                android:layout_height="@dimen/y60"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_toRightOf="@id/service_year"
+                android:gravity="center"
+                android:text="@string/year"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x24" />
+
+            <TextView
+                android:id="@+id/service_month"
+                android:layout_width="@dimen/x80"
+                android:layout_height="@dimen/y60"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="@dimen/x15"
+                android:background="#2F3F58"
+                android:textSize="@dimen/x24"
+                android:textColor="@color/white"
+                android:layout_toRightOf="@id/from_diveder"
+                android:gravity="center"/>
+
+            <TextView
+                android:id="@+id/text_to"
+                android:layout_width="@dimen/x40"
+                android:layout_height="@dimen/y60"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="@dimen/x15"
+                android:textSize="@dimen/x24"
+                android:textColor="@color/white"
+                android:layout_toRightOf="@id/service_month"
+                android:text="@string/month"
+                android:gravity="center"/>
+
+            <TextView
+                android:id="@+id/service_date"
+                android:layout_width="@dimen/x80"
+                android:layout_height="@dimen/y60"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="@dimen/x15"
+                android:background="#2F3F58"
+                android:textSize="@dimen/x24"
+                android:textColor="@color/white"
+                android:layout_toRightOf="@id/text_to"
+                android:gravity="center"/>
+
+            <TextView
+                android:id="@+id/to_divider"
+                android:layout_width="@dimen/x40"
+                android:layout_height="@dimen/y60"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="@dimen/x15"
+                android:textSize="@dimen/x24"
+                android:textColor="@color/white"
+                android:layout_toRightOf="@id/service_date"
+                android:text="@string/date"
+                android:gravity="center"/>
+
+            <Button
+                android:id="@+id/add_service_year"
+                android:layout_width="@dimen/x80"
+                android:layout_height="@dimen/y80"
+                android:layout_above="@id/service_year"
+                android:layout_marginLeft="@dimen/x196"
+                android:layout_marginEnd="0dp"
+                android:layout_marginBottom="@dimen/y5"
+                android:background="@drawable/air_btn_black_bg"
+                android:gravity="center"
+                android:text="@string/add"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x18" />
+
+            <Button
+                android:id="@+id/sub_service_year"
+                android:layout_width="@dimen/x80"
+                android:layout_height="@dimen/y80"
+                android:layout_below="@id/service_year"
+                android:layout_marginLeft="@dimen/x196"
+                android:layout_marginTop="@dimen/y5"
+                android:background="@drawable/air_btn_black_bg"
+                android:gravity="center"
+                android:text="@string/sub"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x16" />
+            <Button
+                android:id="@+id/add_service_month"
+                android:layout_width="@dimen/x80"
+                android:layout_height="@dimen/y80"
+                android:layout_marginBottom="@dimen/y5"
+                android:layout_marginLeft="@dimen/x346"
+                android:text="@string/add"
+                android:textSize="@dimen/x18"
+                android:textColor="@color/white"
+                android:background="@drawable/air_btn_black_bg"
+                android:gravity="center"
+                android:layout_above="@id/service_year"/>
+
+            <Button
+                android:id="@+id/sub_service_month"
+                android:layout_width="@dimen/x80"
+                android:layout_height="@dimen/y80"
+                android:layout_marginTop="@dimen/y5"
+                android:layout_marginLeft="@dimen/x346"
+                android:text="@string/sub"
+                android:textSize="@dimen/x16"
+                android:textColor="@color/white"
+                android:background="@drawable/air_btn_black_bg"
+                android:gravity="center"
+                android:layout_below="@id/service_year"/>
+
+            <Button
+                android:id="@+id/add_service_date"
+                android:layout_width="@dimen/x80"
+                android:layout_height="@dimen/y80"
+                android:layout_marginBottom="@dimen/y5"
+                android:layout_marginLeft="@dimen/x496"
+                android:text="@string/add"
+                android:textSize="@dimen/x18"
+                android:textColor="@color/white"
+                android:background="@drawable/air_btn_black_bg"
+                android:gravity="center"
+                android:layout_above="@id/service_year"/>
+
+            <Button
+                android:id="@+id/sub_service_date"
+                android:layout_width="@dimen/x80"
+                android:layout_height="@dimen/y80"
+                android:layout_marginTop="@dimen/y5"
+                android:layout_marginLeft="@dimen/x496"
+                android:text="@string/sub"
+                android:textSize="@dimen/x16"
+                android:textColor="@color/white"
+                android:background="@drawable/air_btn_black_bg"
+                android:gravity="center"
+                android:layout_below="@id/service_year"/>
+
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/y35"
+            android:orientation="horizontal">
+            <Spinner
+                android:id="@+id/sp_service_menu"
+                android:layout_width="@dimen/x260"
+                android:layout_height="@dimen/y60"
+                android:entries="@array/next_service_menu"/>
+            <Spinner
+                android:id="@+id/sp_service_reset"
+                android:layout_width="@dimen/x160"
+                android:layout_height="@dimen/y60"
+                android:entries="@array/next_service_reset"
+                android:layout_marginLeft="@dimen/x140"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

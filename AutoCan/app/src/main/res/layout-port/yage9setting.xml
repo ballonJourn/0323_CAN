@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/kmrsettingpage"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ListView
+        android:id="@+id/kmrcansetlistView"
+        android:layout_width="match_parent"
+        android:layout_height="640dp"
+        android:layout_marginLeft="100dp"
+        android:layout_marginRight="100dp"
+		android:layout_gravity="center_horizontal"
+        android:divider="@drawable/divider_horizontal_bg"
+        android:scrollbars="none"
+        android:visibility="visible" />
+    <LinearLayout 
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:layout_marginTop="660dp"
+        android:gravity="center_vertical"
+        android:layout_marginLeft="50dp"
+        android:layout_marginRight="50dp">
+        <TextView 
+            android:id="@+id/tv_text_bright"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/Yage_Brightness"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            android:gravity="center"
+            android:layout_marginLeft="55dp"/>
+        <Button 
+            android:id="@+id/yage_dec"
+            android:layout_width="60dp"
+            android:layout_height="50dp"
+            android:text="@string/Yage_dec"
+            android:textColor="@color/black"
+            android:textSize="24sp"
+            android:layout_marginLeft="160dp"/>
+        <TextView 
+            android:id="@+id/yage_brightness"
+            android:layout_width="120dp"
+            android:layout_height="50dp"
+            android:text="@string/HDF1_0"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            android:gravity="center"
+            android:layout_marginLeft="60dp"/>
+        <Button 
+            android:id="@+id/yage_add"
+            android:layout_width="60dp"
+            android:layout_height="50dp"
+            android:text="@string/Yage_add"
+            android:textColor="@color/black"
+            android:textSize="24sp"
+            android:layout_marginLeft="60dp"/>
+        
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/groupCtrlon"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:visibility="invisible">
+
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+
+            android:background="@drawable/diagnosis_bg"
+            android:visibility="visible" />
+
+        <Button
+            android:id="@+id/kmradd"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="660dp"
+            android:layout_marginTop="235dp"
+            android:background="@drawable/kmraddselector"
+            android:visibility="visible" />
+
+        <Button
+            android:id="@+id/kmrsub"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="270dp"
+            android:layout_marginTop="235dp"
+            android:background="@drawable/kmrsubselector"
+            android:visibility="visible" />
+
+        <TextView
+            android:id="@+id/setdatatext"
+            android:layout_width="280dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:textSize="@dimen/kmr_set_txt_size"
+            android:visibility="visible" />
+
+        <Button
+            android:id="@+id/kmrreturn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="680dp"
+            android:layout_marginTop="145dp"
+            android:background="@drawable/kmrbackselector"
+            android:visibility="visible" />
+
+        <Button
+            android:id="@+id/kmrsecond"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:background="@drawable/kmrejectselector"
+            android:gravity="center"
+            android:paddingBottom="2dp"
+            android:paddingLeft="2dp"
+            android:paddingRight="2dp"
+            android:paddingTop="2dp"
+            android:text="@string/OFF"
+            android:textColor="#ffffffff"
+            android:textSize="@dimen/kmr_set_txt_size"
+            android:visibility="gone" />
+        
+         <Button
+             android:id="@+id/btnResetEnter"
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:layout_marginLeft="560dp"
+             android:layout_marginTop="235dp"
+             android:background="@drawable/kmrejectselector"
+             android:gravity="center"
+             android:text="@string/OK"
+             android:textColor="#ffffffff"
+             android:textSize="@dimen/kmr_set_txt_size"
+             android:visibility="gone" />
+
+        <Button
+            android:id="@+id/btnResetCancel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="380dp"
+            android:layout_marginTop="235dp"
+            android:background="@drawable/kmrejectselector"
+            android:gravity="center"
+            android:text="@string/Cancel"
+            android:textColor="#ffffffff"
+            android:textSize="@dimen/kmr_set_txt_size"
+            android:visibility="gone" />
+
+    </FrameLayout>
+    
+
+</FrameLayout>

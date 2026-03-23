@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+    <android.support.v4.view.ViewPager
+        android:id="@+id/viewPager"
+        android:layout_width="@dimen/x650"
+        android:layout_height="@dimen/y560"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/y20"
+        android:layout_marginLeft="@dimen/x10"
+        android:layout_marginRight="@dimen/x10">
+    </android.support.v4.view.ViewPager>
+
+    <Button
+        android:id="@+id/btn_left"
+        android:layout_width="@dimen/x64"
+        android:layout_height="@dimen/y143"
+        android:layout_toLeftOf="@id/viewPager"
+        android:background="@drawable/sync_control_l"
+        android:layout_centerVertical="true"/>
+
+    <Button
+        android:id="@+id/btn_right"
+        android:layout_width="@dimen/x66"
+        android:layout_height="@dimen/y143"
+        android:layout_toRightOf="@id/viewPager"
+        android:background="@drawable/sync_control_r"
+        android:layout_centerVertical="true"/>
+
+</RelativeLayout>

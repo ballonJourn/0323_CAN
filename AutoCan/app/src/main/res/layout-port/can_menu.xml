@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent" >
+
+    <LinearLayout
+        android:id="@+id/menu_layout1"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:orientation="vertical" 
+        android:visibility="gone">
+
+        <GridView
+            android:id="@+id/can_menu_gridview"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:layout_weight="8"
+            android:cacheColorHint="#00000000"
+            android:listSelector="#00000000"
+            android:numColumns="5"
+            android:paddingTop="35dp"
+            android:scrollbars="none"
+            android:verticalSpacing="35dp" >
+        </GridView>
+
+        <FrameLayout
+            android:layout_width="fill_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal" >
+
+            <Button
+                android:id="@+id/carversion"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom"
+                android:background="@android:color/transparent"
+                android:text="@string/carVersion"
+                android:textColor="@color/main_menu_txt_color"
+                android:textSize="35sp" 
+                android:layout_marginLeft="20dp"
+                android:layout_marginBottom="10dp"/>
+
+    		<LinearLayout
+    		    android:id="@+id/pm_layout"
+   		      	android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="right|bottom"
+                android:layout_marginRight="150dp"
+                android:layout_marginBottom="10dp"
+    		    android:orientation="horizontal"
+    		    android:visibility="gone" >
+
+             	<ImageView
+             	    android:id="@+id/pm_view"
+             	    android:layout_width="wrap_content"
+             	    android:layout_height="wrap_content"
+             	    android:layout_gravity="center_vertical"
+             	    android:src="@drawable/pm_green" />
+
+            	<TextView
+            	    android:layout_width="wrap_content"
+            	    android:layout_height="wrap_content"
+            	    android:layout_gravity="center_horizontal"
+            	    android:layout_marginLeft="4dp"
+            	    android:singleLine="true"
+            	    android:text="@string/pm2_5"
+            	    android:textColor="#FFFFFF"
+            	    android:textSize="35sp" />
+
+            </LinearLayout>
+            <TextView
+                android:id="@+id/outdoortemp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="right|bottom"
+                android:singleLine="true"
+                android:textColor="#FFFFFF"
+                android:textSize="35sp" 
+                android:layout_marginRight="20dp"
+                android:layout_marginBottom="10dp"/>
+        </FrameLayout>
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/menu_layout2"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:visibility="visible"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/carversion_only"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:background="@android:color/transparent"
+            android:text="@string/carVersion"
+            android:textColor="@color/main_menu_txt_color"
+            android:textSize="45sp" />
+
+        <TextView
+            android:id="@+id/outdoortemp1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="right|bottom"
+            android:layout_marginBottom="10dp"
+            android:layout_marginRight="20dp"
+            android:singleLine="true"
+            android:textColor="#FFFFFF"
+            android:textSize="35sp" />
+    </FrameLayout>
+	<TextView
+                android:id="@+id/showCanSet"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_gravity="right|bottom"
+                android:singleLine="true"
+                android:textSize="35sp" />
+</FrameLayout>

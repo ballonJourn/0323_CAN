@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/total_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+     >
+    <RelativeLayout
+        android:id="@+id/videoPanoramaExit"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:visibility="invisible" >
+
+        <ImageButton
+            android:id="@+id/PanoramaExit"
+            android:layout_width="@dimen/x60"
+            android:layout_height="@dimen/y56"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentTop="true"
+            android:layout_marginRight="0dp"
+            android:layout_marginTop="0dp"
+            android:background="#00000000"
+            android:src="@drawable/kmrbackselector"
+            android:visibility="visible" />
+        
+        <ImageButton
+            android:id="@+id/PanoramaMenu"
+			android:layout_width="@dimen/x60"
+			android:layout_height="@dimen/y56"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentTop="true" 
+            android:layout_marginLeft="@dimen/x10"
+            android:layout_marginTop="@dimen/y5"
+            android:background="#00000000"
+            android:src="@drawable/menu_avm_selector"
+            android:visibility="visible" />
+        
+        
+    <!-- xcj Raise test new funtion -->
+     	<RelativeLayout 
+	            android:id="@+id/rl_avm_set_conent"
+	            android:layout_width="@dimen/x360"
+		        android:layout_height="wrap_content"
+		        android:visibility="invisible"
+                android:layout_alignParentLeft="true"
+                android:layout_alignParentTop="true" 
+                android:layout_marginLeft="@dimen/x150"
+                android:layout_marginTop="@dimen/y40"
+            > 
+               <LinearLayout 
+                        android:layout_width="match_parent"
+	                    android:layout_height="match_parent"
+	                    android:orientation="vertical"
+	                    >
+                <RelativeLayout 
+                            android:id="@+id/rl_avm_set_1" 
+                            android:layout_width="match_parent"
+		                    android:layout_height="@dimen/y48"
+		                    android:gravity="center_vertical"
+		                    android:background="@drawable/button_bgp"
+		                    android:layout_marginTop="@dimen/y4"
+		                    android:clickable="true">
+	                <TextView 
+	                        android:layout_width="wrap_content"
+		                    android:layout_height="wrap_content" 
+		                    android:text="@string/t70_avm_autoin"
+		                    android:textColor="@android:color/white"
+							android:textSize="@dimen/x32"
+		                    android:layout_marginLeft="@dimen/x15"
+		                    
+		             />
+	                <ImageView 
+	                       android:id="@+id/iv_avm_set_1" 
+	                       android:layout_width="@dimen/x32"
+		                   android:layout_height="@dimen/y48"
+		                   android:src="@drawable/checkbox_n"
+		                   android:layout_alignParentRight="true"
+		                   android:layout_marginRight="@dimen/x15"/>
+                </RelativeLayout>
+                <View  
+		            android:layout_width="match_parent"  
+		            android:layout_height="@dimen/y2"  
+		            android:background="@color/line_color" 
+		            android:layout_marginLeft="@dimen/x20"
+		            android:layout_marginRight="@dimen/x20"
+		            
+		            />  
+            
+             
+    
+                <RelativeLayout 
+                            android:id="@+id/rl_avm_set_2" 
+                            android:layout_width="match_parent"
+		                    android:layout_height="@dimen/y48"
+		                    android:gravity="center_vertical"
+		                    android:background="@drawable/button_bgp"
+		                    android:layout_marginTop="@dimen/y10"
+		                    android:clickable="true">
+	                <TextView 
+	                        android:layout_width="wrap_content"
+		                    android:layout_height="wrap_content" 
+		                    android:text="@string/t70_avm_firstrunin"
+		                    android:textColor="@android:color/white"
+							android:textSize="@dimen/x32"
+		                    android:layout_marginLeft="@dimen/x15"
+		                    
+		             />
+	                <ImageView 
+	                       android:id="@+id/iv_avm_set_2" 
+	                       android:layout_width="@dimen/x32"
+		                   android:layout_height="@dimen/y48"
+		                   android:src="@drawable/checkbox_n"
+		                   android:layout_alignParentRight="true"
+		                   android:layout_marginRight="@dimen/x15"/>
+                </RelativeLayout>
+                 <View  
+		            android:layout_width="match_parent"  
+		            android:layout_height="@dimen/y2"  
+		            android:background="@color/line_color"
+		            android:layout_marginLeft="@dimen/x20"
+		            android:layout_marginRight="@dimen/x20" 
+		              />   
+                <RelativeLayout 
+                            android:id="@+id/rl_avm_set_3" 
+                            android:layout_width="match_parent"
+		                    android:layout_height="@dimen/y48"
+		                    android:gravity="center_vertical"
+		                    android:background="@drawable/button_bgp"
+		                    android:layout_marginTop="@dimen/y10"
+		                    android:clickable="true">
+	                <TextView 
+	                        android:layout_width="wrap_content"
+		                    android:layout_height="wrap_content" 
+		                    android:text="@string/t70_avm_logo"
+		                    android:textColor="@android:color/white"
+							android:textSize="@dimen/x32"
+		                    android:layout_marginLeft="@dimen/x15"
+		                    
+		             />
+	                <ImageView 
+	                       android:id="@+id/iv_avm_set_3" 
+	                       android:layout_width="@dimen/x34"
+		                   android:layout_height="@dimen/y28"
+		                   android:src="@drawable/checkbox_n"
+		                   android:layout_alignParentRight="true"
+		                   android:layout_marginRight="@dimen/x15"/>
+                </RelativeLayout>               
+                                
+                 <View  
+		            android:layout_width="match_parent"  
+		            android:layout_height="@dimen/y2"
+		            android:layout_marginLeft="@dimen/x20"
+		            android:layout_marginRight="@dimen/x20"
+		            android:background="@color/line_color" />  
+      
+     
+                <RelativeLayout 
+                            android:id="@+id/rl_avm_set_5" 
+                            android:layout_width="match_parent"
+		                    android:layout_height="@dimen/y48"
+		                    android:gravity="center_vertical"
+		                    android:background="@drawable/button_bgp"
+		                    android:layout_marginTop="@dimen/y10"
+		                    android:clickable="true">
+	                <TextView 
+	                        android:layout_width="wrap_content"
+		                    android:layout_height="wrap_content" 
+		                    android:text="@string/t70_avm_leftturnin"
+		                    android:textColor="@android:color/white"
+							android:textSize="@dimen/x32"
+		                    android:layout_marginLeft="@dimen/x15"
+		                    
+		             />
+	                <ImageView 
+	                       android:id="@+id/iv_avm_set_5" 
+	                       android:layout_width="@dimen/x34"
+		                   android:layout_height="@dimen/y28"
+		                   android:src="@drawable/checkbox_n"
+		                   android:layout_alignParentRight="true"
+		                   android:layout_marginRight="@dimen/x15"/>
+                </RelativeLayout>  	             
+                
+               <View  
+		            android:layout_width="match_parent"  
+		            android:layout_height="@dimen/y2"
+		            android:layout_marginLeft="@dimen/x20"
+		            android:layout_marginRight="@dimen/x20"
+		            android:background="@color/line_color" />  
+  
+	             
+                <RelativeLayout 
+                            android:id="@+id/rl_avm_set_6" 
+                            android:layout_width="match_parent"
+		                    android:layout_height="@dimen/y48"
+		                    android:gravity="center_vertical"
+		                    android:background="@drawable/button_bgp"
+		                    android:layout_marginTop="@dimen/y10"
+		                    android:clickable="true">
+	                <TextView 
+	                        android:layout_width="wrap_content"
+		                    android:layout_height="wrap_content" 
+		                    android:text="@string/t70_avm_rightturnin"
+							android:textSize="@dimen/x32"
+		                    android:textColor="@android:color/white"
+		                    android:layout_marginLeft="@dimen/x15"
+		                    
+		             />
+	                <ImageView 
+	                       android:id="@+id/iv_avm_set_6" 
+	                       android:layout_width="@dimen/x34"
+		                   android:layout_height="@dimen/y28"
+		                   android:src="@drawable/checkbox_n"
+		                   android:layout_alignParentRight="true"
+		                   android:layout_marginRight="@dimen/x15"/>
+                </RelativeLayout>                  
+              <View  
+		            android:layout_width="match_parent"  
+		            android:layout_height="@dimen/y2"
+		            android:layout_marginLeft="@dimen/x20"
+		            android:layout_marginRight="@dimen/x20"
+		            android:background="@color/line_color" />   
+                <RelativeLayout 
+                            android:id="@+id/rl_avm_set_7" 
+                            android:layout_width="match_parent"
+		                    android:layout_height="@dimen/y48"
+		                    android:gravity="center_vertical"
+		                    android:background="@drawable/button_bgp"
+		                    android:layout_marginTop="@dimen/y10"
+		                    android:clickable="true">
+	                <TextView 
+	                        android:layout_width="wrap_content"
+		                    android:layout_height="wrap_content" 
+		                    android:text="@string/t70_avm_epin"
+							android:textSize="@dimen/x32"
+		                    android:textColor="@android:color/white"
+		                    android:layout_marginLeft="@dimen/x15"
+		                    
+		             />
+	                <ImageView 
+	                       android:id="@+id/iv_avm_set_7" 
+	                       android:layout_width="@dimen/x34"
+		                   android:layout_height="@dimen/y28"
+		                   android:src="@drawable/checkbox_n"
+		                   android:layout_alignParentRight="true"
+		                   android:layout_marginRight="@dimen/x15"/>
+                </RelativeLayout>    	             
+                
+	           <View  
+		            android:layout_width="match_parent"  
+		            android:layout_height="@dimen/y2"
+		            android:layout_marginLeft="@dimen/x20"
+		            android:layout_marginRight="@dimen/x20"
+		            android:background="@color/line_color" /> 
+                <RelativeLayout 
+                            android:id="@+id/rl_avm_set_8"
+                            android:layout_width="match_parent"
+		                    android:layout_height="@dimen/y48"
+		                    android:gravity="center_vertical"
+		                    android:background="@drawable/button_bgp"
+		                    android:layout_marginTop="@dimen/y10"
+		                    android:clickable="true">
+	                <TextView 
+	                        android:layout_width="wrap_content"
+		                    android:layout_height="wrap_content"
+							android:textSize="@dimen/x32"
+		                    android:text="@string/t70_avm_runin"
+		                    android:textColor="@android:color/white"
+		                    android:layout_marginLeft="@dimen/x15"
+		                    
+		             />
+	                <ImageView 
+	                       android:id="@+id/iv_avm_set_8" 
+	                       android:layout_width="@dimen/x34"
+		                   android:layout_height="@dimen/y28"
+		                   android:src="@drawable/checkbox_n"
+		                   android:layout_alignParentRight="true"
+		                   android:layout_marginRight="@dimen/x15"/>
+                </RelativeLayout>      
+                
+                
+                <View  
+		            android:layout_width="match_parent"  
+		            android:layout_height="@dimen/y2"  
+		            android:layout_marginLeft="@dimen/x20"
+		            android:layout_marginRight="@dimen/x20"
+		            android:background="@color/line_color" />  
+     
+                <RelativeLayout 
+                            android:id="@+id/rl_avm_set_4" 
+                            android:layout_width="match_parent"
+		                    android:layout_height="@dimen/y48"
+		                    android:gravity="center_vertical"
+		                    android:background="@drawable/button_bgp"
+		                    android:layout_marginTop="@dimen/y10"
+		                    android:clickable="true">
+	                <TextView 
+	                        android:layout_width="wrap_content"
+		                    android:layout_height="wrap_content" 
+		                    android:text="@string/t70_avm_defaultset"
+							android:textSize="@dimen/x32"
+		                    android:textColor="@android:color/white"
+		                    android:layout_marginLeft="@dimen/x15"
+		                    
+		             />
+	                <ImageView 
+	                       android:id="@+id/iv_avm_set_4" 
+	                       android:layout_width="@dimen/x34"
+		                   android:layout_height="@dimen/y28"
+		                   android:src="@drawable/checkbox_n"
+		                   android:layout_alignParentRight="true"
+		                   android:layout_marginRight="@dimen/x15"
+		                   android:visibility="gone"/>
+                </RelativeLayout> 
+            </LinearLayout>
+        </RelativeLayout>          
+
+        
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/videoPanorama"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:visibility="invisible" >
+
+        <ImageButton
+            android:id="@+id/panorama1"
+            android:layout_width="@dimen/x96"
+            android:layout_height="@dimen/y96"
+            android:layout_marginTop="@dimen/y80"
+            android:src="@drawable/panorama1_n"
+            android:background="#00000000"
+            android:visibility="visible" />
+
+        <ImageButton
+            android:id="@+id/panorama2"
+			android:layout_width="@dimen/x96"
+			android:layout_height="@dimen/y96"
+            android:layout_alignParentLeft="true"
+            android:layout_below="@+id/panorama1"
+            android:src="@drawable/panorama2_n"
+            android:background="#00000000"
+            android:visibility="visible" />
+
+        <ImageButton
+            android:id="@+id/panorama3"
+			android:layout_width="@dimen/x96"
+			android:layout_height="@dimen/y96"
+            android:layout_alignParentLeft="true"
+            android:layout_below="@+id/panorama2"
+            android:src="@drawable/panorama3_n"
+            android:background="#00000000"
+            android:visibility="visible" />
+
+        <ImageButton
+            android:id="@+id/panorama4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentLeft="true"
+            android:layout_below="@+id/panorama3"
+            android:src="@drawable/panorama4_n"
+            android:background="#00000000"
+            android:visibility="visible" />
+
+        <ImageButton
+            android:id="@+id/panorama5"
+			android:layout_width="@dimen/x96"
+			android:layout_height="@dimen/y56"
+            android:layout_alignParentBottom="true"
+            android:layout_marginLeft="@dimen/x10"
+            android:layout_toRightOf="@+id/panorama4"
+            android:src="@drawable/panorama6_n"
+            android:background="#00000000"
+            android:visibility="invisible" />
+    </RelativeLayout>
+    
+
+</FrameLayout>

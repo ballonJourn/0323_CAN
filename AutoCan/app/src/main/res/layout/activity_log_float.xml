@@ -1,0 +1,81 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/x500"
+    android:layout_height="@dimen/y470"
+    android:background="#FF000000"     
+    android:orientation="vertical" >
+
+    <TextView
+        android:id="@+id/textView1"
+        android:gravity="center_horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#4Fd9d2e9"
+        android:textSize="@dimen/y25"
+        android:text="@string/str_log_move" />
+
+    <ScrollView
+        android:layout_marginTop="@dimen/y10"
+        android:id="@+id/srv_log" 
+        android:layout_height="0dp"
+         android:layout_width="match_parent"
+        android:layout_weight="8" >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical" >
+              <TextView
+        android:id="@+id/caninfotext"
+        android:layout_width="fill_parent" 
+        android:layout_height="wrap_content"
+        android:scrollbars="vertical"
+        android:textColor="@color/white"
+        android:textSize="@dimen/y20" />
+        </LinearLayout>
+    </ScrollView>
+
+  
+
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="0dp"
+         android:layout_weight="1"
+        android:layout_gravity="center"
+        android:orientation="horizontal" >
+
+        <Button
+            android:id="@+id/log_open"
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent"
+            android:textSize="@dimen/y25"
+            android:layout_weight="1"
+            android:text="@string/str_log_open" >
+        </Button>
+		<Button
+            android:id="@+id/log_stop"
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent"
+            android:layout_weight="1"
+            android:textSize="@dimen/y25"
+            android:text="@string/str_log_stop" >
+        </Button>
+        
+        <Button
+            android:id="@+id/log_clean"
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent"
+            android:layout_weight="1"
+            android:textSize="@dimen/y25"
+            android:text="@string/str_log_clean" >
+        </Button>
+         <Button
+            android:id="@+id/log_close"
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent"
+            android:layout_weight="1"
+            android:textSize="@dimen/y25"
+            android:text="@string/str_log_close" >
+        </Button>
+    </LinearLayout>
+
+</LinearLayout>

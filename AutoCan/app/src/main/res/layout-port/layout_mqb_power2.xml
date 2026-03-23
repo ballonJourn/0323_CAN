@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/mqb_power_bg">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:textSize="38sp"
+        android:text="@string/power_stream_view"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"/>
+    <TextView
+        android:id="@+id/engine_mask"
+        android:layout_width="100dp"
+        android:layout_height="150dp"
+        android:layout_marginLeft="30dp"
+        android:layout_centerVertical="true"
+        android:background="#95000000"
+        android:visibility="visible"/>
+    <ImageView
+        android:id="@+id/mqb_line_left"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="125dp"
+        android:src="@drawable/mqb_line_left"
+        android:visibility="invisible"/>
+
+    <ImageView
+        android:id="@+id/mqb_line_right"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="125dp"
+        android:src="@drawable/mqb_line_right"/>
+
+    <com.hcn.autocan.View.VerticalProgress
+        android:id="@+id/batteryProgress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="52dp"
+        android:layout_height="130dp"
+        android:layout_centerVertical="true"
+        android:layout_toRightOf="@id/mqb_line_left"
+        android:max="10"
+        android:progress="3"
+        android:progressDrawable="@drawable/mqb_progress"/>
+
+    <ImageView
+        android:id="@+id/mqb_tyre_up"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="110dp"
+        android:layout_marginLeft="155dp"
+        android:src="@drawable/mqb_tyre_blue"/>
+
+    <ImageView
+        android:id="@+id/mqb_tyre_down"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="390dp"
+        android:layout_marginLeft="155dp"
+        android:src="@drawable/mqb_tyre_blue"/>
+
+</RelativeLayout>

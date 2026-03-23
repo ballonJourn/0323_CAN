@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+   	android:layout_width="@dimen/x275"
+	android:layout_height="@dimen/y86" >
+
+	<RelativeLayout
+	    android:layout_width="@dimen/x275"
+	    android:layout_height="@dimen/y86"
+	    android:background="@drawable/odb_small_bg" >
+
+	    <ImageView
+	        android:id="@+id/odbimagePic"
+	        android:layout_width="@dimen/x62"
+	        android:layout_height="@dimen/y62"
+	        android:layout_alignParentLeft="true"
+	        android:layout_centerVertical="true"
+	        android:layout_marginLeft="@dimen/x20"
+	        android:src="@drawable/odb_trunk_icon" />
+
+	    <ImageView
+	        android:id="@+id/odbimageTitle"
+	        android:layout_width="@dimen/x24"
+	        android:layout_height="@dimen/y24"
+	        android:layout_alignParentRight="true"
+	        android:layout_centerVertical="true"
+	        android:layout_marginRight="@dimen/x20"
+	        android:src="@drawable/odb_sign_n" />
+
+	    <TextView
+	        android:id="@+id/odbtextName"
+	        android:layout_width="@dimen/x170"
+	        android:layout_height="wrap_content"
+	        android:layout_alignTop="@+id/odbimagePic"
+	        android:layout_marginLeft="@dimen/x10"
+	        android:layout_toRightOf="@+id/odbimagePic"
+	        android:gravity="left"
+	    
+	        android:textSize="@dimen/size_20dp" />
+
+	    <TextView
+	        android:id="@+id/odbtextValue"
+	        android:layout_width="@dimen/x140"
+	        android:layout_height="wrap_content"
+	        android:layout_alignBottom="@+id/odbimagePic"
+	        android:layout_alignLeft="@+id/odbtextName"
+	        android:layout_marginLeft="0dp"
+	        android:gravity="left|center"
+	        android:textSize="@dimen/size_25dp" />
+
+	</RelativeLayout>
+
+</FrameLayout>

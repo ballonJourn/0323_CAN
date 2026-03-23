@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" 
+    android:background="@drawable/volkswagengolf_bk">
+
+
+          <LinearLayout
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:orientation="vertical"
+              android:layout_centerVertical="true"
+              android:layout_marginLeft="@dimen/x100" >
+
+              <ImageButton
+                  android:id="@+id/TempLeftAdd"
+				  android:layout_width="@dimen/x135"
+				  android:layout_height="@dimen/y84"
+                  android:layout_gravity="center_horizontal"
+                  android:background="#00000000"
+                  android:src="@drawable/air_t_add_btn" />
+
+              <TextView
+                  android:id="@+id/TempLeftValue"
+                  android:layout_width="@dimen/x135"
+                  android:layout_height="@dimen/y84"
+                  android:layout_gravity="center_horizontal"
+                  android:gravity="center"
+                  android:textColor="@color/txt_color_while"
+                  android:textSize="@dimen/x40" />
+
+              <ImageButton
+                  android:id="@+id/TempLeftDec"
+				  android:layout_width="@dimen/x135"
+				  android:layout_height="@dimen/y84"
+                  android:layout_gravity="center_horizontal"
+                  android:background="#00000000"
+                  android:src="@drawable/air_t_dec_btn" />
+          </LinearLayout>
+          
+              
+          <LinearLayout
+            android:layout_width="@dimen/x600"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/x400"
+            android:orientation="vertical" >
+
+            <LinearLayout
+                android:layout_width="@dimen/x600"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/y80"
+                android:gravity="center"
+                android:orientation="horizontal" >
+
+                <ImageButton
+                    android:id="@+id/LevelDec"
+                    android:layout_width="@dimen/x90"
+                    android:layout_height="@dimen/y72"
+                    android:layout_alignParentLeft="true"
+                    android:background="@drawable/ait_btn_small_n"
+                    android:src="@drawable/raise_wind_small" />
+
+                <ProgressBar
+                    android:id="@+id/progressBar"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="@dimen/x250"
+                    android:layout_height="@dimen/y22"
+                    android:gravity="center"
+                    android:max="7"
+                    android:progress="7"
+                    android:progressDrawable="@drawable/windprogress7_250x22"
+                    android:visibility="visible" />
+
+                <ImageButton
+                    android:id="@+id/LevelAdd"
+					android:layout_width="@dimen/x90"
+					android:layout_height="@dimen/y72"
+                    android:layout_alignParentRight="true"
+                    android:background="@drawable/ait_btn_small_n"
+                    android:src="@drawable/raise_wind_big" />
+            </LinearLayout>
+            
+              <LinearLayout 
+	             android:layout_width="@dimen/x600"
+	              android:layout_height="wrap_content"
+	              android:layout_marginTop="@dimen/y100"
+	              android:orientation="horizontal">
+	              
+	                <ImageButton
+			            android:id="@+id/air_cycle"
+			            android:layout_width="0dp"
+			            android:layout_height="@dimen/y74"
+			            android:layout_weight="1"
+			              android:background="#00000000"
+			            android:src="@drawable/raise_cycle_in" />
+	                <ImageButton
+			            android:id="@+id/air_def"
+						android:layout_width="0dp"
+						android:layout_height="@dimen/y74"
+						android:layout_weight="1"
+			            android:background="@drawable/air_btn_bg"
+			            android:src="@drawable/raise_vvv_fornt1" />
+	                 <ImageButton
+			            android:id="@+id/air_redefrost"
+						android:layout_width="0dp"
+						android:layout_height="@dimen/y74"
+						android:layout_weight="1"
+			            android:background="@drawable/air_btn_bg"
+			            android:src="@drawable/raise_vvv_rear1" />
+	                 
+	                   <ImageButton
+			            android:id="@+id/air_mode"
+						android:layout_width="0dp"
+						android:layout_height="@dimen/y74"
+						android:layout_weight="1"
+			            android:background="#00000000"
+			            android:src="@drawable/raise_wind_horizontal" />
+	             
+	                
+	           </LinearLayout>
+	                 
+	          <LinearLayout 
+	              android:layout_width="@dimen/x600"
+	              android:layout_height="wrap_content"
+	              android:orientation="horizontal"
+	              android:layout_marginTop="@dimen/y30">
+	                <ImageButton
+			            android:id="@+id/air_set_onoff"
+			            android:layout_width="0dp"
+			            android:layout_height="@dimen/y74"
+			            android:layout_weight="1"
+			            android:background="@drawable/air_btn_bg_1"
+			            android:src="@drawable/air_on" />
+	                
+			        <ImageButton
+			            android:id="@+id/air_set_ac"
+						android:layout_width="0dp"
+						android:layout_height="@dimen/y74"
+			            android:layout_weight="1"
+			            android:background="@drawable/air_btn_bg"
+			            android:src="@drawable/raise_vvv_ac" />
+			
+			        <ImageButton
+			            android:id="@+id/air_set_auto"
+						android:layout_width="0dp"
+						android:layout_height="@dimen/y74"
+			            android:layout_weight="1"
+			            android:background="@drawable/air_btn_bg"
+			            android:src="@drawable/air_auto" />
+			
+			          <ImageButton
+			            android:id="@+id/air_maxac_front"
+						android:layout_width="0dp"
+						android:layout_height="@dimen/y74"
+			            android:layout_weight="1"
+			            android:background="@drawable/air_btn_bg"
+			            android:src="@drawable/raise_vvv_acmax" />
+	              
+	           </LinearLayout>
+	           
+	             
+	        
+              
+           </LinearLayout>
+
+</RelativeLayout>

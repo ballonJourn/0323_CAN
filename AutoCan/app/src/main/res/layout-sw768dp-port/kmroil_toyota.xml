@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/kmroilpage"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+     
+     <LinearLayout
+     android:id="@+id/oilinfo"
+     android:layout_width="wrap_content"
+     android:layout_height="wrap_content"
+     android:layout_marginTop="110dp"
+     android:orientation="vertical" >
+     
+       <TextView
+        android:id="@+id/textView1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:text="@string/avgspeed"
+        android:textColor="@color/main_menu_txt_color"
+        android:textSize="@dimen/kmr_oil_txt_size" /> 
+        
+       
+        <TextView
+        android:id="@+id/textView4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="20dp"
+        android:text="@string/zero"
+        android:textColor="@color/main_menu_txt_color" />
+       
+        
+        
+       <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:layout_marginTop="20dp"
+        android:text="@string/drivingtime"
+        android:textColor="@color/main_menu_txt_color"
+        android:textSize="@dimen/kmr_oil_txt_size" />
+      
+      
+       <TextView
+        android:id="@+id/textView5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="20dp"
+        android:text="@string/zero"
+        android:textColor="@color/main_menu_txt_color" />
+
+      <TextView
+        android:id="@+id/textView3"
+        android:layout_width="110dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:layout_marginTop="20dp"
+        android:text="@string/crusingrange"
+        android:textColor="@color/main_menu_txt_color"
+        android:textSize="@dimen/kmr_oil_txt_size" />
+
+      <TextView
+        android:id="@+id/textView6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="20dp"
+        android:text="@string/zero"
+        android:textColor="@color/main_menu_txt_color" />
+    
+      
+    </LinearLayout>
+        
+    <FrameLayout 
+    android:id="@+id/frameroot"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content" 
+    android:layout_marginTop="80dp"
+    android:layout_marginLeft="120dp"
+    android:background="@drawable/minoil">
+        
+     <TextView
+        android:id="@+id/num30"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="510dp" 
+        android:text="@string/thirty"
+        android:textColor="@color/main_menu_txt_color" />
+     
+      <TextView
+        android:id="@+id/num20"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="510dp" 
+        android:layout_marginTop="95dp"
+        android:text="@string/twenty"
+        android:textColor="@color/main_menu_txt_color" />
+      
+       <TextView
+        android:id="@+id/num10"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="510dp" 
+        android:layout_marginTop="185dp"
+        android:text="@string/ten"
+        android:textColor="@color/main_menu_txt_color" />
+       
+        <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="510dp" 
+        android:layout_marginTop="275dp"
+        android:text="@string/zero"
+        android:textColor="@color/main_menu_txt_color" />
+  
+    </FrameLayout> 
+    
+    
+    
+     <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="690dp" 
+        android:layout_marginTop="380dp"
+        android:text="@string/recent"
+        android:textColor="@color/main_menu_txt_color" />
+
+    
+     <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="605dp" 
+        android:layout_marginTop="380dp"
+        android:text="@string/zero"
+        android:textColor="@color/main_menu_txt_color" />
+         
+        <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="450dp" 
+        android:layout_marginTop="380dp"
+        android:text="@string/five"
+        android:textColor="@color/main_menu_txt_color" />
+          
+        <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="280dp" 
+        android:layout_marginTop="380dp"
+        android:text="@string/ten"
+        android:textColor="@color/main_menu_txt_color" />
+           
+        <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="124dp" 
+        android:layout_marginTop="380dp"
+        android:text="@string/fifMin"
+        android:textColor="@color/main_menu_txt_color" />
+            
+     
+    
+   <Button
+        android:id="@+id/btnhistory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="60dp"
+        android:layout_below="@+id/frameroot"
+        android:layout_marginTop="50dp"
+        android:text="@string/ago_kmroil"
+        android:background="@drawable/canoilbtnselector"
+        android:textColor="@color/main_menu_txt_color"
+       />
+   
+    <Button
+        android:id="@+id/btnclear"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="500dp"
+        android:layout_below="@+id/frameroot"
+        android:layout_marginTop="50dp"
+        android:text="@string/clear"
+        android:background="@drawable/canoilbtnselctoeex"
+        android:textColor="@color/main_menu_txt_color"
+         />
+    
+   
+    <TextView
+        android:id="@+id/textunit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="700dp" 
+        android:layout_marginTop="30dp"
+        android:text="@string/hundredMile"
+        android:textColor="@color/main_menu_txt_color" />
+    
+    <!-- 注意 oilprogress1 对应的是15分钟时的油耗-->
+    <com.hcn.autocan.View.VerticalProgress 
+    android:id="@+id/oilprogress1"
+    android:layout_width="28dp"
+    android:layout_height="286dp"
+    android:layout_marginLeft="135dp" 
+    android:layout_marginTop="84dp"
+    android:max="30"
+    android:progress="0"
+    style="?android:attr/progressBarStyleHorizontal" 
+    android:progressDrawable="@drawable/oilprogress"/>
+    
+    <com.hcn.autocan.View.VerticalProgress 
+    android:id="@+id/oilprogress2"
+    android:layout_width="28dp"
+    android:layout_height="286dp"
+    android:layout_marginLeft="165dp" 
+    android:layout_marginTop="84dp"
+    android:max="30"
+    android:progress="0"
+    style="?android:attr/progressBarStyleHorizontal" 
+    android:progressDrawable="@drawable/oilprogress"/>
+     
+    <com.hcn.autocan.View.VerticalProgress 
+    android:id="@+id/oilprogress3"
+    android:layout_width="28dp"
+    android:layout_height="286dp"
+    android:layout_marginLeft="195dp" 
+    android:layout_marginTop="84dp"
+    android:max="30"
+    android:progress="0"
+    style="?android:attr/progressBarStyleHorizontal" 
+    android:progressDrawable="@drawable/oilprogress"/>
+      
+    <com.hcn.autocan.View.VerticalProgress 
+    android:id="@+id/oilprogress4"
+    android:layout_width="28dp"
+    android:layout_height="286dp"
+    android:layout_marginLeft="225dp" 
+    android:layout_marginTop="84dp"
+    android:max="30"
+    android:progress="0"
+    style="?android:attr/progressBarStyleHorizontal" 
+    android:progressDrawable="@drawable/oilprogress"/>
+       
+    <com.hcn.autocan.View.VerticalProgress 
+    android:id="@+id/oilprogress5"
+    android:layout_width="28dp"
+    android:layout_height="286dp"
+    android:layout_marginLeft="255dp" 
+    android:layout_marginTop="84dp"
+    android:max="30"
+    android:progress="0"
+    style="?android:attr/progressBarStyleHorizontal" 
+    android:progressDrawable="@drawable/oilprogress"/>
+        
+    <com.hcn.autocan.View.VerticalProgress 
+    android:id="@+id/oilprogress6"
+    android:layout_width="28dp"
+    android:layout_height="286dp"
+    android:layout_marginLeft="295dp" 
+    android:layout_marginTop="84dp"
+    android:max="30"
+    android:progress="0"
+    style="?android:attr/progressBarStyleHorizontal" 
+    android:progressDrawable="@drawable/oilprogress"/>
+         
+    <com.hcn.autocan.View.VerticalProgress 
+    android:id="@+id/oilprogress7"
+    android:layout_width="28dp"
+    android:layout_height="286dp"
+    android:layout_marginLeft="325dp" 
+    android:layout_marginTop="84dp"
+    android:max="30"
+    android:progress="0"
+    style="?android:attr/progressBarStyleHorizontal" 
+    android:progressDrawable="@drawable/oilprogress"/>
+          
+    <com.hcn.autocan.View.VerticalProgress 
+    android:id="@+id/oilprogress8"
+    android:layout_width="28dp"
+    android:layout_height="286dp"
+    android:layout_marginLeft="355dp" 
+    android:layout_marginTop="84dp"
+    android:max="30"
+    android:progress="0"
+    style="?android:attr/progressBarStyleHorizontal" 
+    android:progressDrawable="@drawable/oilprogress"/>
+           
+    <com.hcn.autocan.View.VerticalProgress 
+    android:id="@+id/oilprogress9"
+    android:layout_width="28dp"
+    android:layout_height="286dp"
+    android:layout_marginLeft="385dp" 
+    android:layout_marginTop="84dp"
+    android:max="30"
+    android:progress="0"
+    style="?android:attr/progressBarStyleHorizontal" 
+    android:progressDrawable="@drawable/oilprogress"/>
+            
+    <com.hcn.autocan.View.VerticalProgress 
+    android:id="@+id/oilprogress10"
+    android:layout_width="28dp"
+    android:layout_height="286dp"
+    android:layout_marginLeft="415dp" 
+    android:layout_marginTop="84dp"
+    android:max="30"
+    android:progress="0"
+    style="?android:attr/progressBarStyleHorizontal" 
+    android:progressDrawable="@drawable/oilprogress"/>
+    <com.hcn.autocan.View.VerticalProgress 
+    android:id="@+id/oilprogress11"
+    android:layout_width="28dp"
+    android:layout_height="286dp"
+    android:layout_marginLeft="455dp" 
+    android:layout_marginTop="84dp"
+    android:max="30"
+    android:progress="0"
+    style="?android:attr/progressBarStyleHorizontal" 
+    android:progressDrawable="@drawable/oilprogress"/>
+    <com.hcn.autocan.View.VerticalProgress 
+    android:id="@+id/oilprogress12"
+    android:layout_width="28dp"
+    android:layout_height="286dp"
+    android:layout_marginLeft="485dp" 
+    android:layout_marginTop="84dp"
+    android:max="30"
+    android:progress="0"
+    style="?android:attr/progressBarStyleHorizontal" 
+    android:progressDrawable="@drawable/oilprogress"/>
+    <com.hcn.autocan.View.VerticalProgress 
+    android:id="@+id/oilprogress13"
+    android:layout_width="28dp"
+    android:layout_height="286dp"
+    android:layout_marginLeft="515dp" 
+    android:layout_marginTop="84dp"
+    android:max="30"
+    android:progress="0"
+    style="?android:attr/progressBarStyleHorizontal" 
+    android:progressDrawable="@drawable/oilprogress"/>
+    <com.hcn.autocan.View.VerticalProgress 
+    android:id="@+id/oilprogress14"
+    android:layout_width="28dp"
+    android:layout_height="286dp"
+    android:layout_marginLeft="545dp" 
+    android:layout_marginTop="84dp"
+    android:max="30"
+    android:progress="0"
+    style="?android:attr/progressBarStyleHorizontal" 
+    android:progressDrawable="@drawable/oilprogress"/>
+    <com.hcn.autocan.View.VerticalProgress 
+    android:id="@+id/oilprogress15"
+    android:layout_width="28dp"
+    android:layout_height="286dp"
+    android:layout_marginLeft="575dp" 
+    android:layout_marginTop="84dp"
+    android:max="30"
+    android:progress="0"
+    style="?android:attr/progressBarStyleHorizontal" 
+    android:progressDrawable="@drawable/oilprogress"/>
+    <!-- 对应瞬间油耗 -->
+    <com.hcn.autocan.View.VerticalProgress 
+    android:id="@+id/oilprogress16"
+    android:layout_width="28dp"
+    android:layout_height="286dp"
+    android:layout_marginLeft="695dp" 
+    android:layout_marginTop="84dp"
+    android:max="30"
+    android:progress="0"
+    style="?android:attr/progressBarStyleHorizontal" 
+    android:progressDrawable="@drawable/oilprogress"/>
+    
+  
+</RelativeLayout>

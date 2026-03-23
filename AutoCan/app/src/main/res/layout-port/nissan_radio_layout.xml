@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/title"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent" >
+
+    <LinearLayout
+        android:id="@+id/lin_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="20dp"
+        android:orientation="horizontal" >
+
+        <TextView
+            android:id="@+id/RdsStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:text="@string/rds_status"
+            android:textColor="#ff0000"
+            android:textSize="22sp" />
+
+        <TextView
+            android:id="@+id/ScaneStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:text="@string/scane_status"
+            android:textColor="#ff0000"
+            android:textSize="22sp" />
+
+        <TextView
+            android:id="@+id/StStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:text="@string/st_status"
+            android:textColor="#ff0000"
+            android:textSize="22sp" />
+
+        <TextView
+            android:id="@+id/AutoPStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:text="@string/autop_status"
+            android:textColor="#ff0000"
+            android:textSize="22sp" />
+
+        <TextView
+            android:id="@+id/txtInfoStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:text="@string/txt_disp_status"
+            android:textColor="#ff0000"
+            android:textSize="22sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/lin_freq"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/lin_status"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:layout_marginTop="20dp"
+        android:orientation="horizontal" >
+
+        <TextView
+            android:id="@+id/FreqType"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="left"
+            android:textColor="#ff0000"
+            android:textSize="26sp" />
+
+        <TextView
+            android:id="@+id/PreNation"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="left"
+            android:textColor="#ff0000"
+            android:textSize="26sp" />
+
+        <TextView
+            android:id="@+id/Frequency"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="right"
+            android:textColor="#ff0000"
+            android:textSize="26sp" />
+    </LinearLayout>
+
+    <TextView 
+        android:id="@+id/RadioTxT"
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"
+        android:layout_below="@id/lin_freq"
+        android:layout_marginTop="20dp"
+        android:textSize="22sp"/>
+</RelativeLayout>

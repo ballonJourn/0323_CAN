@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/hondajiedeoilpage"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="0dp"
+    android:layout_marginLeft="0dp"
+    android:layout_marginRight="0dp"
+    android:layout_marginTop="0dp"
+    android:background="@drawable/kmrodbbg"
+    android:gravity="top" >
+
+    <TextView
+        android:id="@+id/AverageOilSubTitle1"
+        android:layout_width="@dimen/x380"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_centerVertical="true"
+        android:layout_margin="20dp"
+        android:text="@string/fuel_per_100km"
+        android:textSize="@dimen/x30" />
+
+    <TextView
+        android:id="@+id/AvgOilValue"
+        android:layout_width="@dimen/x150"
+        android:layout_height="wrap_content"
+		android:layout_alignParentTop="true"
+        android:layout_toRightOf="@id/AverageOilSubTitle1"
+        android:layout_alignBottom="@id/AverageOilSubTitle1"
+        android:layout_marginTop="@dimen/y20"
+        android:textSize="@dimen/x25"
+        android:text="@string/km" />
+
+    <TextView
+        android:id="@+id/MileageTitle"
+        android:layout_width="@dimen/x380"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_below="@id/AverageOilSubTitle1"
+        android:layout_margin="20dp"
+        android:text="@string/mileage"
+        android:textSize="@dimen/x30" />
+
+    <TextView
+        android:id="@+id/MileAgeValue"
+        android:layout_width="@dimen/x150"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/AvgOilValue"
+        android:layout_alignLeft="@+id/AvgOilValue"
+        android:layout_alignBottom="@id/MileageTitle"
+        android:layout_marginTop="@dimen/y50"
+        android:textSize="@dimen/x25"
+        android:text="@string/km" />
+    
+    <TextView
+        android:id="@+id/CanDriveDistanceTitle"
+        android:layout_width="@dimen/x380"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/MileageTitle"
+        android:layout_alignParentLeft="true"
+        android:layout_margin="20dp"
+        android:text="@string/endurance_mileage"
+        android:textSize="@dimen/x30" />
+
+    <TextView
+        android:id="@+id/CanDriveDistanceValue"
+        android:layout_width="@dimen/x150"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/MileAgeValue"
+        android:layout_alignLeft="@id/MileAgeValue"
+        android:layout_alignBottom="@id/CanDriveDistanceTitle"
+        android:layout_toRightOf="@id/CanDriveDistanceTitle"
+        android:layout_marginTop="@dimen/y50"
+        android:textSize="@dimen/x25"
+        android:text="@string/km" />
+    
+    <TextView
+        android:id="@+id/InnageTitle"
+        android:layout_width="@dimen/x320"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_below="@id/CanDriveDistanceTitle"
+        android:layout_margin="20dp"
+        android:text="@string/remain_fuel"
+        android:textSize="@dimen/x30" />
+
+    <ProgressBar
+        android:id="@+id/ProgressInnAge"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="@dimen/x550"
+        android:layout_height="@dimen/y30"
+        android:layout_alignBottom="@id/InnageTitle"
+        android:layout_toRightOf="@id/InnageTitle"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="20dp"
+        android:layout_toEndOf="@+id/InnageTitle"
+        android:background="@drawable/hondaprogressbackgrund"
+        android:max="100"
+        android:progress="5"
+        android:progressDrawable="@drawable/hondaoilprogress" />
+
+    <TextView
+        android:id="@+id/ProgressOilValue"
+        android:layout_width="@dimen/x150"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@id/ProgressInnAge"
+        android:layout_toRightOf="@id/ProgressInnAge"
+        android:layout_marginTop="@dimen/y25"
+        android:textSize="@dimen/x25"/>
+
+    <TextView
+        android:id="@+id/CanNextMaintenanceTitle"
+        android:layout_width="@dimen/x380"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/ProgressInnAge"
+        android:layout_alignParentLeft="true"
+        android:layout_margin="20dp"
+        android:text="@string/next_maintenance_distance"
+        android:textSize="@dimen/x30" />
+
+    <TextView
+        android:id="@+id/CanNextMaintenanceValue"
+        android:layout_width="@dimen/x150"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/ProgressInnAge"
+        android:layout_alignBottom="@id/CanNextMaintenanceTitle"
+        android:layout_toRightOf="@id/CanNextMaintenanceTitle"
+        android:layout_marginTop="@dimen/y30"
+        android:textSize="@dimen/x25"
+        android:text="@string/km" />
+
+    <TextView
+        android:id="@+id/CanBatteryVoltTitle"
+        android:layout_width="@dimen/x380"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/CanNextMaintenanceTitle"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginRight="20dp"
+        android:text="@string/battery_volt"
+        android:textSize="@dimen/x30" />
+
+    <TextView
+        android:id="@+id/CanBatteryVoltValue"
+        android:layout_width="@dimen/x150"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/CanNextMaintenanceValue"
+        android:layout_alignBottom="@id/CanBatteryVoltTitle"
+        android:layout_toRightOf="@id/CanBatteryVoltTitle"
+        android:layout_marginTop="@dimen/y32"
+        android:textSize="@dimen/x25"/>
+
+    <TextView
+        android:id="@+id/CanTyrePressureTitle"
+        android:layout_width="@dimen/x380"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/CanBatteryVoltTitle"
+        android:layout_alignParentLeft="true"
+        android:layout_margin="20dp"
+        android:text="@string/TPMS"
+        android:textSize="@dimen/x30" />
+
+    <TextView
+        android:id="@+id/CanTyrePressureValue"
+        android:layout_width="@dimen/x150"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/CanBatteryVoltValue"
+        android:layout_alignLeft="@id/CanBatteryVoltValue"
+        android:layout_alignBottom="@id/CanTyrePressureTitle"
+        android:layout_toRightOf="@id/CanTyrePressureTitle"
+        android:layout_marginTop="@dimen/y25"
+        android:textSize="@dimen/x25"
+        android:text="@string/hw_tire_bar_normal" />
+</RelativeLayout>

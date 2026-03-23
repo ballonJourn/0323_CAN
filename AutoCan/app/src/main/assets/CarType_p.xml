@@ -1,0 +1,3222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cartype>
+    <company name="无协议" id="NO" pid="-1" value="-1" />
+    <!--睿志诚-->
+    <company name="睿志诚" id="RZC" pid="-1" value="2" />
+    <brand name="本田" id="RZC_1" pid="RZC" value="-1" />
+    <brand name="丰田" id="RZC_2" pid="RZC" value="-1" />
+    <brand name="大众" id="RZC_3" pid="RZC" value="-1" />
+    <brand name="标志雪铁龙" id="RZC_4" pid="RZC" value="-1" />
+    <brand name="日产" id="RZC_5" pid="RZC" value="-1" />
+    <brand name="雪佛兰/别克" id="RZC_6" pid="RZC" value="-1" />
+    <brand name="福特" id="RZC_7" pid="RZC" value="-1" />
+    <brand name="雷诺" id="RZC_8" pid="RZC" value="-1" />
+    <brand name="奇瑞" id="RZC_9" pid="RZC" value="-1" />
+    <brand name="海马" id="RZC_10" pid="RZC" value="-1" />
+    <brand name="长安" id="RZC_11" pid="RZC" value="-1" />
+    <brand name="东风" id="RZC_12" pid="RZC" value="-1" />
+    <brand name="长城" id="RZC_13" pid="RZC" value="-1" />
+    <brand name="JAC江淮" id="RZC_14" pid="RZC" value="-1" />
+    <brand name="五菱/宝骏" id="RZC_15" pid="RZC" value="-1" />
+    <brand name="现代起亚" id="RZC_16" pid="RZC" value="-1" />
+    <brand name="奔腾" id="RZC_17" pid="RZC" value="-1" />
+    <brand name="传祺" id="RZC_18" pid="RZC" value="-1" />
+    <brand name="吉普JEEP" id="RZC_19" pid="RZC" value="-1" />
+    <brand name="众泰" id="RZC_20" pid="RZC" value="-1" />
+    <brand name="吉利" id="RZC_21" pid="RZC" value="-1" />
+    <brand name="荣威" id="RZC_22" pid="RZC" value="-1" />
+    <brand name="名爵" id="RZC_23" pid="RZC" value="-1" />
+    <brand name="江铃" id="RZC_24" pid="RZC" value="-1" />
+    <brand name="东风裕隆" id="RZC_25" pid="RZC" value="-1" />
+    <brand name="奔驰" id="RZC_26" pid="RZC" value="-1" />
+    <brand name="金杯/中华" id="RZC_29" pid="RZC" value="-1" />
+    <brand name="英菲尼迪" id="RZC_30" pid="RZC" value="-1" />
+    <brand name="北汽" id="RZC_31" pid="RZC" value="-1" />
+    <brand name="宝马" id="RZC_32" pid="RZC" value="-1" />
+    <brand name="斯威" id="RZC_33" pid="RZC" value="-1" />
+    <brand name="欧宝" id="RZC_34" pid="RZC" value="-1" />
+    <brand name="道奇" id="RZC_35" pid="RZC" value="-1" />
+    <brand name="Smart" id="RZC_36" pid="RZC" value="-1"/>
+    <brand name="其他" id="RZC_500" pid="RZC" value="-1" />
+
+
+    <brandType name="全兼容" id="HONDA_P_R01" pid="RZC_1" value="-1"/>
+    <brandType name="思域" id="HONDA_P_R02" pid="RZC_1" value="-1"/>
+    <brandType name="CRV" id="HONDA_P_R03" pid="RZC_1" value="-1"/>
+    <brandType name="飞度" id="HONDA_P_R04" pid="RZC_1" value="-1"/>
+    <brandType name="雅阁" id="HONDA_P_R05" pid="RZC_1" value="-1"/>
+    <brandType name="冠道" id="HONDA_P_R06" pid="RZC_1" value="-1"/>
+    <brandType name="URV" id="HONDA_P_R07" pid="RZC_1" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_R01" pid="HONDA_P_R01" value="6201" />
+
+
+    <car name="思域 16款" id="CIVIC_P_R01" pid="HONDA_P_R02" value="6201" />
+    <car name="思域 14款" id="CIVIC_P_R02" pid="HONDA_P_R02" value="6206" />
+    <car name="16-19款思域 低配(支持加装360全景导航)" id="CIVIC_P_R03" pid="HONDA_P_R02" value="6211" />
+    <car name="16-19款思域 中高配(支持加装360全景导航)" id="CIVIC_P_R04" pid="HONDA_P_R02" value="6212" />
+    <car name="18款思域(土耳其)/18款思域-柴油版(土耳其)/16-18款思域-LPG版(土耳其)" id="CIVIC_P_R05" pid="HONDA_P_R02" value="6217" />
+    <car name="06-11款思域老款(低配)" id="CIVIC_P_R06" pid="HONDA_P_R02" value="6236"/>
+    <car name="06-11款思域老款(中高配)" id="CIVIC_P_R07" pid="HONDA_P_R02" value="6237"/>
+    <car name="08款思域TypeR(低配)" id="CIVIC_P_R08" pid="HONDA_P_R02" value="6238"/>
+    <car name="08款思域TypeR(中高配)" id="CIVIC_P_R09" pid="HONDA_P_R02" value="6239"/>
+    <car name="13-15款 思域-美版" id="CIVIC_P_R10" pid="HONDA_P_R02" value="13935"/>
+
+    <car name="CRV 12-16" id="CRV_P_R01" pid="HONDA_P_R03" value="6202" />
+    <car name="17-19款CRV 低配(支持360)" id="CRV_P_R02" pid="HONDA_P_R03" value="6213" />
+    <car name="17-19款CRV 中高配(支持360)" id="CRV_P_R03" pid="HONDA_P_R03" value="6214" />
+
+
+    <car name="21款飞度(低配)" id="FIT_P_R01" pid="HONDA_P_R04" value="6215" />
+    <car name="21款飞度(中高配)" id="FIT_P_R02" pid="HONDA_P_R04" value="6216" />
+
+    <car name="03-07款雅阁(7代)(低配,手动空调)" id="ACCORD_P_R01" pid="HONDA_P_R05" value="6240"/>
+    <car name="03-07款雅阁(7代)(高配,手动空调)" id="ACCORD_P_R02" pid="HONDA_P_R05" value="6241"/>
+
+    <car name="17-20款 冠道" id="AVANCIER_P_R01" pid="HONDA_P_R06" value="6210"/>
+
+    <car name="17-20款 URV" id="URV_P_R01" pid="HONDA_P_R07" value="6247"/>
+
+
+
+
+    <brandType name="全兼容" id="TOYOTA_P_R01" pid="RZC_2" value="-1"/>
+    <brandType name="凯美瑞" id="TOYOTA_P_R02" pid="RZC_2" value="-1"/>
+    <brandType name="霸道" id="TOYOTA_P_R03" pid="RZC_2" value="-1"/>
+    <brandType name="锐志" id="TOYOTA_P_R04" pid="RZC_2" value="-1"/>
+    <brandType name="兰德酷路泽" id="TOYOTA_P_R05" pid="RZC_2" value="-1"/>
+    <brandType name="汉兰达" id="TOYOTA_P_R06" pid="RZC_2" value="-1"/>
+    <brandType name="卡罗拉" id="TOYOTA_P_R07" pid="RZC_2" value="-1"/>
+    <brandType name="RAV4" id="TOYOTA_P_R08" pid="RZC_2" value="-1"/>
+    <brandType name="坦途" id="TOYOTA_P_R09" pid="RZC_2" value="-1"/>
+    <brandType name="皇冠" id="TOYOTA_P_R10" pid="RZC_2" value="-1"/>
+    <brandType name="VERSO" id="TOYOTA_P_R11" pid="RZC_2" value="-1"/>
+    <brandType name="Prius" id="TOYOTA_P_R12" pid="RZC_2" value="-1"/>
+    <brandType name="红杉" id="TOYOTA_P_R13" pid="RZC_2" value="-1"/>
+    <brandType name="AURIS" id="TOYOTA_P_R14" pid="RZC_2" value="-1"/>
+    <brandType name="亚洲龙" id="TOYOTA_P_R15" pid="RZC_2" value="-1"/>
+    <brandType name="Tacoma" id="TOYOTA_P_R16" pid="RZC_2" value="-1"/>
+    <brandType name="Majesty" id="TOYOTA_P_R17" pid="RZC_2" value="-1"/>
+    <brandType name="埃尔法" id="TOYOTA_P_R18" pid="RZC_2" value="-1"/>
+
+    <car name="全兼容" id="ALL_P_R01" pid="TOYOTA_P_R01" value="8051" />
+
+    <car name="12凯美瑞" id="CAMRY_P_R01" pid="TOYOTA_P_R02" value="8051" />
+    <car name="15凯美瑞" id="CAMRY_P_R02" pid="TOYOTA_P_R02" value="8052" />
+    <car name="09凯美瑞(08年-11年)" id="CAMRY_P_R03" pid="TOYOTA_P_R02" value="8055" />
+    <car name="18凯美瑞(自动空调)" id="CAMRY_P_R04" pid="TOYOTA_P_R02" value="8070" />
+    <car name="08款 凯美瑞(手动空调)" id="CAMRY_P_R05" pid="TOYOTA_P_R02" value="8076" />
+    <car name="13款 凯美瑞(手动空调)" id="CAMRY_P_R06" pid="TOYOTA_P_R02" value="8077" />
+
+    <car name="14霸道自动空调/10霸道自动空调" id="PRADO_P_R01" pid="TOYOTA_P_R03" value="8051" />
+    <car name="14霸道手动空调车型" id="PRADO_P_R02" pid="TOYOTA_P_R03" value="8056" />
+    <car name="18款霸道(自动空调)" id="PRADO_P_R03" pid="TOYOTA_P_R03" value="8067" />
+    <car name="18霸道手动空调" id="PRADO_P_R04" pid="TOYOTA_P_R03" value="8068" />
+
+    <car name="15锐志" id="REIZ_P_R01" pid="TOYOTA_P_R04" value="8052" />
+    <car name="12锐志" id="REIZ_P_R02" pid="TOYOTA_P_R04" value="8054" />
+    <car name="05-09老锐志(自动空调)" id="REIZ_P_R03" pid="TOYOTA_P_R04" value="8063" />
+    <car name="13款 锐志顶配(自动空调)" id="REIZ_P_R04" pid="TOYOTA_P_R04" value="8073" />
+
+    <car name="12兰德酷路泽" id="LANDCRUISER_P_R01" pid="TOYOTA_P_R05" value="8053" />
+    <car name="16兰德酷路泽" id="LANDCRUISER_P_R02" pid="TOYOTA_P_R05" value="8054" />
+    <car name="07-15兰酷顶配(4区自动空调)" id="LANDCRUISER_P_R03" pid="TOYOTA_P_R05" value="8069" />
+
+    <car name="15-18汉兰达自动空调" id="HIGHLANDER_P_R01" pid="TOYOTA_P_R06" value="8057" />
+    <car name="15-18汉兰达手动空调" id="HIGHLANDER_P_R02" pid="TOYOTA_P_R06" value="8058" />
+    <car name="09汉兰达手动空调" id="HIGHLANDER_P_R03" pid="TOYOTA_P_R06" value="8059" />
+    <car name="09汉兰达自动空调" id="HIGHLANDER_P_R04" pid="TOYOTA_P_R06" value="8060" />
+
+    <car name="07款老卡罗拉(自动空调)" id="COROLLA_P_R01" pid="TOYOTA_P_R07" value="8061" />
+    <car name="14款 卡罗拉(自动空调)" id="COROLLA_P_R02" pid="TOYOTA_P_R07" value="8062" />
+
+    <car name="09-12老 RAV4(自动空调)" id="RAV4_P_R01" pid="TOYOTA_P_R08" value="8064" />
+    <car name="16-18RAV4荣放(自动空调)" id="RAV4_P_R02" pid="TOYOTA_P_R08" value="8071" />
+
+    <car name="14坦途(自动空调)" id="TUNDRA_P_R01" pid="TOYOTA_P_R09" value="8065" />
+    <car name="14坦途(手动空调)" id="TUNDRA_P_R02" pid="TOYOTA_P_R09" value="8066" />
+
+    <car name="13代皇冠(10-12款)" id="CROWN_P_R01" pid="TOYOTA_P_R10" value="8072" />
+
+    <car name="2004-2009款 VERSO" id="VERSO_P_R01" pid="TOYOTA_P_R11" value="8080"/>
+
+    <car name="2010款 Prius" id="PRIUS_P_R01" pid="TOYOTA_P_R12" value="8081"/>
+    <car name="2016款 Prius" id="PRIUS_P_R02" pid="TOYOTA_P_R12" value="8082"/>
+    <car name="2016款普锐斯(Prius)(自动空调)" id="PRIUS_P_R03" pid="TOYOTA_P_R12" value="13535" />
+
+    <car name="10款 红杉(自动空调)" id="SEQUOIA_P_R01" pid="TOYOTA_P_R13" value="8074" />
+    <car name="10款 红杉(手动空调)" id="SEQUOIA_P_R02" pid="TOYOTA_P_R13" value="8075" />
+
+    <car name="AURIS-10款-自动空调" id="AURIS_P_R01" pid="TOYOTA_P_R14" value="8078" />
+
+    <car name="亚洲龙-13款-自动空调" id="ASIADRAGON_P_R01" pid="TOYOTA_P_R15" value="8079" />
+
+    <car name="2021款 Tacoma(手动空调)" id="TACOMA_P_R01" pid="TOYOTA_P_R16" value="13538"/>
+    <car name="2021款 Tacoma(自动空调)" id="TACOMA_P_R02" pid="TOYOTA_P_R16" value="13539"/>
+
+    <car name="2020-2024款 Majesty(自动空调)" id="MAJESTY_P_R01" pid="TOYOTA_P_R17" value="13540"/>
+
+    <car name="埃尔法30系" id="ALPHARO_P_R01" pid="TOYOTA_P_R18" value="13541"/>
+    <car name="埃尔法20系" id="ALPHARO_P_R02" pid="TOYOTA_P_R18" value="13542"/>
+
+    <brandType name="全兼容" id="VOLKSWAGEN-SKODA_P_R01" pid="RZC_3" value="-1"/>
+    <brandType name="途观/Polo/帕萨特" id="VOLKSWAGEN-SKODA_P_R02" pid="RZC_3" value="-1"/>
+    <brandType name="高尔夫" id="VOLKSWAGEN-SKODA_P_R03" pid="RZC_3" value="-1"/>
+    <brandType name="明锐/途锐/凌渡/大众CC/嘉旅/迈腾" id="VOLKSWAGEN-SKODA_P_R04" pid="RZC_3" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_R01" pid="VOLKSWAGEN-SKODA_P_R01" value="6101" />
+
+    <car name="2010-2016途观/Polo全系/帕萨特全系" id="TIGUAN_P_R01" pid="VOLKSWAGEN-SKODA_P_R02" value="6101" />
+
+    <car name="14-18高尔夫7" id="GOLF_P_R01" pid="VOLKSWAGEN-SKODA_P_R03" value="6100" />
+    <car name="14-18高尔夫7(带功放)" id="GOLF_P_R02" pid="VOLKSWAGEN-SKODA_P_R03" value="6102" />
+
+    <car name="15-18斯柯达明锐/11-17途锐/15-18凌渡/19大众CC/嘉旅/17迈腾" id="OCTAVIA_P_R01" pid="VOLKSWAGEN-SKODA_P_R04" value="6100" />
+
+
+    <brandType name="全兼容" id="PSA_P_R01" pid="RZC_4" value="-1"/>
+    <brandType name="世嘉" id="PSA_P_R02" pid="RZC_4" value="-1"/>
+    <brandType name="408" id="PSA_P_R03" pid="RZC_4" value="-1"/>
+    <brandType name="Berlingo" id="PSA_P_R04" pid="RZC_4" value="-1"/>
+    <brandType name="3008" id="PSA_P_R05" pid="RZC_4" value="-1"/>
+
+
+    <car name="标雪 全兼容" id="ALL_P_R01" pid="PSA_P_R01" value="6150" />
+
+    <car name="世嘉 12-15款" id="SEGA_P_R01" pid="PSA_P_R02" value="6150" />
+
+    <car name="14-19款408 定制大屏" id="408_P_R01" pid="PSA_P_R03" value="6161" />
+
+    <car name="Berlingo 高配" id="BELINGO_P_R01" pid="PSA_P_R04" value="6178" />
+    <car name="Berlingo 中配" id="BELINGO_P_R02" pid="PSA_P_R04" value="6179" />
+    <car name="Berlingo 低配" id="BELINGO_P_R03" pid="PSA_P_R04" value="6180" />
+
+    <car name="13-至今 标致3008 不保留原车小屏 (配置在中控设置选择)" id="3008_P_R01" pid="PSA_P_R05" value="6153" />
+    <car name="13-至今 标致3008 保留原车小屏" id="3008_P_R02" pid="PSA_P_R05" value="6194" />
+
+
+
+    <brandType name="全兼容" id="NISSAN_P_R01" pid="RZC_5" value="-1"/>
+    <brandType name="逍客" id="NISSAN_P_R02" pid="RZC_5" value="-1"/>
+    <brandType name="天籁" id="NISSAN_P_R03" pid="RZC_5" value="-1"/>
+    <brandType name="奇骏" id="NISSAN_P_R04" pid="RZC_5" value="-1"/>
+    <brandType name="JUKE" id="NISSAN_P_R05" pid="RZC_5" value="-1"/>
+    <brandType name="ALTIMA" id="NISSAN_P_R06" pid="RZC_5" value="-1"/>
+    <brandType name="楼兰" id="NISSAN_P_R07" pid="RZC_5" value="-1"/>
+    <brandType name="骐达/纳瓦拉/途达" id="NISSAN_P_R08" pid="RZC_5" value="-1"/>
+
+
+    <car name="日产 全兼容" id="ALL_P_R01" pid="NISSAN_P_R01" value="6257" />
+
+    <car name="逍客 16-17(自动空调)" id="QASHIQAI_P_R01" pid="NISSAN_P_R02" value="6257" />
+    <car name="逍客 16-17(手动空调)" id="QASHIQAI_P_R02" pid="NISSAN_P_R02" value="6258" />
+    <car name="日产 2016款新逍客(自动空调)" id="QASHIQAI_P_R03" pid="NISSAN_P_R02" value="13438" />
+    <car name="日产 2016款新逍客(手动空调)" id="QASHIQAI_P_R04" pid="NISSAN_P_R02" value="13439" />
+    <car name="日产 2018-2022款 逍客" id="QASHIQAI_P_R05" pid="NISSAN_P_R02" value="13434" />
+
+    <car name="天籁 13-17款(自动空调)" id="TEANA_P_R01" pid="NISSAN_P_R03" value="6259" />
+    <car name="天籁 13-17款(手动空调)" id="TEANA_P_R02" pid="NISSAN_P_R03" value="6260" />
+    <car name="日产 08-12 天籁公爵低配" id="TEANA_P_R03" pid="NISSAN_P_R03" value="6268" />
+    <car name="日产 08-12 天籁公爵高配" id="TEANA_P_R04" pid="NISSAN_P_R03" value="6278" />
+    <car name="日产 2013款新天籁(自动空调)" id="TEANA_P_R05" pid="NISSAN_P_R03" value="13440" />
+    <car name="日产 2013款新天籁(手动空调)" id="TEANA_P_R06" pid="NISSAN_P_R03" value="13991" />
+    <car name="日产 08-12款天籁(自动空调)" id="TEANA_P_R07" pid="NISSAN_P_R03" value="13433" />
+    <car name="日产 08-12款天籁(手动空调)" id="TEANA_P_R08" pid="NISSAN_P_R03" value="13437" />
+
+    <car name="中东16奇骏高配" id="XTRAIL_P_R01" pid="NISSAN_P_R04" value="6267" />
+    <car name="日产 2014款新奇骏高配(自动空调)" id="XTRAIL_P_R02" pid="NISSAN_P_R04" value="13992" />
+    <car name="日产 2014款新奇骏低配(手动空调)" id="XTRAIL_P_R03" pid="NISSAN_P_R04" value="13993" />
+
+    <car name="日产 2012款JUKE" id="JUKE_P_R01" pid="NISSAN_P_R05" value="6281" />
+
+    <car name="日产 2012款ALTIMA 美版竖屏 单驱" id="ALTIMA_P_R01" pid="NISSAN_P_R06" value="6283" />
+    <car name="日产 2012款ALTIMA 美版竖屏 双驱" id="ALTIMA_P_R02" pid="NISSAN_P_R06" value="6297" />
+
+    <car name="日产 2015-2021款 楼兰(自动空调)" id="MURANO_P_R01" pid="NISSAN_P_R07" value="13432" />
+    <car name="日产 2015-2021款 楼兰(手动空调)" id="MURANO_P_R02" pid="NISSAN_P_R07" value="13436" />
+
+    <car name="日产 11-16新骐达/2017款纳瓦拉/2018款途达(自动空调)" id="TIIDA_P_R01" pid="NISSAN_P_R08" value="13431" />
+    <car name="日产 11-16新骐达/2017款纳瓦拉/2018款途达(手动空调)" id="TIIDA_P_R02" pid="NISSAN_P_R08" value="13435" />
+
+
+
+
+    <brandType name="全兼容" id="GM_P_R01" pid="RZC_6" value="-1"/>
+    <brandType name="凯越" id="GM_P_R02" pid="RZC_6" value="-1"/>
+    <brandType name="科沃兹/赛欧" id="GM_P_R03" pid="RZC_6" value="-1"/>
+    <brandType name="君威" id="GM_P_R04" pid="RZC_6" value="-1"/>
+    <brandType name="探界者" id="GM_P_R05" pid="RZC_6" value="-1"/>
+    <brandType name="科鲁兹" id="GM_P_R06" pid="RZC_6" value="-1"/>
+    <brandType name="英朗" id="GM_P_R07" pid="RZC_6" value="-1"/>
+    <brandType name="威朗" id="GM_P_R08" pid="RZC_6" value="-1"/>
+    <brandType name="君越" id="GM_P_R09" pid="RZC_6" value="-1"/>
+    <brandType name="迈锐宝" id="GM_P_R10" pid="RZC_6" value="-1"/>
+    <brandType name="GL8" id="GM_P_R11" pid="RZC_6" value="-1"/>
+    <brandType name="科帕奇" id="GM_P_R12" pid="RZC_6" value="-1"/>
+    <brandType name="Suburban" id="GM_P_R13" pid="RZC_6" value="-1"/>
+    <brandType name="Colorado" id="GM_P_R14" pid="RZC_6" value="-1"/>
+    <brandType name="Traverse" id="GM_P_R15" pid="RZC_6" value="-1"/>
+    <brandType name="Silverado" id="GM_P_R16" pid="RZC_6" value="-1"/>
+    <brandType name="Terrain" id="GM_P_R17" pid="RZC_6" value="-1"/>
+    <brandType name="Yukon" id="GM_P_R18" pid="RZC_6" value="-1"/>
+    <brandType name="Sierra" id="GM_P_R19" pid="RZC_6" value="-1"/>
+    <brandType name="Impala" id="GM_P_R20" pid="RZC_6" value="-1"/>
+    <brandType name="Avalanche" id="GM_P_R21" pid="RZC_6" value="-1"/>
+    <brandType name="Tahoe" id="GM_P_R22" pid="RZC_6" value="-1"/>
+    <brandType name="Onix" id="GM_P_R23" pid="RZC_6" value="-1"/>
+    <brandType name="科迈罗" id="GM_P_R24" pid="RZC_6" value="-1"/>
+
+
+
+    <car name="全兼容" id="ALL_P_R01" pid="GM_P_R01" value="6050" />
+
+    <car name="18凯越" id="EXCELLE_P_R01" pid="GM_P_R02" value="6050" />
+
+    <car name="16-18科沃兹/15-17赛欧03" id="COWARDS_P_R01" pid="GM_P_R03" value="6050" />
+
+    <car name="14-15君威" id="REGAL_P_R01" pid="GM_P_R04" value="6050" />
+    <car name="君威低配 09-13" id="REGAL_P_R02" pid="GM_P_R04" value="6056" />
+    <car name="君威高配 09-13" id="REGAL_P_R03" pid="GM_P_R04" value="6057" />
+
+    <car name="17-18探界者" id="EQUINOX_P_R01" pid="GM_P_R05" value="6050" />
+    <car name="雪佛兰 10-17款 Equinox 低配" id="EQUINOX_P_R02" pid="GM_P_R05" value="13135"/>
+    <car name="雪佛兰 10-17款 Equinox 中高配" id="EQUINOX_P_R03" pid="GM_P_R05" value="13143"/>
+
+
+    <car name="2019 科鲁兹" id="CRUZE_P_R01" pid="GM_P_R06" value="6050" />
+    <car name="科鲁兹 09-18" id="CRUZE_P_R02" pid="GM_P_R06" value="6053" />
+    <car name="科鲁兹顶配 09-18" id="CRUZE_P_R03" pid="GM_P_R06" value="6079" />
+
+    <car name="英朗低配 10-14" id="EXCELLEXT_P_R01" pid="GM_P_R07" value="6066" />
+    <car name="英朗高配 10-14" id="EXCELLEXT_P_R02" pid="GM_P_R07" value="6067" />
+    <car name="英朗低配 15-17" id="EXCELLEXT_P_R03" pid="GM_P_R07" value="6060" />
+    <car name="英朗高配 15-17" id="EXCELLEXT_P_R04" pid="GM_P_R07" value="6061" />
+
+    <car name="威朗高配 15-17" id="VERANO_P_R01" pid="GM_P_R08" value="6065" />
+    <car name="威朗低配 15-17" id="VERANO_P_R02" pid="GM_P_R08" value="6064" />
+
+    <car name="君越低配 09-12" id="LACROSS_P_R01" pid="GM_P_R09" value="6074" />
+    <car name="君越高配 09-12" id="LACROSS_P_R02" pid="GM_P_R09" value="6075" />
+    <car name="君越低配 13-15" id="LACROSS_P_R03" pid="GM_P_R09" value="6072" />
+    <car name="君越高配 13-15" id="LACROSS_P_R04" pid="GM_P_R09" value="6073" />
+
+    <car name="迈锐宝XL低配 16-18" id="MALIBU_P_R01" pid="GM_P_R10" value="6070" />
+    <car name="迈锐宝XL高配 16-18" id="MALIBU_P_R02" pid="GM_P_R10" value="6071" />
+    <car name="迈锐宝低配 12-14" id="MALIBU_P_R03" pid="GM_P_R10" value="6054" />
+    <car name="迈锐宝高配 12-14" id="MALIBU_P_R04" pid="GM_P_R10" value="6055" />
+    <car name="12-14款 老迈瑞宝顶配" id="MALIBU_P_R05" pid="GM_P_R10" value="6078"/>
+
+    <car name="GL8低配 17-18" id="GL8_P_R01" pid="GM_P_R11" value="6062" />
+    <car name="GL8高配 17-18" id="GL8_P_R02" pid="GM_P_R11" value="6063" />
+
+    <car name="雪佛兰 17款科帕奇" id="CAPTIVA_P_R01" pid="GM_P_R12" value="6094" />
+    <car name="雪佛兰 12-17款科帕奇(不保留主机)" id="CAPTIVA_P_R02" pid="GM_P_R12" value="12887" />
+
+    <car name="雪佛兰 10-23款 Suburban 低配" id="SUBURBAN_P_R01" pid="GM_P_R13" value="13131"/>
+    <car name="雪佛兰 10-23款 Suburban 高配" id="SUBURBAN_P_R02" pid="GM_P_R13" value="13139"/>
+
+    <car name="雪佛兰 22款 Colorado 低配" id="COLORADO_P_R01" pid="GM_P_R14" value="13132"/>
+    <car name="雪佛兰 22款 Colorado 高配" id="COLORADO_P_R02" pid="GM_P_R14" value="13140"/>
+
+    <car name="雪佛兰 18款 Traverse 低配" id="TRAVERSE_P_R01" pid="GM_P_R15" value="13133"/>
+    <car name="雪佛兰 18款 Traverse 高配" id="TRAVERSE_P_R02" pid="GM_P_R15" value="13141"/>
+
+    <car name="雪佛兰 12-19款 Silverado 低配" id="SILVERADO_P_R01" pid="GM_P_R16" value="13134"/>
+    <car name="雪佛兰 12-19款 Silverado 高配" id="SILVERADO_P_R02" pid="GM_P_R16" value="13142"/>
+
+    <car name="Terrain 低配" id="TERRAIN_P_R01" pid="GM_P_R17" value="13135"/>
+    <car name="11-23款 Terrain 低配" id="TERRAIN_P_R02" pid="GM_P_R17" value="13137"/>
+    <car name="Terrain 中高配" id="TERRAIN_P_R03" pid="GM_P_R17" value="13143"/>
+    <car name="11-23款 Terrain 高配" id="TERRAIN_P_R04" pid="GM_P_R17" value="13145"/>
+
+    <car name="雪佛兰 13-19款 Yukon 低配" id="YUKON_P_R01" pid="GM_P_R18" value="13136"/>
+    <car name="雪佛兰 13-19款 Yukon 高配" id="YUKON_P_R02" pid="GM_P_R18" value="13144"/>
+
+    <car name="15-17款 Sierra 低配" id="SIERRA_P_R01" pid="GM_P_R19" value="13138"/>
+    <car name="15-17款 Sierra 高配" id="SIERRA_P_R02" pid="GM_P_R19" value="13146"/>
+
+    <car name="17款 Impala" id="IMPALA_P_R01" pid="GM_P_R20" value="13147"/>
+
+    <car name="Avalanche-13款" id="AVALANCHE_P_R01" pid="GM_P_R21" value="13148"/>
+
+    <car name="Tahoe-13款" id="TAHOE_P_R01" pid="GM_P_R22" value="13149"/>
+
+    <car name="23-24款 Onix" id="ONIX_P_R01" pid="GM_P_R23" value="13150"/>
+
+    <car name="10-15款 科迈罗" id="CAMARO_P_R01" pid="GM_P_R24" value="6099"/>
+
+
+
+
+    <brandType name="全兼容" id="FORD_P_R01" pid="RZC_7" value="-1"/>
+    <brandType name="蒙迪欧" id="FORD_P_R02" pid="RZC_7" value="-1"/>
+    <brandType name="锐界" id="FORD_P_R03" pid="RZC_7" value="-1"/>
+    <brandType name="福克斯/翼博/嘉年华" id="FORD_P_R04" pid="RZC_7" value="-1"/>
+    <brandType name="翼虎" id="FORD_P_R05" pid="RZC_7" value="-1"/>
+    <brandType name="金牛座" id="FORD_P_R06" pid="RZC_7" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_R01" pid="FORD_P_R01" value="6004" />
+
+    <car name="13-20蒙迪欧/7-12蒙迪欧致胜" id="MONDEO_P_R01" pid="FORD_P_R02" value="6004" />
+
+    <car name="15-18锐界" id="EDGE_P_R01" pid="FORD_P_R03" value="6004" />
+
+    <car name="12-17福克斯/翼博13-17/9-12嘉年华" id="FOCUS_P_R01" pid="FORD_P_R04" value="6005" />
+
+    <car name="13-16翼虎" id="KUGA_P_R01" pid="FORD_P_R05" value="6005" />
+    <car name="翼虎 17款至今" id="KUGA_P_R02" pid="FORD_P_R05" value="6006" />
+
+    <car name="金牛座 18款" id="TAURUS_P_R01" pid="FORD_P_R06" value="6007" />
+
+
+
+
+    <brandType name="全兼容" id="RENAULT_P_R01" pid="RZC_8" value="-1"/>
+    <brandType name="科雷傲/SM6" id="RENAULT_P_R02" pid="RZC_8" value="-1"/>
+    <brandType name="MEGANE" id="RENAULT_P_R03" pid="RZC_8" value="-1"/>
+    <brandType name="KADJAR" id="RENAULT_P_R04" pid="RZC_8" value="-1"/>
+    <brandType name="卡缤" id="RENAULT_P_R05" pid="RZC_8" value="-1"/>
+    <brandType name="CLIO5" id="RENAULT_P_R06" pid="RZC_8" value="-1"/>
+    <brandType name="DUSTER" id="RENAULT_P_R07" pid="RZC_8" value="-1"/>
+
+    <car name="全兼容" id="ALL_P_R01" pid="RENAULT_P_R01" value="1701" />
+
+    <car name="科雷傲中配 17-18" id="KOLEOS_P_R01" pid="RENAULT_P_R02" value="1701" />
+    <car name="科雷傲高配 17-18" id="KOLEOS_P_R02" pid="RENAULT_P_R02" value="1700" />
+    <car name="科雷傲低配 17-18(手动空调)" id="KOLEOS_P_R03" pid="RENAULT_P_R02" value="1713" />
+    <car name="17-18科雷傲中配" id="KOLEOS_P_R04" pid="RENAULT_P_R02" value="1701" />
+    <car name="科雷傲低配 17-18/低配 18 款SM6(自动空调)" id="KOLEOS_P_R05" pid="RENAULT_P_R02" value="1730" />
+    <car name="2017-2018 科雷傲中配 2 自动空调" id="KOLEOS_P_R06" pid="RENAULT_P_R02" value="1742" />
+    <car name="17-18款 科雷傲 中配3" id="KOLEOS_P_R07" pid="RENAULT_P_R02" value="1753"/>
+
+
+    <car name="土耳其 MEGANE（四代） 低配(手动空调)" id="MEGANE_P_R01" pid="RENAULT_P_R03" value="1714" />
+    <car name="土耳其 MEGANE（四代） 中配" id="MEGANE_P_R02" pid="RENAULT_P_R03" value="1715" />
+    <car name="土耳其 MEGANE（四代） 高配" id="MEGANE_P_R03" pid="RENAULT_P_R03" value="1716" />
+    <car name="土耳其 低配(手动空调)2023 MEGANE4" id="MEGANE_P_R04" pid="RENAULT_P_R03" value="1722" />
+    <car name="土耳其 中配 2023 MEGANE4" id="MEGANE_P_R05" pid="RENAULT_P_R03" value="1723" />
+    <car name="土耳其 高配 2023 MEGANE4" id="MEGANE_P_R06" pid="RENAULT_P_R03" value="1724" />
+    <car name="土耳其 低配(自动空调)2023 MEGANE4" id="MEGANE_P_R07" pid="RENAULT_P_R03" value="1728" />
+    <car name="土耳其 MEGANE 低配(自动空调)" id="MEGANE_P_R08" pid="RENAULT_P_R03" value="1729" />
+
+
+    <car name="土耳其  16~18款 KADJAR/22款 KADJAR 低配" id="KADJAR_P_R01" pid="RENAULT_P_R04" value="1718" />
+    <car name="22 KADJAR 中配" id="KADJAR_P_R02" pid="RENAULT_P_R04" value="1733" />
+    <car name="土耳其  16~18款 KADJAR 中配" id="KADJAR_P_R03" pid="RENAULT_P_R04" value="1735" />
+    <car name="土耳其  16~18款 KADJAR/22款 KADJAR 高配" id="KADJAR_P_R04" pid="RENAULT_P_R04" value="1736" />
+    <car name="16-22 KADJAR 低配 手动空调" id="KADJAR_P_R05" pid="RENAULT_P_R04" value="1755" />
+
+    <car name="国内 15卡缤(高配)" id="CAPTUR_P_R01" pid="RENAULT_P_R05" value="1720" />
+    <car name="国内 15卡缤(中低配)" id="CAPTUR_P_R02" pid="RENAULT_P_R05" value="1721" />
+
+    <car name="土耳其 CLIO5 低配(手动空调)" id="CLIO5_P_R01" pid="RENAULT_P_R06" value="1722" />
+    <car name="土耳其 CLIO5 中配" id="CLIO5_P_R02" pid="RENAULT_P_R06" value="1723" />
+    <car name="土耳其 CLIO5 高配" id="CLIO5_P_R03" pid="RENAULT_P_R06" value="1724" />
+    <car name="土耳其 CLIO5 低配(自动空调)" id="CLIO5_P_R04" pid="RENAULT_P_R06" value="1728" />
+
+    <car name="2024款 RENAULT DUSTER 低配(E-TECH)(进口) 手动空调" id="DUSTER_P_R01" pid="RENAULT_P_R07" value="1754"/>
+
+
+
+
+    <brandType name="全兼容" id="CHERY_P_R01" pid="RZC_9" value="-1"/>
+    <brandType name="艾瑞泽" id="CHERY_P_R02" pid="RZC_9" value="-1"/>
+    <brandType name="捷途" id="CHERY_P_R03" pid="RZC_9" value="-1"/>
+    <brandType name="小蚂蚁" id="CHERY_P_R04" pid="RZC_9" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_R01" pid="CHERY_P_R01" value="6601" />
+
+    <car name="艾瑞泽5 16-17款" id="ARRIZO_P_R01" pid="CHERY_P_R02" value="6601" />
+
+    <car name="捷途X70 18款" id="JETOUR_P_R01" pid="CHERY_P_R03" value="6602" />
+
+    <car name="奇瑞 21款小蚂蚁EQ1" id="ANT_P_R01" pid="CHERY_P_R04" value="6613" />
+
+
+    <brandType name="全兼容" id="HAIMA_P_R01" pid="RZC_10" value="-1"/>
+    <brandType name="海马S7" id="HAIMA_P_R02" pid="RZC_10" value="-1"/>
+
+    <car name="海马 全兼容" id="ALL_P_R01" pid="HAIMA_P_R01" value="6752" />
+
+    <car name="海马S7 17款" id="S7_P_R01" pid="HAIMA_P_R02" value="6752" />
+    <car name="海马S7 13-15款" id="S7_P_R02" pid="HAIMA_P_R02" value="1891" />
+
+
+
+    <brandType name="全兼容" id="CHANGAN_P_R01" pid="RZC_11" value="-1"/>
+    <brandType name="CS75" id="CHANGAN_P_R02" pid="RZC_11" value="-1"/>
+    <brandType name="逸动" id="CHANGAN_P_R03" pid="RZC_11" value="-1"/>
+    <brandType name="欧尚" id="CHANGAN_P_R04" pid="RZC_11" value="-1"/>
+    <brandType name="CX70" id="CHANGAN_P_R05" pid="RZC_11" value="-1"/>
+
+
+
+    <car name="全兼容" id="ALL_P_R01" pid="CHANGAN_P_R01" value="1346" />
+
+    <car name="13-17CS75" id="CS75_P_R01" pid="CHANGAN_P_R02" value="1346" />
+
+    <car name="逸动DT 12-17" id="YIDONG_P_R01" pid="CHANGAN_P_R03" value="1349" />
+
+    <car name="欧尚科赛 18款" id="OSHANG_P_R01" pid="CHANGAN_P_R04" value="1481" />
+
+    <car name="CX70 16-17" id="CX70_P_R01" pid="CHANGAN_P_R05" value="1480" />
+    <car name="CX70 15" id="CX70_P_R02" pid="CHANGAN_P_R05" value="14892" />
+
+
+
+
+
+    <brandType name="全兼容" id="DFM_P_R01" pid="RZC_12" value="-1"/>
+    <brandType name="AX7" id="DFM_P_R02" pid="RZC_12" value="-1"/>
+    <brandType name="AX5" id="DFM_P_R03" pid="RZC_12" value="-1"/>
+    <brandType name="风神" id="DFM_P_R04" pid="RZC_12" value="-1"/>
+    <brandType name="风行" id="DFM_P_R05" pid="RZC_12" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_R01" pid="DFM_P_R01" value="1470" />
+
+    <car name="AX7 15-17" id="AX7_P_R01" pid="DFM_P_R02" value="1470" />
+    <car name="AX7 18款" id="AX7_P_R02" pid="DFM_P_R02" value="1471" />
+    <car name="AX7 18款(带全景360)" id="AX7_P_R03" pid="DFM_P_R02" value="1472" />
+
+    <car name="AX5 16-18" id="AX5_P_R01" pid="DFM_P_R03" value="1477" />
+
+    <car name="风神A60 12-16" id="FENGSHENG_P_R01" pid="DFM_P_R04" value="1478" />
+
+    <car name="东风风行 22 款 M5" id="FENGXING_P_R01" pid="DFM_P_R05" value="14776" />
+
+
+
+    <brandType name="全兼容" id="GREATWALL_P_R01" pid="RZC_13" value="-1"/>
+    <brandType name="哈弗" id="GREATWALL_P_R02" pid="RZC_13" value="-1"/>
+    <brandType name="长城炮" id="GREATWALL_P_R03" pid="RZC_13" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_R01" pid="GREATWALL_P_R01" value="1450" />
+
+    <car name="哈弗17-18M6" id="HAVAL_P_R01" pid="GREATWALL_P_R02" value="1450" />
+    <car name="哈弗13-17H6运动版" id="HAVAL_P_R02" pid="GREATWALL_P_R02" value="1453" />
+    <car name="哈弗15-17H9" id="HAVAL_P_R03" pid="GREATWALL_P_R02" value="1454" />
+    <car name="哈弗13-17H6运动版(带右视)" id="HAVAL_P_R04" pid="GREATWALL_P_R02" value="1453" />
+    <car name="哈弗14-18H2红标" id="HAVAL_P_R05" pid="GREATWALL_P_R02" value="14573" />
+    <car name="哈弗20款H4" id="HAVAL_P_R06" pid="GREATWALL_P_R02" value="14582" />
+
+    <car name="19长城炮" id="GREATWALLCANNON_P_R01" pid="GREATWALL_P_R03" value="14581" />
+
+
+
+
+    <brandType name="全兼容" id="JAC_P_R01" pid="RZC_14" value="-1"/>
+    <brandType name="M5/S3" id="JAC_P_R02" pid="RZC_14" value="-1"/>
+
+
+    <car name="江淮 全兼容" id="ALL_P_R01" pid="JAC_P_R01" value="1333" />
+
+    <car name="江淮 13-18M5/13-16S3" id="M5_P_R01" pid="JAC_P_R02" value="1333" />
+
+
+
+    <brandType name="全兼容" id="SGMW_P_R01" pid="RZC_15" value="-1"/>
+    <brandType name="五菱宝骏 730/560" id="SGMW_P_R02" pid="RZC_15" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_R01" pid="SGMW_P_R01" value="1338" />
+
+    <car name="14-17款730/15-17款560" id="730_P_R01" pid="SGMW_P_R02" value="1338" />
+
+
+
+
+    <brandType name="全兼容" id="HYUNDAI_KIA_P_R01" pid="RZC_16" value="-1"/>
+    <brandType name="途胜" id="HYUNDAI_KIA_P_R02" pid="RZC_16" value="-1"/>
+    <brandType name="K3" id="HYUNDAI_KIA_P_R03" pid="RZC_16" value="-1"/>
+    <brandType name="胜达" id="HYUNDAI_KIA_P_R04" pid="RZC_16" value="-1"/>
+    <brandType name="IX25" id="HYUNDAI_KIA_P_R05" pid="RZC_16" value="-1"/>
+    <brandType name="朗动/领动" id="HYUNDAI_KIA_P_R06" pid="RZC_16" value="-1"/>
+    <brandType name="IX35" id="HYUNDAI_KIA_P_R07" pid="RZC_16" value="-1"/>
+    <brandType name="索纳塔八" id="HYUNDAI_KIA_P_R08" pid="RZC_16" value="-1"/>
+    <brandType name="起亚 CEED" id="HYUNDAI_KIA_P_R09" pid="RZC_16" value="-1"/>
+
+
+
+    <car name="现代起亚 全兼容" id="ALL_P_R01" pid="HYUNDAI_KIA_P_R01" value="6350" />
+
+    <car name="15-18途胜" id="TUCSON_P_R01" pid="HYUNDAI_KIA_P_R02" value="6350" />
+
+    <car name="13-17K3" id="K3_P_R01" pid="HYUNDAI_KIA_P_R03" value="6350" />
+
+    <car name="15-17胜达" id="SANTA_P_R01" pid="HYUNDAI_KIA_P_R04" value="6350" />
+
+    <car name="17-19IX25" id="IX25_P_R01" pid="HYUNDAI_KIA_P_R05" value="6350" />
+
+    <car name="12-16朗动/16-18领动" id="LANGDONG_P_R01" pid="HYUNDAI_KIA_P_R06" value="6350" />
+
+    <car name="IX35 10-15款 低配" id="IX35_P_R01" pid="HYUNDAI_KIA_P_R07" value="6355" />
+
+    <car name="索纳塔八 12-16款 低配" id="SONATA8_P_R01" pid="HYUNDAI_KIA_P_R08" value="6356" />
+    <car name="索纳塔八 12-16款 中配" id="SONATA8_P_R02" pid="HYUNDAI_KIA_P_R08" value="6357" />
+    <car name="索纳塔八 12-16款 高配" id="SONATA8_P_R03" pid="HYUNDAI_KIA_P_R08" value="6358" />
+
+    <car name="2011 款起亚 CEED" id="CEED_P_R01" pid="HYUNDAI_KIA_P_R09" value="6384" />
+
+
+
+    <brandType name="全兼容" id="BESTURN_P_R01" pid="RZC_17" value="-1"/>
+    <brandType name="X80" id="BESTURN_P_R02" pid="RZC_17" value="-1"/>
+    <brandType name="B50" id="BESTURN_P_R03" pid="RZC_17" value="-1"/>
+
+
+    <car name="奔腾 全兼容" id="ALL_P_R01" pid="BESTURN_P_R01" value="1890" />
+
+    <car name="奔腾 17款X80" id="X80_P_R01" pid="BESTURN_P_R02" value="1890" />
+
+    <car name="奔腾 9-12B50/13-15B50" id="B50_P_R01" pid="BESTURN_P_R03" value="1356" />
+
+
+
+
+    <brandType name="全兼容" id="TRUMPCHI_P_R01" pid="RZC_18" value="-1"/>
+    <brandType name="传祺GS4" id="TRUMPCHI_P_R02" pid="RZC_18" value="-1"/>
+    <brandType name="传祺GA4" id="TRUMPCHI_P_R03" pid="RZC_18" value="-1"/>
+    <brandType name="传祺GE3" id="TRUMPCHI_P_R04" pid="RZC_18" value="-1"/>
+    <brandType name="传祺GA3" id="TRUMPCHI_P_R05" pid="RZC_18" value="-1"/>
+
+
+    <car name="传祺 全兼容" id="ALL_P_R01" pid="TRUMPCHI_P_R01" value="1854" />
+
+    <car name="传祺 18传祺GS4" id="GS4_P_R01" pid="TRUMPCHI_P_R02" value="1854" />
+    <car name="传祺 18GS4混动版" id="GS4_P_R02" pid="TRUMPCHI_P_R02" value="1857" />
+    <car name="传祺 15-17GS4" id="GS4_P_R03" pid="TRUMPCHI_P_R02" value="1869" />
+
+    <car name="传祺 18传祺GA4" id="GA4_P_R01" pid="TRUMPCHI_P_R03" value="1855" />
+
+    <car name="传祺 18传祺GE3" id="GE3_P_R01" pid="TRUMPCHI_P_R04" value="1856" />
+
+    <car name="传祺 13-14GA3" id="GA3_P_R01" pid="TRUMPCHI_P_R05" value="1850" />
+
+
+
+
+    <brandType name="全兼容" id="JEEP_P_R01" pid="RZC_19" value="-1"/>
+    <brandType name="自由光" id="JEEP_P_R02" pid="RZC_19" value="-1"/>
+    <brandType name="大切诺基" id="JEEP_P_R03" pid="RZC_19" value="-1"/>
+    <brandType name="指南者" id="JEEP_P_R04" pid="RZC_19" value="-1"/>
+    <brandType name="公羊" id="JEEP_P_R05" pid="RZC_19" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_R01" pid="JEEP_P_R01" value="6401" />
+
+    <car name="自由光 16-17款（中配）" id="CHEROKEE_P_R01" pid="JEEP_P_R02" value="6401" />
+    <car name="自由光 16-17款（低配）" id="CHEROKEE_P_R02" pid="JEEP_P_R02" value="6422" />
+
+    <car name="大切诺基 14-17款（中配）" id="GRANDCHEROKEE_P_R01" pid="JEEP_P_R03" value="6405" />
+    <car name="大切诺基 14-17款（低配）" id="GRANDCHEROKEE_P_R02" pid="JEEP_P_R03" value="6426" />
+
+    <car name="吉普 16-20款指南者（中配）" id="COMPASS_P_R01" pid="JEEP_P_R04" value="6403" />
+    <car name="吉普 16-20款指南者（低配）" id="COMPASS_P_R02" pid="JEEP_P_R04" value="6424" />
+
+    <car name="15款 公羊（高配）" id="RAM_P_R01" pid="JEEP_P_R05" value="6411" />
+    <car name="15款 公羊（中配）" id="RAM_P_R02" pid="JEEP_P_R05" value="6432" />
+    <car name="15款 公羊（低配）" id="RAM_P_R03" pid="JEEP_P_R05" value="6433" />
+
+
+
+    <brandType name="全兼容" id="ZOTYE_P_R01" pid="RZC_20" value="-1"/>
+    <brandType name="众泰 SR9" id="ZOTYE_P_R02" pid="RZC_20" value="-1"/>
+    <brandType name="众泰 SR7" id="ZOTYE_P_R03" pid="RZC_20" value="-1"/>
+
+
+    <car name="众泰 全兼容" id="ALL_P_R01" pid="ZOTYE_P_R01" value="6464" />
+
+    <car name="众泰 SR9 17款" id="SR9_P_R01" pid="ZOTYE_P_R02" value="6464" />
+
+    <car name="SR7 16-17款" id="SR7_P_R01" pid="ZOTYE_P_R03" value="6465" />
+
+
+
+    <brandType name="全兼容" id="GEELY_P_R01" pid="RZC_21" value="-1"/>
+    <brandType name="远景SUV" id="GEELY_P_R02" pid="RZC_21" value="-1"/>
+    <brandType name="EC7" id="GEELY_P_R03" pid="RZC_21" value="-1"/>
+
+
+
+    <car name="吉利 全兼容" id="ALL_P_R01" pid="GEELY_P_R01" value="6450" />
+
+    <car name="远景SUV 16-17" id="YUANJING_P_R01" pid="GEELY_P_R02" value="6450" />
+
+    <car name="EC7 14款" id="EC7_P_R01" pid="GEELY_P_R03" value="6456" />
+
+
+    <brandType name="全兼容" id="ROEWE_P_R01" pid="RZC_22" value="-1"/>
+    <brandType name="RX5" id="ROEWE_P_R02" pid="RZC_22" value="-1"/>
+    <brandType name="Ei6" id="ROEWE_P_R03" pid="RZC_22" value="-1"/>
+
+
+
+    <car name="荣威 全兼容" id="ALL_P_R01" pid="ROEWE_P_R01" value="1905" />
+
+    <car name="荣威 16-18款RX5(手动空调)" id="RX5_P_R01" pid="ROEWE_P_R02" value="1905" />
+    <car name="荣威 16-18款RX5(自动空调)" id="RX5_P_R02" pid="ROEWE_P_R02" value="13846" />
+
+    <car name="荣威 17款 Ei6混动" id="EI6_P_R01" pid="ROEWE_P_R03" value="1918" />
+
+
+
+    <brandType name="全兼容" id="MG_P_R01" pid="RZC_23" value="-1"/>
+    <brandType name="名爵 ZS" id="MG_P_R02" pid="RZC_23" value="-1"/>
+
+    <car name="名爵 全兼容" id="ALL_P_R01" pid="MG_P_R01" value="1906" />
+
+    <car name="名爵 17款ZS" id="ZS_P_R01" pid="MG_P_R02" value="1906" />
+
+
+
+    <brandType name="全兼容" id="JMC_P_R01" pid="RZC_24" value="-1"/>
+    <brandType name="域虎" id="JMC_P_R02" pid="RZC_24" value="-1"/>
+
+    <car name="江铃 全兼容" id="ALL_P_R01" pid="JMC_P_R01" value="7200" />
+
+    <car name="江铃 18款域虎3" id="YUHU_P_R01" pid="JMC_P_R02" value="7200" />
+
+
+    <brandType name="全兼容" id="NAZHIJIE_P_R01" pid="RZC_25" value="-1"/>
+    <brandType name="U6" id="NAZHIJIE_P_R02" pid="RZC_25" value="-1"/>
+
+
+
+    <car name="纳智捷 全兼容" id="ALL_P_R01" pid="NAZHIJIE_P_R01" value="7201" />
+
+    <car name="纳智捷U6 14-17" id="U6_P_R01" pid="NAZHIJIE_P_R02" value="7201" />
+
+
+
+    <brandType name="全兼容" id="BENZ_P_R01" pid="RZC_26" value="-1"/>
+    <brandType name="威霆" id="BENZ_P_R02" pid="RZC_26" value="-1"/>
+    <brandType name="奔驰ML" id="BENZ_P_R03" pid="RZC_26" value="-1"/>
+    <brandType name="奔驰GLK" id="BENZ_P_R04" pid="RZC_26" value="-1"/>
+    <brandType name="奔驰A" id="BENZ_P_R05" pid="RZC_26" value="-1"/>
+    <brandType name="奔驰B/R/GL/威雅诺" id="BENZ_P_R06" pid="RZC_26" value="-1"/>
+    <brandType name="奔驰C" id="BENZ_P_R07" pid="RZC_26" value="-1"/>
+    <brandType name="奔驰CLS" id="BENZ_P_R08" pid="RZC_26" value="-1"/>
+    <brandType name="奔驰SLK" id="BENZ_P_R09" pid="RZC_26" value="-1"/>
+    <brandType name="奔驰E" id="BENZ_P_R10" pid="RZC_26" value="-1"/>
+    <brandType name="奔驰CLK" id="BENZ_P_R11" pid="RZC_26" value="-1"/>
+    <brandType name="斯宾特" id="BENZ_P_R12" pid="RZC_26" value="-1"/>
+
+
+    <car name="奔驰 全兼容" id="ALL_P_R01" pid="BENZ_P_R01" value="8001" />
+
+    <car name="奔驰威霆 16款" id="VITO_P_R01" pid="BENZ_P_R02" value="8001" />
+    <car name="奔驰 2003-2013款威霆" id="VITO_P_R02" pid="BENZ_P_R02" value="8003" />
+    <car name="奔驰 2016-2018款威霆(加装鼠标)" id="VITO_P_R03" pid="BENZ_P_R02" value="8006"/>
+
+    <car name="14款奔驰ML350CDI/14款奔驰ML320" id="ML_P_R01" pid="BENZ_P_R03" value="8002" />
+    <car name="奔驰 14款 ML350CDI/14 款 ML320" id="ML_P_R02" pid="BENZ_P_R03" value="8004" />
+    <car name="奔驰 ML级" id="ML_P_R03" pid="BENZ_P_R03" value="8005"/>
+
+    <car name="奔驰 GLK300" id="GLK_P_R01" pid="BENZ_P_R04" value="8003" />
+
+    <car name="奔驰 A180" id="BENZA_P_R01" pid="BENZ_P_R05" value="8003" />
+    <car name="奔驰 A级" id="BENZA_P_R02" pid="BENZ_P_R05" value="8005"/>
+
+    <car name="奔驰 B级、R级、GL级、威雅诺" id="BENZB_P_R01" pid="BENZ_P_R06" value="8005"/>
+
+    <car name="奔驰 C级(2011-2013)" id="BENZC_P_R01" pid="BENZ_P_R07" value="8007"/>
+    <car name="奔驰 C级(2005-2007) " id="BENZC_P_R02" pid="BENZ_P_R07" value="8011"/>
+    <car name="奔驰 C级(2015 C180)" id="BENCZ_P_R03" pid="BENZ_P_R07" value="8013"/>
+
+    <car name="奔驰 12款CLS300" id="CLS_P_R01" pid="BENZ_P_R08" value="8007"/>
+
+    <car name="奔驰 2011款SLK200" id="SLK_P_R01" pid="BENZ_P_R09" value="8008"/>
+
+    <car name="奔驰 2010款 E260" id="BENZE_P_R01" pid="BENZ_P_R10" value="8009"/>
+
+    <car name="奔驰 2006款 CLK" id="CLK_P_R01" pid="BENZ_P_R11" value="8010"/>
+
+    <car name="奔驰 2022-2023 斯宾特" id="SPRINTER_P_R01" pid="BENZ_P_R12" value="8012"/>
+
+
+
+
+    <brandType name="全兼容" id="BRILLIANCE_P_R01" pid="RZC_29" value="-1"/>
+    <brandType name="中华V6" id="BRILLIANCE_P_R02" pid="RZC_29" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_R01" pid="BRILLIANCE_P_R01" value="1924" />
+
+    <car name="18款中华V6" id="V6_P_R01" pid="BRILLIANCE_P_R02" value="1924" />
+    <car name="18款中华V6带360(自动旗舰版)" id="V6_P_R02" pid="BRILLIANCE_P_R02" value="1925" />
+
+
+
+    <brandType name="全兼容" id="INFINITI_P_R01" pid="RZC_30" value="-1"/>
+    <brandType name="QX50" id="INFINITI_P_R02" pid="RZC_30" value="-1"/>
+    <brandType name="QX70" id="INFINITI_P_R03" pid="RZC_30" value="-1"/>
+    <brandType name="Q70" id="INFINITI_P_R04" pid="RZC_30" value="-1"/>
+    <brandType name="FX50" id="INFINITI_P_R05" pid="RZC_30" value="-1"/>
+    <brandType name="QX60" id="INFINITI_P_R06" pid="RZC_30" value="-1"/>
+
+
+    <car name="英菲尼迪 全兼容" id="ALL_P_R01" pid="INFINITI_P_R01" value="6254" />
+
+    <car name="英菲尼迪 15QX50" id="QX50_P_R01" pid="INFINITI_P_R02" value="6254" />
+
+    <car name="英菲尼迪 13款QX70(进口)" id="QX70_P_R01" pid="INFINITI_P_R03" value="12660" />
+    <car name="英菲尼迪 15-16款QX70(进口)" id="QX70_P_R02" pid="INFINITI_P_R03" value="12667" />
+
+    <car name="英菲尼迪 16款Q70(进口)" id="Q70_P_R01" pid="INFINITI_P_R04" value="12661" />
+    <car name="英菲尼迪 16款Q70(进口) 高配" id="Q70_P_R02" pid="INFINITI_P_R04" value="12662" />
+
+    <car name="英菲尼迪 09款FX50S(进口)" id="FX50_P_R01" pid="INFINITI_P_R05" value="12663" />
+
+    <car name="英菲尼迪 13款QX60(进口)" id="QX60_P_R01" pid="INFINITI_P_R06" value="12666" />
+
+
+
+    <brandType name="全兼容" id="BAIC_P_R01" pid="RZC_31" value="-1"/>
+    <brandType name="BJ90" id="BAIC_P_R02" pid="RZC_31" value="-1"/>
+
+
+    <car name="北汽 全兼容" id="ALL_P_R01" pid="BAIC_P_R01" value="8002" />
+
+    <car name="2019-2020 北汽BJ90" id="BJ90_P_R01" pid="BAIC_P_R02" value="8002" />
+
+
+    <brandType name="全兼容" id="BMW_P_R01" pid="RZC_32" value="-1"/>
+    <brandType name="CIC X3" id="BMW_P_R02" pid="RZC_32" value="-1"/>
+    <brandType name="NBT 系统" id="BMW_P_R03" pid="RZC_32" value="-1"/>
+    <brandType name="CCC 系统" id="BMW_P_R04" pid="RZC_32" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_R01" pid="BMW_P_R01" value="11465"/>
+
+    <car name="CIC 11-13款 X3" id="BMWX3_P_R01" pid="BMW_P_R02" value="11465"/>
+
+    <car name="NBT 系统(13-17款1系/13-17款3系/13-17款5系/16-18款X1/13-16款X3/14-15款X5)" id="BMWNBT_P_R01" pid="BMW_P_R03" value="11466"/>
+
+    <car name="CCC 系统(05-08款3系，04-09款5系，08-09款X5)" id="BMWCCC_P_R01" pid="BMW_P_R04" value="11467"/>
+
+
+    <brandType name="全兼容" id="SWM_P_R01" pid="RZC_33" value="-1"/>
+    <brandType name="G05" id="SWM_P_R02" pid="RZC_33" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_R01" pid="SWM_P_R01" value="9104"/>
+
+    <car name="2022 G05(海外版本)" id="G05_P_R01" pid="SWM_P_R02" value="9104"/>
+
+
+    <brandType name="全兼容" id="OPEL_P_R01" pid="RZC_34" value="-1"/>
+    <brandType name="Astra J" id="OPEL_P_R02" pid="RZC_34" value="-1"/>
+    <brandType name="Insignia" id="OPEL_P_R03" pid="RZC_34" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_R01" pid="OPEL_P_R01" value="6066"/>
+
+    <car name="2011-2017 Astra J(低配)" id="ASTRAJ_P_R01" pid="OPEL_P_R02" value="6066"/>
+    <car name="2011-2017 Astra J(高配)" id="ASTRAJ_P_R02" pid="OPEL_P_R02" value="6067"/>
+
+    <car name="2011-2012 Insignia(低配)" id="INSIGNIA_P_R01" pid="OPEL_P_R03" value="6056"/>
+    <car name="2011-2012 Insignia(高配)" id="INSIGNIA_P_R02" pid="OPEL_P_R03" value="6057"/>
+
+
+
+    <brandType name="全兼容" id="DODGE_P_R01" pid="RZC_35" value="-1"/>
+    <brandType name="CHARGER" id="DODGE_P_R02" pid="RZC_35" value="-1"/>
+    <brandType name="DURANGO" id="DODGE_P_R03" pid="RZC_35" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_R01" pid="DODGE_P_R01" value="6420"/>
+
+    <car name="15款 CHARGER(中配)" id="CHARGER_P_R01" pid="DODGE_P_R02" value="6420"/>
+    <car name="15款 CHARGER(低配)" id="CHARGER_P_R02" pid="DODGE_P_R02" value="6436"/>
+
+    <car name="17款 DURANGO(中配)" id="DURANGO_P_R01" pid="DODGE_P_R03" value="6421"/>
+    <car name="17款 DURANGO(低配)" id="DURANGO_P_R02" pid="DODGE_P_R03" value="6437"/>
+
+
+
+    <brandType name="全兼容" id="SMART_R01" pid="RZC_36" value="-1"/>
+
+    <car name="2015-2018款 Smart(海外)" id="ALL_R01" pid="SMART_R01" value="1756" />
+
+
+    <!-- 欣朴 -->
+    <company name="欣朴" id="XP" pid="-1" value="1" />
+    <brand name="丰田" id="XP_2" pid="XP" value="-1" />
+    <brand name="别克/雪佛兰/欧宝/GMC" id="XP_6" pid="XP" value="-1" />
+    <brand name="吉普/克莱斯勒/道奇/菲亚特" id="XP_13" pid="XP" value="-1"/>
+
+
+    <brandType name="全兼容" id="TOYOTA_P_XP01" pid="XP_2" value="-1"/>
+    <brandType name="凯美瑞" id="TOYOTA_P_XP02" pid="XP_2" value="-1"/>
+    <brandType name="普拉多/霸道" id="TOYOTA_P_XP03" pid="XP_2" value="-1"/>
+    <brandType name="RAV4" id="TOYOTA_P_XP04" pid="XP_2" value="-1"/>
+    <brandType name="锐志" id="TOYOTA_P_XP05" pid="XP_2" value="-1"/>
+    <brandType name="卡罗拉" id="TOYOTA_P_XP06" pid="XP_2" value="-1"/>
+    <brandType name="雷凌" id="TOYOTA_P_XP07" pid="XP_2" value="-1"/>
+    <brandType name="汉兰达" id="TOYOTA_P_XP08" pid="XP_2" value="-1"/>
+    <brandType name="V6" id="TOYOTA_P_XP09" pid="XP_2" value="-1"/>
+    <brandType name="海拉克斯" id="TOYOTA_P_XP10" pid="XP_2" value="-1"/>
+    <brandType name="CHR" id="TOYOTA_P_XP11" pid="XP_2" value="-1"/>
+    <brandType name="塞纳" id="TOYOTA_P_XP12" pid="XP_2" value="-1"/>
+    <brandType name="亚洲龙" id="TOYOTA_P_XP13" pid="XP_2" value="-1"/>
+    <brandType name="红衫/穿越者" id="TOYOTA_P_XP14" pid="XP_2" value="-1"/>
+    <brandType name="酷路泽" id="TOYOTA_P_XP15" pid="XP_2" value="-1"/>
+    <brandType name="坦途" id="TOYOTA_P_XP16" pid="XP_2" value="-1"/>
+    <brandType name="Tacoma" id="TOYOTA_P_XP17" pid="XP_2" value="-1"/>
+
+
+    <car name="丰田 全兼容" id="ALL_P_XP01" pid="TOYOTA_P_XP01" value="100" />
+
+    <car name="丰田15凯美瑞" id="CAMRY_P_XP01" pid="TOYOTA_P_XP02" value="5" />
+    <car name="丰田 2012&amp;2015款凯美瑞/2018款凯美瑞" id="CAMRY_P_XP02" pid="TOYOTA_P_XP02" value="100" />
+    <car name="丰田 12款凯美瑞" id="CAMRY_P_XP03" pid="TOYOTA_P_XP02" value="101" />
+    <car name="丰田 18款凯美瑞" id="CAMRY_P_XP04" pid="TOYOTA_P_XP02" value="102" />
+
+    <car name="丰田普拉多/10款 霸道 自动空调" id="PRADO_P_XP01" pid="TOYOTA_P_XP03" value="6" />
+    <car name="丰田 2014款普拉多/2010第四代霸道" id="PRADO_P_XP02" pid="TOYOTA_P_XP03" value="100" />
+
+    <car name="丰田 2013-2021款RAV4/2016款RAV4" id="RAV4_P_XP01" pid="TOYOTA_P_XP04" value="100" />
+
+    <car name="丰田 2013款锐志" id="REIZ_P_XP01" pid="TOYOTA_P_XP05" value="100" />
+
+    <car name="丰田 2014款卡罗拉/2019款卡罗拉" id="COROLLA_P_XP01" pid="TOYOTA_P_XP06" value="100" />
+
+    <car name="丰田 2014款雷凌" id="LEVIN_P_XP01" pid="TOYOTA_P_XP07" value="100" />
+
+    <car name="丰田 2015款汉兰达" id="HIGHLANDER_P_XP01" pid="TOYOTA_P_XP08" value="100" />
+    <car name="丰田 15款 汉兰达手动空调" id="HIGHLANDER_P_XP02" pid="TOYOTA_P_XP08" value="103" />
+    <car name="丰田 15款 汉兰达自动空调" id="HIGHLANDER_P_XP03" pid="TOYOTA_P_XP08" value="104" />
+
+    <car name="丰田 V6" id="V6_P_XP01" pid="TOYOTA_P_XP09" value="100" />
+
+    <car name="丰田 HILUX/17-20 海拉克斯" id="HILUX_P_XP01" pid="TOYOTA_P_XP10" value="100" />
+
+    <car name="丰田 2018CHR" id="CHR_P_XP01" pid="TOYOTA_P_XP11" value="100" />
+
+    <car name="丰田 2018 塞纳" id="SIENNA_P_XP01" pid="TOYOTA_P_XP12" value="100" />
+
+    <car name="丰田 14-21款 亚洲龙" id="ASIADRAGON_P_XP01" pid="TOYOTA_P_XP13" value="100" />
+
+    <car name="丰田 2010 红衫/穿越者" id="SEQUOIA_P_XP01" pid="TOYOTA_P_XP14" value="100" />
+    <car name="丰田 23款 Fortuner 奔跑者 自动空调" id="SEQUOIA_P_XP02" pid="TOYOTA_P_XP14" value="120" />
+    <car name="丰田 23款 Fortuner 奔跑者 手动空调" id="SEQUOIA_P_XP03" pid="TOYOTA_P_XP14" value="121" />
+
+    <car name="丰田 16款 酷路泽" id="LANDCRUISER_P_XP01" pid="TOYOTA_P_XP15" value="101" />
+
+    <car name="丰田 14款 坦途手动空调" id="TUNDRA_P_XP01" pid="TOYOTA_P_XP16" value="105" />
+    <car name="丰田 14款 坦途自动空调" id="TUNDRA_P_XP02" pid="TOYOTA_P_XP16" value="106" />
+
+    <car name="丰田 16款 Tacoma 自动空调" id="TACOMA_P_XP01" pid="TOYOTA_P_XP17" value="107" />
+    <car name="丰田 16款 Tacoma 手动空调" id="TACOMA_P_XP02" pid="TOYOTA_P_XP17" value="108" />
+
+
+
+
+    <brandType name="全兼容" id="GM_P_XP01" pid="XP_6" value="-1"/>
+    <brandType name="君威" id="GM_P_XP02" pid="XP_6" value="-1"/>
+    <brandType name="凯越" id="GM_P_XP03" pid="XP_6" value="-1"/>
+    <brandType name="Sierra" id="GM_P_XP04" pid="XP_6" value="-1"/>
+    <brandType name="Suburban" id="GM_P_XP05" pid="XP_6" value="-1"/>
+    <brandType name="探界者" id="GM_P_XP06" pid="XP_6" value="-1"/>
+    <brandType name="Tahoe" id="GM_P_XP07" pid="XP_6" value="-1"/>
+    <brandType name="Aveo/Sonic/Spark/Spin/Cruze/Trax/Tracker/Cobalt/S-10/霍顿/Trailblazer
+    /新科沃兹/Prisma/科鲁兹/爱唯欧/奥兰多" id="GM_P_XP08" pid="XP_6" value="-1"/>
+    <brandType name="昂科拉" id="GM_P_XP09" pid="XP_6" value="-1"/>
+    <brandType name="Insignia" id="GM_P_XP10" pid="XP_6" value="-1"/>
+    <brandType name="Mokka" id="GM_P_XP11" pid="XP_6" value="-1"/>
+    <brandType name="GL8" id="GM_P_XP12" pid="XP_6" value="-1"/>
+    <brandType name="迈锐宝" id="GM_P_XP13" pid="XP_6" value="-1"/>
+    <brandType name="英朗" id="GM_P_XP14" pid="XP_6" value="-1"/>
+    <brandType name="Astra" id="GM_P_XP15" pid="XP_6" value="-1"/>
+    <brandType name="昂科雷/ACADIA/育空河/Traverse/科帕奇/索罗德/昂克雷" id="GM_P_XP16" pid="XP_6" value="-1"/>
+    <brandType name="安德拉/赛飞利/雅特" id="GM_P_XP17" pid="XP_6" value="-1"/>
+
+
+
+    <car name="别克通用 全兼容" id="ALL_P_XP01" pid="GM_P_XP01" value="32" />
+
+    <car name="新君威" id="REGAL_P_XP01" pid="GM_P_XP02" value="32" />
+    <car name="2017款君威" id="REGAL_P_XP02" pid="GM_P_XP02" value="62" />
+
+    <car name="别克凯越 XT GT" id="EXCELLE_P_XP01" pid="GM_P_XP03" value="32" />
+
+    <car name="Sierra" id="SIERRA_P_XP01" pid="GM_P_XP04" value="32" />
+    <car name="07-13 Sierra" id="SIERRA_P_XP02" pid="GM_P_XP04" value="9650" />
+
+    <car name="Suburban" id="SUBURBAN_P_XP01" pid="GM_P_XP05" value="32" />
+    <car name="07-14 Suburban" id="SUBURBAN_P_XP02" pid="GM_P_XP05" value="9650" />
+
+    <car name="Equinox" id="EQUINOX_P_XP01" pid="GM_P_XP06" value="32" />
+    <car name="07-13 探界者" id="EQUINOX_P_XP02" pid="GM_P_XP06" value="9650" />
+
+    <car name="Tahoe" id="TAHOE_P_XP01" pid="GM_P_XP07" value="32" />
+    <car name="07-14 Tahoe" id="TAHOE_P_XP02" pid="GM_P_XP07" value="9650" />
+
+
+    <car name="Aveo/Sonic/Spark/Spin/Cruze/Trax/Tracker/Cobalt/S-10/霍顿/Trailblazer
+    /新科沃兹/Prisma/科鲁兹/爱唯欧/奥兰多" id="AVEO_P_XP01" pid="GM_P_XP08" value="32" />
+
+    <car name="昂科拉" id="ENCORE_P_XP01" pid="GM_P_XP09" value="32" />
+    <car name="昂科拉低配" id="ENCORE_P_XP02" pid="GM_P_XP09" value="65" />
+
+
+    <car name="Insignia" id="INSIGNIA_P_XP01" pid="GM_P_XP10" value="32" />
+    <car name="欧宝 09-13 沃克斯豪尔 Insignia" id="INSIGNIA_P_XP02" pid="GM_P_XP10" value="12419" />
+
+    <car name="Mokka" id="MOKKA_P_XP01" pid="GM_P_XP11" value="32" />
+    <car name="12-15 MOKKA " id="MOKKA_P_XP02" pid="GM_P_XP11" value="12419" />
+
+    <car name="2017款GL8" id="GL8_P_XP01" pid="GM_P_XP12" value="33" />
+
+    <car name="2016迈锐宝" id="MALIBU_P_XP01" pid="GM_P_XP13" value="34" />
+    <car name="迈锐宝" id="MALIBU_P_XP02" pid="GM_P_XP13" value="64" />
+
+    <car name="英朗" id="EXCELLEGT_P_XP01" pid="GM_P_XP14" value="63" />
+
+    <car name="Astra" id="ASTRA_P_XP01" pid="GM_P_XP15" value="66" />
+    <car name="10-15 Astra J" id="ASTRA_P_XP02" pid="GM_P_XP15" value="12419" />
+
+    <car name="昂科雷/ACADIA/07-14 育空河/09-17 Traverse/07-13 科帕奇/07-13 索罗德/08-17 昂克雷" id="ENCLAVE_P_XP01" pid="GM_P_XP16" value="9650" />
+
+    <car name="欧宝 06-12 安德拉/06-08 赛飞利/05-08雅特" id="ANTRAR_P_XP01" pid="GM_P_XP17" value="29" />
+
+
+
+
+
+
+    <brandType name="全兼容" id="JEEP_P_XP01" pid="XP_13" value="-1"/>
+    <brandType name="自由光" id="JEEP_P_XP02" pid="XP_13" value="-1"/>
+    <brandType name="自由侠" id="JEEP_P_XP03" pid="XP_13" value="-1"/>
+    <brandType name="指南者" id="JEEP_P_XP04" pid="XP_13" value="-1"/>
+    <brandType name="大切诺基" id="JEEP_P_XP05" pid="XP_13" value="-1"/>
+    <brandType name="牧马人" id="JEEP_P_XP06" pid="XP_13" value="-1"/>
+    <brandType name="公羊" id="JEEP_P_XP07" pid="XP_13" value="-1"/>
+    <brandType name="自由客" id="JEEP_P_XP08" pid="XP_13" value="-1"/>
+    <brandType name="克莱斯勒 C300" id="JEEP_P_XP09" pid="XP_13" value="-1"/>
+    <brandType name="克莱斯勒 铂锐" id="JEEP_P_XP10" pid="XP_13" value="-1"/>
+    <brandType name="Gladiator" id="JEEP_P_XP11" pid="XP_13" value="-1"/>
+    <brandType name="Durango" id="JEEP_P_XP12" pid="XP_13" value="-1"/>
+
+
+
+    <car name="Jeep 全兼容" id="ALL_P_XP01" pid="JEEP_P_XP01" value="50" />
+
+    <car name="2016款 Jeep Cherokee(自由光)" id="CHEROKEE_P_XP01" pid="JEEP_P_XP02" value="50" />
+    <car name="2016-up Cherokee" id="CHEROKEE_P_XP02" pid="JEEP_P_XP02" value="13658" />
+
+    <car name="2016款 Jeep Renegade(自由侠)" id="RENEGADE_P_XP01" pid="JEEP_P_XP03" value="51" />
+    <car name="2018款 Jeep Renegade(自由侠)" id="RENEGADE_P_XP02" pid="JEEP_P_XP03" value="54" />
+    <car name="2016-up Renegade" id="RENEGADE_P_XP03" pid="JEEP_P_XP03" value="13657" />
+
+    <car name="2017款 Jeep Compass(指南者)" id="COMPASS_P_XP01" pid="JEEP_P_XP04" value="52" />
+    <car name="2017-up Compass" id="COMPASS_P_XP02" pid="JEEP_P_XP04" value="13656" />
+    <car name="17款之前指南者/14款指南者" id="COMPASS_P_XP03" pid="JEEP_P_XP04" value="57" />
+
+    <car name="2014款 Jeep Grand Cherokee(大切诺基)" id="GRANDCHEROKEE_P_XP01" pid="JEEP_P_XP05" value="53" />
+    <car name="2014-2019 Grand Cherokee" id="GRANDCHEROKEE_P_XP02" pid="JEEP_P_XP05" value="13655" />
+    <car name="10款大切诺基" id="GRANDCHEROKEE_P_XP03" pid="JEEP_P_XP05" value="57" />
+
+
+    <car name="2018款 Jeep 牧马人" id="WRANGLER_P_XP01" pid="JEEP_P_XP06" value="53" />
+    <car name="18款之前牧马人" id="WRANGLER_P_XP02" pid="JEEP_P_XP06" value="57" />
+    <car name="2018-2023 Wrangler JL" id="WRANGLER_P_XP03" pid="JEEP_P_XP06" value="13652" />
+
+
+    <car name="13款 公羊" id="RAM_P_XP01" pid="JEEP_P_XP07" value="53" />
+    <car name="2014-2018 RAM 1500" id="RAM_P_XP02" pid="JEEP_P_XP07" value="13654" />
+
+    <car name="14款自由客" id="PATRIOT_P_XP01" pid="JEEP_P_XP08" value="57" />
+
+    <car name="克莱斯勒07款C300" id="C300_P_XP01" pid="JEEP_P_XP09" value="57" />
+
+    <car name="克莱斯勒06款铂锐Sebring" id="SEBRING_P_XP01" pid="JEEP_P_XP10" value="57" />
+
+    <car name="2020-up Gladiator JT" id="GLADIATOR_P_XP01" pid="JEEP_P_XP11" value="13651" />
+
+    <car name="2014-2019 Durango" id="DURANGO_P_XP01" pid="JEEP_P_XP12" value="13653" />
+
+
+
+
+
+
+
+
+
+
+    <!--威驰-->
+    <company name="威驰" id="HW" pid="-1" value="3" />
+    <brand name="本田" id="HW_1" pid="HW" value="-1" />
+    <brand name="丰田/雷克萨斯" id="HW_2" pid="HW" value="-1" />
+    <brand name="大众" id="HW_3" pid="HW" value="-1" />
+    <brand name="标志雪铁龙" id="HW_4" pid="HW" value="-1" />
+    <brand name="日产" id="HW_5" pid="HW" value="-1" />
+    <brand name="别克雪佛兰" id="HW_6" pid="HW" value="-1" />
+    <brand name="福特" id="HW_7" pid="HW" value="-1" />
+    <brand name="英菲尼迪" id="HW_8" pid="HW" value="-1" />
+    <brand name="奇瑞" id="HW_9" pid="HW" value="-1" />
+    <brand name="海马" id="HW_10" pid="HW" value="-1" />
+    <brand name="长安" id="HW_11" pid="HW" value="-1" />
+    <brand name="东风" id="HW_12" pid="HW" value="-1" />
+    <brand name="长城" id="HW_13" pid="HW" value="-1" />
+    <brand name="JAC江淮" id="HW_14" pid="HW" value="-1" />
+    <brand name="比亚迪" id="HW_15" pid="HW" value="-1" />
+    <brand name="传祺" id="HW_16" pid="HW" value="-1" />
+    <brand name="现代起亚" id="HW_17" pid="HW" value="-1" />
+    <brand name="奔腾" id="HW_18" pid="HW" value="-1" />
+    <brand name="荣威/名爵" id="HW_19" pid="HW" value="-1" />
+    <brand name="五菱/宝骏" id="HW_20" pid="HW" value="-1" />
+    <brand name="吉普JEEP" id="HW_21" pid="HW" value="-1" />
+    <brand name="奔驰" id="HW_22" pid="HW" value="-1" />
+    <brand name="纳智捷" id="HW_23" pid="HW" value="-1" />
+    <brand name="雷诺/达西亚" id="HW_24" pid="HW" value="-1"/>
+    <brand name="三菱" id="HW_25" pid="HW" value="-1" />
+    <brand name="启辰" id="HW_26" pid="HW" value="-1" />
+    <brand name="道奇" id="HW_27" pid="HW" value="-1"/>
+
+
+
+    <brandType name="全兼容" id="HONDA_P_W01" pid="HW_1" value="-1"/>
+    <brandType name="思域" id="HONDA_P_W02" pid="HW_1" value="-1"/>
+    <brandType name="CRV" id="HONDA_P_W03" pid="HW_1" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_W01" pid="HONDA_P_W01" value="1004" />
+
+    <car name="16思域 低配" id="CIVIC_P_W01" pid="HONDA_P_W02" value="1004" />
+    <car name="16思域 高配" id="CIVIC_P_W02" pid="HONDA_P_W02" value="1018" />
+    <car name="06思域 自动空调" id="CIVIC_P_W03" pid="HONDA_P_W02" value="12551" />
+    <car name="06思域 手动空调" id="CIVIC_P_W04" pid="HONDA_P_W02" value="12553" />
+    <car name="06思域 自动空调2" id="CIVIC_P_W05" pid="HONDA_P_W02" value="12554" />
+    <car name="12 思域" id="CIVIC_P_W06" pid="HONDA_P_W02" value="12558" />
+    <car name="14思域 低配" id="CIVIC_P_W07" pid="HONDA_P_W02" value="12559" />
+    <car name="14思域 高配" id="CIVIC_P_W08" pid="HONDA_P_W02" value="13771" />
+
+    <car name="12CRV 12-16" id="CRV_P_W01" pid="HONDA_P_W03" value="1028" />
+    <car name="09CRV 自动空调" id="CRV_P_W02" pid="HONDA_P_W03" value="12550" />
+    <car name="09CRV 手动空调" id="CRV_P_W03" pid="HONDA_P_W03" value="12552" />
+    <car name="09CRV 自动空调2" id="CRV_P_W04" pid="HONDA_P_W03" value="12555" />
+    <car name="17-21 CRV 低配" id="CRV_P_W05" pid="HONDA_P_W03" value="12556" />
+    <car name="17-21 CRV 高配" id="CRV_P_W06" pid="HONDA_P_W03" value="12557" />
+
+
+
+
+    <brandType name="全兼容" id="TOYOTA_P_W01" pid="HW_2" value="-1"/>
+    <brandType name="RAV4" id="TOYOTA_P_W02" pid="HW_2" value="-1"/>
+    <brandType name="汉兰达" id="TOYOTA_P_W03" pid="HW_2" value="-1"/>
+    <brandType name="霸道" id="TOYOTA_P_W04" pid="HW_2" value="-1"/>
+    <brandType name="皇冠" id="TOYOTA_P_W05" pid="HW_2" value="-1"/>
+    <brandType name="凯美瑞" id="TOYOTA_P_W06" pid="HW_2" value="-1"/>
+    <brandType name="锐志" id="TOYOTA_P_W07" pid="HW_2" value="-1"/>
+    <brandType name="兰德酷路泽" id="TOYOTA_P_W08" pid="HW_2" value="-1"/>
+    <brandType name="卡罗拉" id="TOYOTA_P_W09" pid="HW_2" value="-1"/>
+    <brandType name="埃尔法" id="TOYOTA_P_W10" pid="HW_2" value="-1"/>
+    <brandType name="奔跑者" id="TOYOTA_P_W11" pid="HW_2" value="-1"/>
+    <brandType name="雷克萨斯" id="TOYOTA_P_W12" pid="HW_2" value="-1"/>
+
+
+
+    <car name="丰田 全兼容" id="ALL_P_W01" pid="TOYOTA_P_W01" value="1111" />
+
+    <car name="RAV4 09-12" id="RAV4_P_W01" pid="TOYOTA_P_W02" value="1111" />
+    <car name="RAV4 13-16" id="RAV4_P_W02" pid="TOYOTA_P_W02" value="1112" />
+
+    <car name="汉兰达 08-14(自动空调)" id="HIGHLANDER_P_W01" pid="TOYOTA_P_W03" value="1113" />
+    <car name="汉兰达 08-14(手动空调)" id="HIGHLANDER_P_W02" pid="TOYOTA_P_W03" value="1114" />
+    <car name="13-18款 汉兰达(自动空调)" id="HIGHLANDER_P_W03" pid="TOYOTA_P_W03" value="9151" />
+    <car name="13-18款 汉兰达(手动空调)" id="HIGHLANDER_P_W04" pid="TOYOTA_P_W03" value="9152" />
+
+    <car name="霸道 10-18(自动空调)" id="PRADO_P_W01" pid="TOYOTA_P_W04" value="1115" />
+    <car name="霸道 10-18(手动空调)" id="PRADO_P_W02" pid="TOYOTA_P_W04" value="1116" />
+    <car name="02-09霸道" id="PRADO_P_W03" pid="TOYOTA_P_W04" value="9155" />
+
+    <car name="12代皇冠 05-09" id="CROWN_P_W01" pid="TOYOTA_P_W05" value="1109" />
+
+    <car name="12凯美瑞/13凯美瑞" id="CAMRY_P_W01" pid="TOYOTA_P_W06" value="1117" />
+    <car name="15凯美瑞/16凯美瑞" id="CAMRY_P_W02" pid="TOYOTA_P_W06" value="1118" />
+    <car name="09凯美瑞" id="CAMRY_P_W03" pid="TOYOTA_P_W06" value="1119" />
+    <car name="06-11款 凯美瑞" id="CAMRY_P_W04" pid="TOYOTA_P_W06" value="13621" />
+
+    <car name="15锐志" id="REIZ_P_W01" pid="TOYOTA_P_W07" value="1118" />
+    <car name="10-13款 锐志(手动空调)" id="REIZ_P_W02" pid="TOYOTA_P_W07" value="13622" />
+    <car name="10-13款 锐志(自动空调)" id="REIZ_P_W03" pid="TOYOTA_P_W07" value="13623" />
+    <car name="13-19款 锐志" id="REIZ_P_W04" pid="TOYOTA_P_W07" value="13624" />
+
+    <car name="10-12款 陆巡-兰德酷路泽" id="LANDCRUISER_P_W01" pid="TOYOTA_P_W08" value="9150" />
+    <car name="16-21款 陆巡-兰德酷路泽(自动空调)" id="LANDCRUISER_P_W02" pid="TOYOTA_P_W08" value="13625" />
+    <car name="16-21款 陆巡-兰德酷路泽(手动空调)" id="LANDCRUISER_P_W03" pid="TOYOTA_P_W08" value="13626" />
+
+    <car name="07-13老款卡罗拉(自动空调)" id="COROLLA_P_W01" pid="TOYOTA_P_W09" value="9153" />
+    <car name="14-17卡罗拉(自动空调)" id="COROLLA_P_W02" pid="TOYOTA_P_W09" value="9154" />
+
+    <car name="08-14款 埃尔法" id="ALPHARD_P_W01" pid="TOYOTA_P_W10" value="9157" />
+
+    <car name="20奔跑者" id="FORTUNER_P_W01" pid="TOYOTA_P_W11" value="9156" />
+    <car name="2017 Fortuner(东南亚)" id="FORTUNER_P_W02" pid="TOYOTA_P_W11" value="9197" />
+
+    <car name="09款雷克萨斯ES350全拆" id="LEXUS_P_W01" pid="TOYOTA_P_W12" value="9164" />
+    <car name="08款 雷克萨斯RX300" id="LEXUS_P_W02" pid="TOYOTA_P_W12" value="9166" />
+    <car name="08款 雷克萨斯RX350" id="LEXUS_P_W03" pid="TOYOTA_P_W12" value="9167" />
+
+
+
+
+    <brandType name="全兼容" id="VOLKSWAGEN-SKODA_P_W01" pid="HW_3" value="-1"/>
+    <brandType name="途观" id="VOLKSWAGEN-SKODA_P_W02" pid="HW_3" value="-1"/>
+    <brandType name="高尔夫" id="VOLKSWAGEN-SKODA_P_W03" pid="HW_3" value="-1"/>
+    <brandType name="迈腾" id="VOLKSWAGEN-SKODA_P_W04" pid="HW_3" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_W01" pid="VOLKSWAGEN-SKODA_P_W01" value="1003" />
+
+    <car name="途观 10-16" id="TIGUAN_P_W01" pid="VOLKSWAGEN-SKODA_P_W02" value="1003" />
+
+    <car name="13-18高尔夫7" id="GOLF_P_W01" pid="VOLKSWAGEN-SKODA_P_W03" value="1030" />
+
+    <car name="17 新迈腾" id="MAGOTAN_P_W01" pid="VOLKSWAGEN-SKODA_P_W04" value="1030" />
+
+
+
+    <brandType name="全兼容" id="PSA_P_W01" pid="HW_4" value="-1"/>
+    <brandType name="世嘉" id="PSA_P_W02" pid="HW_4" value="-1"/>
+    <brandType name="Partner" id="PSA_P_W03" pid="HW_4" value="-1"/>
+    <brandType name="Berlingo" id="PSA_P_W04" pid="HW_4" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_W01" pid="PSA_P_W01" value="1511" />
+
+    <car name="10世嘉" id="SEGA_P_W01" pid="PSA_P_W02" value="1511" />
+
+    <car name="09款 Partner" id="PARTNER_P_W01" pid="PSA_P_W03" value="12486"/>
+
+    <car name="17款 Berlingo" id="BELINGO_P_W01" pid="PSA_P_W04" value="12485"/>
+
+
+
+    <brandType name="全兼容" id="NISSAN_P_W01" pid="HW_5" value="-1"/>
+    <brandType name="天籁" id="NISSAN_P_W02" pid="HW_5" value="-1"/>
+    <brandType name="奇骏" id="NISSAN_P_W03" pid="HW_5" value="-1"/>
+    <brandType name="途乐" id="NISSAN_P_W04" pid="HW_5" value="-1"/>
+    <brandType name="纳瓦拉" id="NISSAN_P_W05" pid="HW_5" value="-1"/>
+    <brandType name="途达" id="NISSAN_P_W06" pid="HW_5" value="-1"/>
+
+
+
+    <car name="日产 全兼容" id="ALL_P_W01" pid="NISSAN_P_W01" value="996" />
+
+    <car name="日产 天籁 13款" id="TEANA_P_W01" pid="NISSAN_P_W02" value="996" />
+    <car name="日产 08-12天籁" id="TEANA_P_W02" pid="NISSAN_P_W02" value="1382" />
+    <car name="08~12 天籁公爵保留主机" id="TEANA_P_W03" pid="NISSAN_P_W02" value="12263" />
+    <car name="08~12 天籁公爵拆主机" id="TEANA_P_W04" pid="NISSAN_P_W02" value="12264" />
+
+    <car name="日产 新奇骏(自动空调) 14款" id="XTRAIL_P_W01" pid="NISSAN_P_W03" value="997" />
+
+    <car name="日产 17途乐" id="PATROL_P_W01" pid="NISSAN_P_W04" value="1706" />
+    <car name="17款途乐全拆低配" id="PATROL_P_W02" pid="NISSAN_P_W04" value="9404" />
+
+    <car name="日产 17纳瓦拉" id="NAVARA_P_W01" pid="NISSAN_P_W05" value="1706" />
+
+    <car name="日产 途达 18款" id="TERRA_P_W01" pid="NISSAN_P_W06" value="1707" />
+
+
+
+    <brandType name="全兼容" id="GM_P_W01" pid="HW_6" value="-1"/>
+    <brandType name="科鲁兹" id="GM_P_W02" pid="HW_6" value="-1"/>
+    <brandType name="英朗" id="GM_P_W03" pid="HW_6" value="-1"/>
+    <brandType name="迈锐宝" id="GM_P_W04" pid="HW_6" value="-1"/>
+    <brandType name="君威" id="GM_P_W05" pid="HW_6" value="-1"/>
+    <brandType name="爱唯欧" id="GM_P_W06" pid="HW_6" value="-1"/>
+    <brandType name="创酷" id="GM_P_W07" pid="HW_6" value="-1"/>
+    <brandType name="昂科威" id="GM_P_W08" pid="HW_6" value="-1"/>
+    <brandType name="威朗" id="GM_P_W09" pid="HW_6" value="-1"/>
+    <brandType name="昂科拉" id="GM_P_W10" pid="HW_6" value="-1"/>
+    <brandType name="GL8" id="GM_P_W11" pid="HW_6" value="-1"/>
+    <brandType name="赛欧" id="GM_P_W12" pid="HW_6" value="-1"/>
+    <brandType name="科沃兹" id="GM_P_W13" pid="HW_6" value="-1"/>
+    <brandType name="乐风" id="GM_P_W14" pid="HW_6" value="-1"/>
+    <brandType name="阅朗" id="GM_P_W15" pid="HW_6" value="-1"/>
+    <brandType name="GL6" id="GM_P_W16" pid="HW_6" value="-1"/>
+    <brandType name="陆尊" id="GM_P_W17" pid="HW_6" value="-1"/>
+    <brandType name="君越" id="GM_P_W18" pid="HW_6" value="-1"/>
+    <brandType name="昂科雷" id="GM_P_W19" pid="HW_6" value="-1"/>
+    <brandType name="探界者" id="GM_P_W20" pid="HW_6" value="-1"/>
+    <brandType name="凯迪拉克" id="GM_P_W21" pid="HW_6" value="-1"/>
+    <brandType name="科帕奇" id="GM_P_W22" pid="HW_6" value="-1"/>
+    <brandType name="Colorado" id="GM_P_W23" pid="HW_6" value="-1"/>
+    <brandType name="Terrain" id="GM_P_W24" pid="HW_6" value="-1"/>
+    <brandType name="Camaro" id="GM_P_W25" pid="HW_6" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_W01" pid="GM_P_W01" value="1005" />
+
+    <car name="08-14科鲁兹" id="CRUZE_P_W01" pid="GM_P_W02" value="1005" />
+    <car name="16科鲁兹(自动空调)" id="CRUZE_P_W02" pid="GM_P_W02" value="1042" />
+    <car name="16科鲁兹(手动空调)" id="CRUZE_P_W03" pid="GM_P_W02" value="1043" />
+
+    <car name="09-14英朗" id="EXCELLE_P_W01" pid="GM_P_W03" value="1005" />
+    <car name="15英朗" id="EXCELLE_P_W02" pid="GM_P_W03" value="1009" />
+
+    <car name="13迈锐宝" id="MALIBU_P_W01" pid="GM_P_W04" value="1005" />
+    <car name="16迈锐宝XL" id="MALIBU_P_W02" pid="GM_P_W04" value="1011" />
+    <car name="13-15迈锐宝(自动空调)" id="MALIBU_P_W03" pid="GM_P_W04" value="1047" />
+    <car name="13-15迈锐宝(旗舰版)" id="MALIBU_P_W04" pid="GM_P_W04" value="1048" />
+    <car name="13-15迈锐宝(手动空调)" id="MALIBU_P_W05" pid="GM_P_W04" value="1049" />
+    <car name="13-15迈锐宝(自动单区空调)" id="MALIBU_P_W06" pid="GM_P_W04" value="10491" />
+
+    <car name="09-13君威/14君威" id="REGAL_P_W01" pid="GM_P_W05" value="1005" />
+    <car name="14-17君威" id="REGAL_P_W02" pid="GM_P_W05" value="1040" />
+
+    <car name="11爱唯欧" id="AVEO_P_W01" pid="GM_P_W06" value="1005" />
+
+    <car name="13创酷" id="TRACKER_P_W01" pid="GM_P_W07" value="1005" />
+
+    <car name="14昂科威" id="ENVISION_P_W01" pid="GM_P_W08" value="1005" />
+
+    <car name="15威朗/16威朗GS" id="VERANO_P_W01" pid="GM_P_W09" value="1005" />
+
+    <car name="12昂科拉" id="ENCORE_P_W01" pid="GM_P_W10" value="1006" />
+
+    <car name="17GL8 25S" id="GL8_P_W01" pid="GM_P_W11" value="1007" />
+    <car name="10-16GL8" id="GL8_P_W02" pid="GM_P_W11" value="1008" />
+    <car name="17GL8 28T" id="GL8_P_W03" pid="GM_P_W11" value="1009" />
+
+    <car name="15赛欧3" id="SAIL_P_W01" pid="GM_P_W12" value="1009" />
+
+    <car name="16科沃兹" id="CAVALITER_P_W01" pid="GM_P_W13" value="1009" />
+
+    <car name="16乐风RV" id="LEFENG_P_W01" pid="GM_P_W14" value="1009" />
+
+    <car name="18阅朗" id="EXCELLEXT_P_W01" pid="GM_P_W15" value="1009" />
+
+    <car name="17GL6" id="GL6_P_W01" pid="GM_P_W16" value="1009" />
+
+
+    <car name="2000 陆尊" id="FIRSTLAND_P_W01" pid="GM_P_W17" value="1009" />
+
+    <car name="05-09君越" id="LACROSS_P_W01" pid="GM_P_W18" value="1009" />
+    <car name="09-12君越" id="LACROSS_P_W02" pid="GM_P_W18" value="1041" />
+
+    <car name="09昂科雷" id="ENCLAVE_P_W01" pid="GM_P_W19" value="1009" />
+
+    <car name="17探界者" id="EQUINOX_P_W01" pid="GM_P_W20" value="1011" />
+
+    <car name="13-17凯迪拉克SRX" id="CADILLAC_P_W01" pid="GM_P_W21" value="1044" />
+    <car name="15-17凯迪拉克ATS" id="CADILLAC_P_W02" pid="GM_P_W21" value="1045" />
+    <car name="15-17凯迪拉克XTS" id="CADILLAC_P_W03" pid="GM_P_W21" value="1046" />
+
+    <car name="12款 科帕奇" id="CAPTIVA_P_W01" pid="GM_P_W22" value="12580" />
+
+    <car name="14-18款 Colorado 自动单区空调" id="COLORADO_P_W01" pid="GM_P_W23" value="13761" />
+
+    <car name="10-17款 Terrain 手动空调" id="TERRAIN_P_W01" pid="GM_P_W24" value="13762" />
+
+    <car name="10-15款 Camaro 手动空调" id="CAMARO_P_W01" pid="GM_P_W25" value="13763" />
+
+
+
+
+    <brandType name="全兼容" id="INFINITI_P_W01" pid="HW_8" value="-1"/>
+    <brandType name="QX50" id="INFINITI_P_W02" pid="HW_8" value="-1"/>
+    <brandType name="G37" id="INFINITI_P_W03" pid="HW_8" value="-1"/>
+    <brandType name="Q50" id="INFINITI_P_W04" pid="HW_8" value="-1"/>
+    <brandType name="QX60" id="INFINITI_P_W05" pid="HW_8" value="-1"/>
+    <brandType name="途乐" id="INFINITI_P_W06" pid="HW_8" value="-1"/>
+    <brandType name="楼兰" id="INFINITI_P_W07" pid="HW_8" value="-1"/>
+    <brandType name="Q70" id="INFINITI_P_W08" pid="HW_8" value="-1"/>
+    <brandType name="FX35" id="INFINITI_P_W09" pid="HW_8" value="-1"/>
+    <brandType name="TEANA" id="INFINITI_P_W10" pid="HW_8" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_W01" pid="INFINITI_P_W01" value="9418" />
+
+    <car name="13-16 QX50" id="QX50_P_W01" pid="INFINITI_P_W02" value="9418" />
+
+    <car name="10 G37" id="G37_P_W01" pid="INFINITI_P_W03" value="9402" />
+
+    <car name="16 Q50L/15 Q50L" id="Q50_P_W01" pid="INFINITI_P_W04" value="9416" />
+    <car name="14 Q50低配" id="Q50_P_W02" pid="INFINITI_P_W04" value="9408" />
+
+    <car name="14 QX60" id="QX60_P_W01" pid="INFINITI_P_W05" value="9414" />
+    <car name="20款QX60 拆主机保留CD" id="QX60_P_W02" pid="INFINITI_P_W05" value="9420"/>
+
+    <car name="17 途乐低配" id="PATROL_P_W01" pid="INFINITI_P_W06" value="1708" />
+
+    <car name="8-14 日产楼兰 Murano (保留主机)" id="MURANO_P_W01" pid="INFINITI_P_W07" value="9423"/>
+    <car name="8-14 日产楼兰 Murano (拆主机)" id="MURANO_P_W02" pid="INFINITI_P_W07" value="9424"/>
+
+    <car name="2020 Q70 kEEP CD" id="Q70_P_W01" pid="INFINITI_P_W08" value="9425"/>
+
+    <car name="11 FX35(kEEP)" id="FX35_P_W01" pid="INFINITI_P_W09" value="9410" />
+
+    <car name="08~12 TEANA(keep)" id="TEANA_P_W01" pid="INFINITI_P_W10" value="9411" />
+    <car name="08~12 TEANA(Remove)" id="TEANA_P_W02" pid="INFINITI_P_W10" value="9419" />
+
+
+
+    <brandType name="全兼容" id="GREATWALL_P_W01" pid="HW_13" value="-1"/>
+    <brandType name="哈弗H2" id="GREATWALL_P_W02" pid="HW_13" value="-1"/>
+    <brandType name="哈弗H9" id="GREATWALL_P_W03" pid="HW_13" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_W01" pid="GREATWALL_P_W01" value="1385" />
+
+    <car name="哈弗H2低配 14款" id="H2_P_W01" pid="GREATWALL_P_W02" value="1385" />
+    <car name="哈弗H2中配 14款" id="H2_P_W02" pid="GREATWALL_P_W02" value="1386" />
+    <car name="哈弗H2高配(带右视) 14款" id="H2_P_W03" pid="GREATWALL_P_W02" value="1387" />
+
+    <car name="哈弗H9中低配 15款" id="H9_P_W01" pid="GREATWALL_P_W03" value="1397" />
+    <car name="哈弗H9高配(带360) 15款" id="H9_P_W02" pid="GREATWALL_P_W03" value="1398" />
+
+
+
+
+    <brandType name="全兼容" id="FORD_P_W01" pid="HW_7" value="-1"/>
+    <brandType name="翼搏" id="FORD_P_W02" pid="HW_7" value="-1"/>
+    <brandType name="翼虎" id="FORD_P_W03" pid="HW_7" value="-1"/>
+    <brandType name="嘉年华" id="FORD_P_W04" pid="HW_7" value="-1"/>
+    <brandType name="撼路者" id="FORD_P_W05" pid="HW_7" value="-1"/>
+    <brandType name="锐界" id="FORD_P_W06" pid="HW_7" value="-1"/>
+    <brandType name="蒙迪欧" id="FORD_P_W07" pid="HW_7" value="-1"/>
+    <brandType name="福克斯" id="FORD_P_W08" pid="HW_7" value="-1"/>
+    <brandType name="探险者" id="FORD_P_W09" pid="HW_7" value="-1"/>
+
+
+    <car name="福特 全兼容" id="ALL_P_W01" pid="FORD_P_W01" value="1302" />
+
+    <car name="福特13-17翼搏" id="ESCAPE_P_W01" pid="FORD_P_W02" value="1302" />
+    <car name="18翼搏(自动空调)" id="ESCAPE_P_W02" pid="FORD_P_W02" value="1308" />
+    <car name="18翼搏(手动空调)" id="ESCAPE_P_W03" pid="FORD_P_W02" value="1363" />
+
+    <car name="福特12-17翼虎" id="KUGA_P_W01" pid="FORD_P_W03" value="1303" />
+
+    <car name="福特13嘉年华" id="FIESTA_P_W01" pid="FORD_P_W04" value="1304" />
+    <car name="福特08-12嘉年华" id="FIESTA_P_W02" pid="FORD_P_W04" value="1461" />
+
+    <car name="福特16撼路者" id="EVEREST_P_W01" pid="FORD_P_W05" value="1305" />
+
+    <car name="福特15锐界" id="EDGE_P_W01" pid="FORD_P_W06" value="1307" />
+    <car name="福特 11-14 进口锐界 " id="EDGE_P_W02" pid="FORD_P_W06" value="9065" />
+    <car name="福特 11-14 进口锐界(保留CD) " id="EDGE_P_W03" pid="FORD_P_W06" value="9066" />
+
+    <car name="福特13蒙迪欧(自动空调)" id="MONDEO_P_W01" pid="FORD_P_W07" value="1308" />
+    <car name="福特13蒙迪欧(手动空调)" id="MONDEO_P_W02" pid="FORD_P_W07" value="1363" />
+    <car name="福特07-12蒙迪欧致胜" id="MONDEO_P_W03" pid="FORD_P_W07" value="1368" />
+    <car name="福特 21 蒙迪欧 " id="MONDEO_P_W04" pid="FORD_P_W07" value="9064" />
+
+    <car name="福特12福克斯/15福克斯/05-11经典福克斯" id="FOCUS_P_W01" pid="FORD_P_W08" value="1309" />
+
+    <car name="福特 16款进口探险者竖屏全拆" id="EXPLORER_P_W01" pid="FORD_P_W09" value="9076" />
+
+
+    <brandType name="全兼容" id="CHANGAN_P_W01" pid="HW_11" value="-1"/>
+    <brandType name="CS75" id="CHANGAN_P_W02" pid="HW_11" value="-1"/>
+    <brandType name="CX70" id="CHANGAN_P_W03" pid="HW_11" value="-1"/>
+    <brandType name="科赛" id="CHANGAN_P_W04" pid="HW_11" value="-1"/>
+
+
+
+    <car name="长安 全兼容" id="ALL_P_W01" pid="CHANGAN_P_W01" value="1400" />
+
+    <car name="长安13-16CS75" id="CS75_P_W01" pid="CHANGAN_P_W02" value="1400" />
+
+    <car name="长安CX70" id="CX70_P_W01" pid="CHANGAN_P_W03" value="1665" />
+    <car name="长安CX70（自动空调）" id="CX70_P_W02" pid="CHANGAN_P_W03" value="1667" />
+    <car name="长安CX70高配" id="CX70_P_W03" pid="CHANGAN_P_W03" value="1668" />
+    <car name="长安CX70高配（自动空调）" id="CX70_P_W04" pid="CHANGAN_P_W03" value="1669" />
+
+    <car name="长安科赛19COS1高配（自动空调）" id="COS1_P_W01" pid="CHANGAN_P_W04" value="1408" />
+    <car name="长安科赛19COS1低配（手动空调）" id="COS1_P_W02" pid="CHANGAN_P_W04" value="1409" />
+
+
+
+
+    <brandType name="全兼容" id="JAC_P_W01" pid="HW_14" value="-1"/>
+    <brandType name="瑞风" id="JAC_P_W02" pid="HW_14" value="-1"/>
+
+
+    <car name="江淮 全兼容" id="ALL_P_W01" pid="JAC_P_W01" value="1420" />
+
+    <car name="江淮瑞风S3 13-16" id="RUIFENG_P_W01" pid="JAC_P_W02" value="1420" />
+
+
+
+    <brandType name="全兼容" id="TRUMPCHI_P_W01" pid="HW_16" value="-1"/>
+    <brandType name="GS4" id="TRUMPCHI_P_W02" pid="HW_16" value="-1"/>
+
+
+
+    <car name="传祺 全兼容" id="ALL_P_W01" pid="TRUMPCHI_P_W01" value="1377" />
+
+    <car name="传祺14-17GS4" id="GS4_P_W01" pid="TRUMPCHI_P_W02" value="1377" />
+
+
+
+    <brandType name="全兼容" id="HYUNDAI_KIA_P_W01" pid="HW_17" value="-1"/>
+    <brandType name="智跑" id="HYUNDAI_KIA_P_W02" pid="HW_17" value="-1"/>
+    <brandType name="领动" id="HYUNDAI_KIA_P_W03" pid="HW_17" value="-1"/>
+    <brandType name="途胜" id="HYUNDAI_KIA_P_W04" pid="HW_17" value="-1"/>
+    <brandType name="IX35" id="HYUNDAI_KIA_P_W05" pid="HW_17" value="-1"/>
+    <brandType name="胜达(IX45)" id="HYUNDAI_KIA_P_W06" pid="HW_17" value="-1"/>
+    <brandType name="圣达菲" id="HYUNDAI_KIA_P_W07" pid="HW_17" value="-1"/>
+    <brandType name="索兰托" id="HYUNDAI_KIA_P_W08" pid="HW_17" value="-1"/>
+    <brandType name="维拉克斯" id="HYUNDAI_KIA_P_W09" pid="HW_17" value="-1"/>
+
+
+    <car name="现代起亚 全兼容" id="ALL_P_W01" pid="HYUNDAI_KIA_P_W01" value="1327" />
+
+    <car name="现代起亚11-16智跑" id="SPORTAGE_P_W01" pid="HYUNDAI_KIA_P_W02" value="1327" />
+
+    <car name="现代起亚16领动" id="ELANTRA_P_W01" pid="HYUNDAI_KIA_P_W03" value="1317" />
+
+    <car name="现代起亚16途胜" id="TUCSON_P_W01" pid="HYUNDAI_KIA_P_W04" value="1316" />
+
+    <car name="现代起亚10-15IX35" id="IX35_P_W01" pid="HYUNDAI_KIA_P_W05" value="1311" />
+
+    <car name="现代起亚15-17新胜达(IX45)" id="IX45_P_W01" pid="HYUNDAI_KIA_P_W06" value="1312" />
+    <car name="现代起亚15-17新胜达(IX45) 高配" id="IX45_P_W02" pid="HYUNDAI_KIA_P_W06" value="1322" />
+
+    <car name="现代起亚 07圣达菲" id="SANTAFE_P_W01" pid="HYUNDAI_KIA_P_W07" value="12131" />
+
+    <car name="现代起亚 12索兰托" id="SORENTO_P_W01" pid="HYUNDAI_KIA_P_W08" value="12132" />
+
+    <car name="现代起亚 07维拉克斯" id="VERACRUZ_P_W01" pid="HYUNDAI_KIA_P_W09" value="12134" />
+
+
+    <brandType name="全兼容" id="BESTURN_P_W01" pid="HW_18" value="-1"/>
+    <brandType name="B50" id="BESTURN_P_W02" pid="HW_18" value="-1"/>
+
+
+
+    <car name="奔腾 全兼容" id="ALL_P_W01" pid="BESTURN_P_W01" value="1662" />
+
+    <car name="奔腾B50 13-15" id="B50_P_W01" pid="BESTURN_P_W02" value="1662" />
+
+
+    <brandType name="全兼容" id="ROEWE-MG_P_W01" pid="HW_19" value="-1"/>
+    <brandType name="荣威RX5" id="ROEWE-MG_P_W02" pid="HW_19" value="-1"/>
+    <brandType name="荣威I5" id="ROEWE-MG_P_W03" pid="HW_19" value="-1"/>
+    <brandType name="名爵 ZS" id="ROEWE-MG_P_W04" pid="HW_19" value="-1"/>
+    <brandType name="荣威 I6" id="ROEWE-MG_P_W05" pid="HW_19" value="-1"/>
+    <brandType name="荣威 RX3" id="ROEWE-MG_P_W06" pid="HW_19" value="-1"/>
+    <brandType name="MG6" id="ROEWE-MG_P_W07" pid="HW_19" value="-1"/>
+    <brandType name="名爵 HS" id="ROEWE-MG_P_W08" pid="HW_19" value="-1"/>
+    <brandType name="荣威 360" id="ROEWE-MG_P_W09" pid="HW_19" value="-1"/>
+    <brandType name="名爵 锐腾" id="ROEWE-MG_P_W10" pid="HW_19" value="-1"/>
+
+
+    <car name="荣威 全兼容" id="ALL_P_W01" pid="ROEWE-MG_P_W01" value="1552" />
+
+    <car name="荣威RX5 16-18" id="RX5_P_W01" pid="ROEWE-MG_P_W02" value="1552" />
+    <car name="2020款 荣威 RX5(自动空调)" id="RX5_P_W02" pid="ROEWE-MG_P_W02" value="11703" />
+    <car name="2016款 RX5(SAF1 自动空调)" id="RX5_P_W03" pid="ROEWE-MG_P_W02" value="11711" />
+    <car name="2016 RX5(SAF1 手动空调)" id="RX5_P_W04" pid="ROEWE-MG_P_W02" value="11715" />
+    <car name="2020款 荣威 RX5(手动空调)" id="RX5_P_W05" pid="ROEWE-MG_P_W02" value="11716" />
+
+    <car name="2020款 荣威 I5" id="ROEWEI5_P_W01" pid="ROEWE-MG_P_W03" value="11701" />
+
+    <car name="2020款 名爵 ZS" id="MGZS_P_W01" pid="ROEWE-MG_P_W04" value="11702" />
+    <car name="2019款 名爵 ZS" id="MGZS_P_W02" pid="ROEWE-MG_P_W04" value="11709" />
+    <car name="2017款 名爵ZS(SAF1)" id="MGZS_P_W03" pid="ROEWE-MG_P_W04" value="11714" />
+
+    <car name="2020款 荣威 I6(自动空调)" id="ROEWEI6_P_W01" pid="ROEWE-MG_P_W05" value="11704" />
+    <car name="2017款 I6(SAF1 自动空调)" id="ROEWEI6_P_W02" pid="ROEWE-MG_P_W05" value="11711" />
+    <car name="2017 I6(SAF1 手动空调)" id="ROEWEI6_P_W03" pid="ROEWE-MG_P_W05" value="11715" />
+    <car name="2020款 荣威 I6(手动空调)" id="ROEWEI6_P_W04" pid="ROEWE-MG_P_W05" value="11717" />
+
+    <car name="2020款 荣威 RX3" id="ROEWERX3_P_W01" pid="ROEWE-MG_P_W06" value="11706" />
+
+    <car name="2020款 MG6" id="MG6_P_W01" pid="ROEWE-MG_P_W07" value="11707" />
+    <car name="2017款 MG6(SAF1 自动空调)" id="MG6_P_W02" pid="ROEWE-MG_P_W07" value="11711" />
+    <car name="2017 MG6(SAF1 手动空调)" id="MG6_P_W03" pid="ROEWE-MG_P_W07" value="11715" />
+
+    <car name="2020款 名爵 HS" id="MGHS_P_W01" pid="ROEWE-MG_P_W08" value="11708" />
+
+    <car name="2015款 荣威 360(SAF1)" id="ROEWE360_P_W01" pid="ROEWE-MG_P_W09" value="11710" />
+
+    <car name="2015款 名爵锐腾(SAF1)" id="RATTAN_P_W01" pid="ROEWE-MG_P_W10" value="11712" />
+    <car name="2017款 名爵锐腾(SAF1)" id="RATTAN_P_W02" pid="ROEWE-MG_P_W10" value="11713" />
+
+
+
+
+    <brandType name="全兼容" id="SGMW_P_W01" pid="HW_20" value="-1"/>
+    <brandType name="宝骏730" id="SGMW_P_W02" pid="HW_20" value="-1"/>
+    <brandType name="宝骏560" id="SGMW_P_W03" pid="HW_20" value="-1"/>
+    <brandType name="宝骏530" id="SGMW_P_W04" pid="HW_20" value="-1"/>
+
+
+
+    <car name="五菱宝骏 全兼容" id="ALL_P_W01" pid="SGMW_P_W01" value="1554" />
+
+    <car name="宝骏730 14-15" id="BAOJUN730_P_W01" pid="SGMW_P_W02" value="1554" />
+
+    <car name="宝骏560 15-17" id="BAOJUN560_P_W01" pid="SGMW_P_W03" value="1556" />
+
+    <car name="20 款宝骏 530（自动挡）" id="BAOJUN530_W01" pid="SGMW_P_W04" value="13110" />
+    <car name="20 款宝骏 530（手动挡）" id="BAOJUN530_W02" pid="SGMW_P_W04" value="13111" />
+
+
+    <brandType name="全兼容" id="HAIMA_P_W01" pid="HW_10" value="-1"/>
+    <brandType name="海马S7" id="HAIMA_P_W02" pid="HW_10" value="-1"/>
+
+
+    <car name="海马 全兼容" id="ALL_P_W01" pid="HAIMA_P_W01" value="1564" />
+
+    <car name="海马S7 13-15" id="HAIMAS7_P_W01" pid="HAIMA_P_W02" value="1564" />
+
+
+    <brandType name="全兼容" id="JEEP_P_W01" pid="HW_21" value="-1"/>
+    <brandType name="自由光" id="JEEP_P_W02" pid="HW_21" value="-1"/>
+
+    <car name="全兼容" id="ALL_P_W01" pid="JEEP_P_W01" value="1602" />
+
+    <car name="自由光低配 16-18" id="CHEROKEE_P_W01" pid="JEEP_P_W02" value="1602" />
+    <car name="自由光中配 16-18" id="CHEROKEE_P_W02" pid="JEEP_P_W02" value="1603" />
+    <car name="自由光高配 16-18" id="CHEROKEE_P_W03" pid="JEEP_P_W02" value="1604" />
+
+
+    <brandType name="全兼容" id="DFM_P_W01" pid="HW_12" value="-1"/>
+    <brandType name="风神" id="DFM_P_W02" pid="HW_12" value="-1"/>
+
+
+
+    <car name="全兼容" id="ALL_P_W01" pid="DFM_P_W01" value="1611" />
+
+    <car name="风神AX7低配 15-17" id="FENGSHENG_P_W01" pid="DFM_P_W02" value="1611" />
+    <car name="风神AX5 16-18" id="FENGSHENG_P_W01_P_W02" pid="DFM_P_W02" value="1612" />
+    <car name="风神AX7中配 15-17" id="FENGSHENG_P_W01_P_W03" pid="DFM_P_W02" value="1613" />
+    <car name="风神AX7高配 15-17(带全景360)" id="FENGSHENG_P_W01_P_W04" pid="DFM_P_W02" value="1614" />
+
+
+
+    <brandType name="全兼容" id="CHERY_P_W01" pid="HW_9" value="-1"/>
+    <brandType name="瑞虎" id="CHERY_P_W02" pid="HW_9" value="-1"/>
+    <brandType name="艾瑞泽" id="CHERY_P_W03" pid="HW_9" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_W01" pid="CHERY_P_W01" value="1622" />
+
+    <car name="瑞虎5 14-16" id="TIGGO_P_W01" pid="CHERY_P_W02" value="1622" />
+
+    <car name="艾瑞泽5 16-18" id="ARRIZO_P_W01" pid="CHERY_P_W03" value="1626" />
+
+
+    <brandType name="全兼容" id="BYD_P_W01" pid="HW_15" value="-1"/>
+    <brandType name="速锐" id="BYD_P_W02" pid="HW_15" value="-1"/>
+    <brandType name="F3" id="BYD_P_W03" pid="HW_15" value="-1"/>
+
+
+    <car name="比亚迪 全兼容" id="ALL_P_W01" pid="BYD_P_W01" value="1635" />
+
+    <car name="比亚迪12-16速锐" id="SURUI_P_W01" pid="BYD_P_W02" value="1635" />
+
+    <car name="14-15 F3" id="F3_P_W01" pid="BYD_P_W03" value="1635" />
+
+
+    <brandType name="全兼容" id="BENZ_P_W01" pid="HW_22" value="-1"/>
+    <brandType name="威霆" id="BENZ_P_W02" pid="HW_22" value="-1"/>
+
+
+    <car name="奔驰 全兼容" id="ALL_P_W01" pid="BENZ_P_W01" value="8110" />
+
+    <car name="奔驰 16威霆" id="VITO_P_W01" pid="BENZ_P_W02" value="8110" />
+
+
+    <brandType name="全兼容" id="NAZHIJIE_P_W01" pid="HW_23" value="-1"/>
+    <brandType name="纳智捷U6" id="NAZHIJIE_P_W02" pid="HW_23" value="-1"/>
+
+
+    <car name="纳智捷 全兼容" id="ALL_P_W01" pid="NAZHIJIE_P_W01" value="1800" />
+
+    <car name="纳智捷U6 14-16" id="U6_P_W01" pid="NAZHIJIE_P_W02" value="1800" />
+
+
+    <brandType name="全兼容" id="RENAULT_P_W01" pid="HW_24" value="-1"/>
+    <brandType name="梅甘娜" id="RENAULT_P_W02" pid="HW_24" value="-1"/>
+    <brandType name="Talisman" id="RENAULT_P_W03" pid="HW_24" value="-1"/>
+    <brandType name="科雷傲" id="RENAULT_P_W04" pid="HW_24" value="-1"/>
+    <brandType name="CLIO5" id="RENAULT_P_W05" pid="HW_24" value="-1"/>
+    <brandType name="三星 SM6" id="RENAULT_P_W06" pid="HW_24" value="-1"/>
+
+
+
+    <car name="全兼容" id="ALL_P_W01" pid="RENAULT_P_W01" value="9219"/>
+
+    <car name="梅甘娜4高配 高配竖屏" id="MEGANE_P_W01" pid="RENAULT_P_W02" value="9219"/>
+    <car name="梅甘娜4低配 低配竖屏" id="MEGANE_P_W02" pid="RENAULT_P_W02" value="9212" />
+    <car name="梅甘娜4中配 中配竖屏" id="MEGANE_P_W03" pid="RENAULT_P_W02" value="9213" />
+    <car name="23款 梅甘娜4 低配" id="MEGANE_P_W04" pid="RENAULT_P_W02" value="9229" />
+    <car name="23款 梅甘娜4 中配" id="MEGANE_P_W05" pid="RENAULT_P_W02" value="9230" />
+    <car name="23款 梅甘娜4 高配" id="MEGANE_P_W06" pid="RENAULT_P_W02" value="9231" />
+
+    <car name="Talisman 高配竖屏" id="TALISMAN_P_W01" pid="RENAULT_P_W03" value="9219"/>
+    <car name="Talisman 低配竖屏" id="TALISMAN_P_W02" pid="RENAULT_P_W03" value="9212" />
+    <car name="Talisman 中配竖屏" id="TALISMAN_P_W03" pid="RENAULT_P_W03" value="9213" />
+
+    <car name="17款 科雷傲 L" id="KOLEOS_P_W01" pid="RENAULT_P_W04" value="1725"/>
+    <car name="17款 科雷傲 M" id="KOLEOS_P_W02" pid="RENAULT_P_W04" value="1726"/>
+    <car name="17款 科雷傲 H" id="KOLEOS_P_W03" pid="RENAULT_P_W04" value="1727"/>
+
+    <car name="CLIO5低配" id="CLIO5_P_W01" pid="RENAULT_P_W05" value="9221"/>
+    <car name="CLIO5中配" id="CLIO5_P_W02" pid="RENAULT_P_W05" value="9222"/>
+    <car name="CLIO5高配" id="CLIO5_P_W03" pid="RENAULT_P_W05" value="9223"/>
+
+    <car name="16~至今 三星 SM6 低配" id="SM6_P_W01" pid="RENAULT_P_W06" value="9232" />
+    <car name="16~至今 三星 SM6 中配" id="SM6_P_W02" pid="RENAULT_P_W06" value="9233" />
+    <car name="16~至今 三星 SM6 高配" id="SM6_P_W03" pid="RENAULT_P_W06" value="9234" />
+
+
+
+
+    <brandType name="全兼容" id="MITSUBISHI_P_W01" pid="HW_25" value="-1"/>
+    <brandType name="欧蓝德" id="MITSUBISHI_P_W02" pid="HW_25" value="-1"/>
+
+
+    <car name="三菱 全兼容" id="ALL_P_W01" pid="MITSUBISHI_P_W01" value="1957" />
+
+    <car name="三菱 16-21款欧蓝德" id="OUTLANDER_P_W01" pid="MITSUBISHI_P_W02" value="1957" />
+
+
+
+    <brandType name="全兼容" id="VENUCIA_P_W01" pid="HW_26" value="-1"/>
+    <brandType name="T90" id="VENUCIA_P_W02" pid="HW_26" value="-1"/>
+    <brandType name="D60" id="VENUCIA_P_W03" pid="HW_26" value="-1"/>
+    <brandType name="T70" id="VENUCIA_P_W04" pid="HW_26" value="-1"/>
+    <brandType name="M50V" id="VENUCIA_P_W05" pid="HW_26" value="-1"/>
+    <brandType name="D50" id="VENUCIA_P_W06" pid="HW_26" value="-1"/>
+
+
+    <car name="启辰 全兼容" id="ALL_P_W01" pid="VENUCIA_P_W01" value="1430" />
+
+    <car name="启辰16T90" id="T90_P_W01" pid="VENUCIA_P_W02" value="1430" />
+
+    <car name="启辰17D60" id="D60_P_W01" pid="VENUCIA_P_W03" value="1431" />
+
+    <car name="启辰16T70" id="T70_P_W01" pid="VENUCIA_P_W04" value="1432" />
+
+    <car name="启辰17M50V" id="M50V_P_W01" pid="VENUCIA_P_W05" value="1433" />
+
+    <car name="启辰D50ev" id="D50_P_W01" pid="VENUCIA_P_W06" value="1434" />
+
+
+
+
+    <brandType name="全兼容" id="DODGE_P_W01" pid="HW_27" value="-1"/>
+    <brandType name="公羊" id="DODGE_P_W02" pid="HW_27" value="-1"/>
+
+
+    <car name="道奇 全兼容" id="ALL_P_W01" pid="DODGE_P_W01" value="12223" />
+
+    <car name="15款道奇公羊 低配" id="RAM_P_W01" pid="DODGE_P_W02" value="12223" />
+    <car name="15款道奇公羊 高配" id="RAM_P_W02" pid="DODGE_P_W02" value="12224" />
+
+
+
+
+    <!--道骏-->
+    <company name="道骏" id="DG" pid="-1" value="4" />
+    <brand name="本田" id="DG_1" pid="DG" value="-1" />
+    <brand name="丰田/雷克萨斯" id="DG_2" pid="DG" value="-1" />
+    <brand name="别克/雪佛兰/凯迪拉克" id="DG_3" pid="DG" value="-1" />
+    <brand name="福特" id="DG_4" pid="DG" value="-1" />
+    <brand name="比亚迪" id="DG_5" pid="DG" value="-1" />
+    <brand name="日产" id="DG_6" pid="DG" value="-1" />
+    <brand name="马自达" id="DG_10" pid="DG" value="-1" />
+    <brand name="金杯" id="DG_14" pid="DG" value="-1" />
+    <brand name="大众" id="DG_15" pid="DG" value="-1" />
+    <brand name="起亚" id="DG_16" pid="DG" value="-1" />
+
+
+    <brandType name="全兼容" id="HONDA_P_D01" pid="DG_1" value="-1"/>
+    <brandType name="雅阁" id="HONDA_P_D02" pid="DG_1" value="-1"/>
+
+    <car name="本田 全兼容" id="ALL_P_D01" pid="HONDA_P_D01" value="4001" />
+
+    <car name="本田 03-07雅阁" id="ACCORD_P_D01" pid="HONDA_P_D02" value="4001" />
+
+
+    <brandType name="全兼容" id="TOYOTA_P_D01" pid="DG_2" value="-1"/>
+    <brandType name="皇冠" id="TOYOTA_P_D02" pid="DG_2" value="-1"/>
+    <brandType name="霸道" id="TOYOTA_P_D03" pid="DG_2" value="-1"/>
+    <brandType name="锐志" id="TOYOTA_P_D04" pid="DG_2" value="-1"/>
+    <brandType name="凯美瑞" id="TOYOTA_P_D05" pid="DG_2" value="-1"/>
+    <brandType name="普瑞维亚(大霸王)" id="TOYOTA_P_D06" pid="DG_2" value="-1"/>
+    <brandType name="卡罗拉" id="TOYOTA_P_D07" pid="DG_2" value="-1"/>
+    <brandType name="雷克萨斯" id="TOYOTA_P_D08" pid="DG_2" value="-1"/>
+    <brandType name="汉兰达" id="TOYOTA_P_D09" pid="DG_2" value="-1"/>
+
+
+
+    <car name="丰田 全兼容" id="ALL_P_D01" pid="TOYOTA_P_D01" value="4002" />
+
+    <car name="丰田 13 皇冠" id="CROWN_P_D01" pid="TOYOTA_P_D02" value="4002" />
+    <car name="丰田 12 皇冠 低配" id="CROWN_P_D02" pid="TOYOTA_P_D02" value="4014" />
+    <car name="丰田 12 皇冠 高配" id="CROWN_P_D03" pid="TOYOTA_P_D02" value="4015" />
+    <car name="丰田 12 皇冠 日本版" id="CROWN_P_D04" pid="TOYOTA_P_D02" value="4016" />
+
+    <car name="丰田 04-08款霸道 低配/15款霸道 低配" id="PRADO_P_D01" pid="TOYOTA_P_D03" value="4017" />
+    <car name="丰田 04-08款霸道 高配" id="PRADO_P_D02" pid="TOYOTA_P_D03" value="4018" />
+
+    <car name="锐志" id="REIZ_P_D01" pid="TOYOTA_P_D04" value="4027" />
+
+    <car name="15款凯美瑞" id="CAMRY_P_D01" pid="TOYOTA_P_D05" value="4028" />
+
+    <car name="普瑞维亚(大霸王)" id="PREVIA_P_D01" pid="TOYOTA_P_D06" value="4019" />
+
+    <car name="卡罗拉" id="COROLLA_P_D01" pid="TOYOTA_P_D07" value="4019" />
+
+    <car name="雷克萨斯 ES 350" id="LEXUS_P_D01" pid="TOYOTA_P_D08" value="4019" />
+
+
+    <car name="15款汉兰达 低配/10-14款汉兰达 低配" id="HIGHLANDER_P_D01" pid="TOYOTA_P_D09" value="4025" />
+    <car name="15款汉兰达 高配/10-14款汉兰达 高配" id="HIGHLANDER_P_D02" pid="TOYOTA_P_D09" value="4026" />
+
+
+
+
+    <brandType name="全兼容" id="GM_P_D01" pid="DG_3" value="-1"/>
+    <brandType name="迈锐宝" id="GM_P_D02" pid="DG_3" value="-1"/>
+    <brandType name="科鲁兹" id="GM_P_D03" pid="DG_3" value="-1"/>
+    <brandType name="赛欧" id="GM_P_D04" pid="DG_3" value="-1"/>
+    <brandType name="君越" id="GM_P_D05" pid="DG_3" value="-1"/>
+    <brandType name="君威" id="GM_P_D06" pid="DG_3" value="-1"/>
+    <brandType name="林荫大道" id="GM_P_D07" pid="DG_3" value="-1"/>
+    <brandType name="英朗" id="GM_P_D08" pid="DG_3" value="-1"/>
+    <brandType name="GL8" id="GM_P_D09" pid="DG_3" value="-1"/>
+    <brandType name="凯迪拉克 XTS/CTS/SRX/ATS-ATS-L" id="GM_P_D10" pid="DG_3" value="-1"/>
+
+
+
+    <car name="雪佛兰 全兼容" id="ALL_P_D01" pid="GM_P_D01" value="4013" />
+
+    <car name="雪佛兰 12-15款迈锐宝" id="MALIBU_P_D01" pid="GM_P_D02" value="4013" />
+
+    <car name="雪佛兰 11-15款科鲁兹" id="CRUZE_P_D01" pid="GM_P_D03" value="4013" />
+
+    <car name="雪佛兰 赛欧3" id="SAIL_P_D01" pid="GM_P_D04" value="4013" />
+
+    <car name="12款君越/07款君越" id="LACROSS_P_D01" pid="GM_P_D05" value="4013" />
+
+    <car name="12款君威/13-15款新君威" id="REGAL_P_D01" pid="GM_P_D06" value="4013" />
+
+    <car name="07-11款林荫大道" id="PARKAVENUE_P_D01" pid="GM_P_D07" value="4013" />
+
+    <car name="10-14款英朗/15-18款英朗" id="EXCELLE_P_D01" pid="GM_P_D08" value="4013" />
+
+    <car name="04-10款GL8" id="GL8_P_D01" pid="GM_P_D09" value="4013" />
+
+    <car name="凯迪拉克 XTS/CTS/SRX/ATS-ATS-L" id="CADILLAC_P_D01" pid="GM_P_D10" value="4013" />
+    <car name="XTS/SRX" id="CADILLAC_P_D02" pid="GM_P_D10" value="20001" />
+    <car name="ATS" id="CADILLAC_P_D03" pid="GM_P_D10" value="20002" />
+
+
+
+    <brandType name="全兼容" id="FORD_P_D01" pid="DG_4" value="-1"/>
+    <brandType name="翼虎" id="FORD_P_D02" pid="DG_4" value="-1"/>
+    <brandType name="嘉年华" id="FORD_P_D03" pid="DG_4" value="-1"/>
+    <brandType name="蒙迪欧" id="FORD_P_D04" pid="DG_4" value="-1"/>
+    <brandType name="福克斯" id="FORD_P_D05" pid="DG_4" value="-1"/>
+    <brandType name="翼博" id="FORD_P_D06" pid="DG_4" value="-1"/>
+    <brandType name="野马" id="FORD_P_D07" pid="DG_4" value="-1"/>
+
+
+    <car name="福特 全兼容" id="ALL_P_D01" pid="FORD_P_D01" value="4020" />
+
+    <car name="福特 翼虎" id="KUGA_P_D01" pid="FORD_P_D02" value="4020" />
+
+    <car name="福特 翼虎/09-15款嘉年华" id="FIESTA_P_D01" pid="FORD_P_D03" value="4020" />
+
+    <car name="蒙迪欧Fusion(空调板)保留/13款蒙迪欧/蒙迪欧致胜" id="MONDEO_P_D01" pid="FORD_P_D04" value="4021" />
+    <car name="13-16款蒙迪欧-拆原车空调" id="MONDEO_P_D02" pid="FORD_P_D04" value="4022" />
+
+    <car name="新福克斯/经典福克斯" id="FOCUS_P_D01" pid="FORD_P_D05" value="4021" />
+
+    <car name="翼博" id="ECOSPORT_P_D01" pid="FORD_P_D06" value="4021" />
+
+    <car name="野马-拆原车空调" id="MUSTANG_P_D01" pid="FORD_P_D07" value="4022" />
+
+
+
+    <brandType name="全兼容" id="BYD_P_D01" pid="DG_5" value="-1"/>
+    <brandType name="比亚迪 F6" id="BYD_P_D02" pid="DG_5" value="-1"/>
+    <brandType name="比亚迪 S6" id="BYD_P_D03" pid="DG_5" value="-1"/>
+    <brandType name="比亚迪 速锐" id="BYD_P_D04" pid="DG_5" value="-1"/>
+    <brandType name="比亚迪 G6" id="BYD_P_D05" pid="DG_5" value="-1"/>
+    <brandType name="比亚迪 M6" id="BYD_P_D06" pid="DG_5" value="-1"/>
+
+
+    <car name="比亚迪 全兼容" id="ALL_P_D01" pid="BYD_P_D01" value="4003" />
+
+    <car name="比亚迪 F6" id="BYDF6_P_D01" pid="BYD_P_D02" value="4003" />
+
+    <car name="比亚迪 S6" id="BYDS6_P_D01" pid="BYD_P_D03" value="4004" />
+    <car name="比亚迪 S6 高配" id="BYDS6_P_D02" pid="BYD_P_D03" value="4005" />
+
+    <car name="比亚迪 速锐" id="SURUI_P_D01" pid="BYD_P_D04" value="4006" />
+
+    <car name="比亚迪 G6" id="BYDG6_P_D01" pid="BYD_P_D05" value="4032" />
+
+    <car name="比亚迪 M6" id="BYDM6_P_D01" pid="BYD_P_D06" value="4033" />
+
+
+    <brandType name="全兼容" id="NISSAN_P_D01" pid="DG_6" value="-1"/>
+    <brandType name="天籁" id="NISSAN_P_D02" pid="DG_6" value="-1"/>
+    <brandType name="奇骏" id="NISSAN_P_D03" pid="DG_6" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_D01" pid="NISSAN_P_D01" value="4030" />
+
+    <car name="03-08天籁" id="TEANA_P_D01" pid="NISSAN_P_D02" value="4030" />
+
+    <car name="日产 14-19款 奇骏" id="XTRAIL_D01" pid="NISSAN_P_D03" value="4035" />
+
+
+    <brandType name="全兼容" id="MAZDA_P_D01" pid="DG_10" value="-1"/>
+    <brandType name="马自达6" id="MAZDA_P_D02" pid="DG_10" value="-1"/>
+
+
+    <car name="马自达 全兼容" id="ALL_P_D01" pid="MAZDA_P_D01" value="10451" />
+
+    <car name="马自达6" id="MAZDA6_P_D01" pid="MAZDA_P_D02" value="10451" />
+
+
+    <brandType name="全兼容" id="JINBEI_P_D01" pid="DG_14" value="-1"/>
+    <brandType name="阁瑞斯" id="JINBEI_P_D02" pid="DG_14" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_D01" pid="JINBEI_P_D01" value="11161" />
+
+    <car name="阁瑞斯" id="GRACE_P_D01" pid="JINBEI_P_D02" value="11161" />
+
+
+    <brandType name="全兼容" id="VW_P_D01" pid="DG_15" value="-1"/>
+    <brandType name="辉腾" id="VW_P_D02" pid="DG_15" value="-1"/>
+    <brandType name="宾利" id="VW_P_D03" pid="DG_15" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_D01" pid="VW_P_D01" value="11571" />
+
+    <car name="辉腾" id="PHAETON_P_D01" pid="VW_P_D02" value="11571" />
+
+    <car name="宾利" id="BENTLEY_P_D01" pid="VW_P_D03" value="11572" />
+
+
+    <brandType name="全兼容" id="KIA-HYUNDAI_P_D01" pid="DG_16" value="-1"/>
+    <brandType name="索兰托" id="KIA-HYUNDAI_P_D02" pid="DG_16" value="-1"/>
+
+    <car name="起亚 全兼容" id="ALL_P_D01" pid="KIA-HYUNDAI_P_D01" value="11561"/>
+
+    <car name="起亚:索兰托/索兰托L" id="SORENTO_P_D01" pid="KIA-HYUNDAI_P_D02" value="11561"/>
+
+
+
+
+    <!--华晨宇-->
+    <company name="华臣宇" id="HCY" pid="-1" value="7" />
+    <brand name="比亚迪" id="HCY_1" pid="HCY" value="-1" />
+
+
+    <brandType name="全兼容" id="BYD_P_H01" pid="HCY_1" value="-1"/>
+    <brandType name="宋/元/G5/S7/唐/E6/速锐/360/S6" id="BYD_P_H02" pid="HCY_1" value="-1"/>
+
+
+    <car name="比亚迪 全兼容" id="ALL_P_H01" pid="BYD_P_H01" value="8134" />
+
+
+    <car name="比亚迪 宋/元/G5/S7/唐/E6/速锐/360/S6/S6高配" id="SONG_P_H01" pid="BYD_P_H02" value="8134" />
+    <car name="比亚迪 宋/元/G5/S7/唐/E6/速锐/360/S6/S6高配(带全景)" id="SONG_P_H02" pid="BYD_P_H02" value="8135" />
+    <car name="比亚迪 速锐低配" id="SONG_P_H03" pid="BYD_P_H02" value="8131" />
+    <car name="比亚迪 S6 低配(老协议盒)" id="SONG_P_H04" pid="BYD_P_H02" value="8132" />
+
+
+
+
+    <!--馨飞扬-->
+    <company name="馨飞扬" id="XFY" pid="-1" value="11" />
+    <brand name="中华" id="XFY_1" pid="XFY" value="-1" />
+    <brand name="标致/雪铁龙" id="XFY_2" pid="XFY" value="-1" />
+    <brand name="斯巴鲁" id="XFY_3" pid="XFY" value="-1" />
+    <brand name="雷诺" id="XFY_4" pid="XFY" value="-1" />
+    <brand name="福特" id="XFY_5" pid="XFY" value="-1" />
+    <brand name="吉普" id="XFY_6" pid="XFY" value="-1" />
+    <brand name="日产" id="XFY_7" pid="XFY" value="-1" />
+    <brand name="丰田" id="XFY_8" pid="XFY" value="-1" />
+    <brand name="本田" id="XFY_9" pid="XFY" value="-1" />
+
+
+    <brandType name="全兼容" id="ZHONGHUA_P_F01" pid="XFY_1" value="-1"/>
+    <brandType name="中华V3" id="ZHONGHUA_P_F02" pid="XFY_1" value="-1"/>
+    <brandType name="中华V6" id="ZHONGHUA_P_F03" pid="XFY_1" value="-1"/>
+
+
+    <car name="中华 全兼容" id="ALL_P_F01" pid="ZHONGHUA_P_F01" value="8300" />
+
+    <car name="中华V3 低配" id="ZHONGHUAV3_P_F01" pid="ZHONGHUA_P_F02" value="8300" />
+    <car name="中华V3 高配" id="ZHONGHUAV3_P_F02" pid="ZHONGHUA_P_F02" value="8301" />
+
+    <car name="中华V6" id="ZHONGHUAV6_P_F01" pid="ZHONGHUA_P_F03" value="8302" />
+
+
+    <brandType name="全兼容" id="PSA_P_F01" pid="XFY_2" value="-1"/>
+    <brandType name="雪铁龙 C4L" id="PSA_P_F02" pid="XFY_2" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_F01" pid="PSA_P_F01" value="8303" />
+
+    <car name="雪铁龙 C4L" id="C4L_P_F01" pid="PSA_P_F02" value="8303" />
+
+
+    <brandType name="全兼容" id="SUBARU_P_F01" pid="XFY_3" value="-1"/>
+    <brandType name="斯巴鲁XV" id="SUBARU_P_F02" pid="XFY_3" value="-1"/>
+
+
+    <car name="斯巴鲁 全兼容" id="ALL_P_F01" pid="SUBARU_P_F01" value="8304" />
+
+    <car name="斯巴鲁XV" id="XV_P_F01" pid="SUBARU_P_F02" value="8304" />
+
+
+
+    <brandType name="全兼容" id="RENAULT_P_F01" pid="XFY_4" value="-1"/>
+    <brandType name="科雷傲" id="RENAULT_P_F02" pid="XFY_4" value="-1"/>
+
+
+
+    <car name="全兼容" id="ALL_P_F01" pid="RENAULT_P_F01" value="8305" />
+
+    <car name="科雷傲 17款2.0L两驱舒适版" id="KOLEOS_P_F01" pid="RENAULT_P_F02" value="8305" />
+    <car name="科雷傲 17款2.0L两驱领先版" id="KOLEOS_P_F02" pid="RENAULT_P_F02" value="8306" />
+    <car name="科雷傲 18款2.0L两驱舒适版" id="KOLEOS_P_F03" pid="RENAULT_P_F02" value="8307" />
+    <car name="科雷傲 18款2.0L两驱领先版" id="KOLEOS_P_F04" pid="RENAULT_P_F02" value="8308" />
+
+
+
+    <brandType name="全兼容" id="FORD_P_F01" pid="XFY_5" value="-1"/>
+    <brandType name="猛禽F150" id="FORD_P_F02" pid="XFY_5" value="-1"/>
+
+
+    <car name="福特 全兼容" id="ALL_P_F01" pid="FORD_P_F01" value="8309" />
+
+    <car name="福特 猛禽F150" id="F150_P_F01" pid="FORD_P_F02" value="8309" />
+
+
+
+    <brandType name="全兼容" id="JEEP_P_F01" pid="XFY_6" value="-1"/>
+    <brandType name="大切诺基" id="JEEP_P_F02" pid="XFY_6" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_F01" pid="JEEP_P_F01" value="8310" />
+
+    <car name="11款大切诺基" id="GRANDCHEROKEE_P_F01" pid="JEEP_P_F02" value="8310" />
+
+
+
+
+    <brandType name="全兼容" id="NISSAN_P_F01" pid="XFY_7" value="-1"/>
+    <brandType name="西玛" id="NISSAN_P_F02" pid="XFY_7" value="-1"/>
+    <brandType name="天籁/奇骏/轩逸/逍客/骐达/楼兰" id="NISSAN_P_F03" pid="XFY_7" value="-1"/>
+
+
+    <car name="日产 全兼容" id="ALL_P_F01" pid="NISSAN_P_F01" value="8312" />
+
+    <car name="日产 西玛中配" id="MAXIMA_P_F01" pid="NISSAN_P_F02" value="8312" />
+    <car name="日产 西玛低配" id="MAXIMA_P_F02" pid="NISSAN_P_F02" value="8311" />
+
+    <car name="日产 天籁/奇骏/轩逸/逍客/骐达/楼兰" id="TEANA_P_F01" pid="NISSAN_P_F03" value="8311" />
+
+
+
+    <brandType name="全兼容" id="TOYOTA_P_F01" pid="XFY_8" value="-1"/>
+
+    <car name="丰田 全兼容" id="ALL_P_F01" pid="TOYOTA_P_F01" value="8313" />
+
+
+    <brandType name="全兼容" id="HONDA_P_F01" pid="XFY_9" value="-1"/>
+    <brandType name="思域" id="HONDA_P_F02" pid="XFY_9" value="-1"/>
+    <brandType name="凌派" id="HONDA_P_F03" pid="XFY_9" value="-1"/>
+    <brandType name="CRV" id="HONDA_P_F04" pid="XFY_9" value="-1"/>
+
+
+    <car name="本田 全兼容" id="ALL_P_F01" pid="HONDA_P_F01" value="8313" />
+
+    <car name="本田 8代思域右胎版" id="CIVIC_P_F01" pid="HONDA_P_F02" value="8313" />
+
+    <car name="本田 凌派" id="CRIDER_P_F01" pid="HONDA_P_F03" value="8314" />
+
+    <car name="本田 06-11款CRV" id="CRV_P_F01" pid="HONDA_P_F04" value="8315" />
+
+
+
+    <!--比纳瑞-->
+    <company name="比纳瑞" id="BNR" pid="-1" value="6" />
+    <brand name="本田" id="BNR_1" pid="BNR" value="-1" />
+    <brand name="日产" id="BNR_2" pid="BNR" value="-1" />
+    <brand name="吉普JEEP" id="BNR_3" pid="BNR" value="-1" />
+    <brand name="奇瑞" id="BNR_4" pid="BNR" value="-1" />
+    <brand name="长安" id="BNR_5" pid="BNR" value="-1" />
+    <brand name="宝骏" id="BNR_6" pid="BNR" value="-1" />
+    <brand name="大众" id="BNR_7" pid="BNR" value="-1" />
+    <brand name="福特" id="BNR_8" pid="BNR" value="-1" />
+    <brand name="传祺" id="BNR_9" pid="BNR" value="-1" />
+    <brand name="现代/起亚" id="BNR_10" pid="BNR" value="-1" />
+    <brand name="江淮" id="BNR_11" pid="BNR" value="-1" />
+    <brand name="江铃" id="BNR_12" pid="BNR" value="-1" />
+    <brand name="名爵荣威" id="BNR_13" pid="BNR" value="-1" />
+    <brand name="众泰" id="BNR_14" pid="BNR" value="-1" />
+    <brand name="雪佛兰/别克" id="BNR_15" pid="BNR" value="-1" />
+    <brand name="丰田" id="BNR_16" pid="BNR" value="-1" />
+    <brand name="华泰" id="BNR_17" pid="BNR" value="-1" />
+    <brand name="雷诺" id="BNR_18" pid="BNR" value="-1" />
+    <brand name="东风" id="BNR_19" pid="BNR" value="-1" />
+
+
+    <brandType name="全兼容" id="HONDA_P_B01" pid="BNR_1" value="-1"/>
+    <brandType name="雅阁" id="HONDA_P_B02" pid="BNR_1" value="-1"/>
+    <brandType name="歌诗图" id="HONDA_P_B03" pid="BNR_1" value="-1"/>
+    <brandType name="CRV" id="HONDA_P_B04" pid="BNR_1" value="-1"/>
+    <brandType name="思域" id="HONDA_P_B05" pid="BNR_1" value="-1"/>
+    <brandType name="凌派" id="HONDA_P_B06" pid="BNR_1" value="-1"/>
+    <brandType name="杰德/飞度/缤智/XR-V" id="HONDA_P_B07" pid="BNR_1" value="-1"/>
+    <brandType name="锋范" id="HONDA_P_B08" pid="BNR_1" value="-1"/>
+    <brandType name="奥德赛" id="HONDA_P_B09" pid="BNR_1" value="-1"/>
+    <brandType name="冠道" id="HONDA_P_B10" pid="BNR_1" value="-1"/>
+    <brandType name="哥瑞" id="HONDA_P_B11" pid="BNR_1" value="-1"/>
+
+
+    <car name="本田 全兼容" id="ALL_P_B01" pid="HONDA_P_B01" value="2000" />
+
+    <car name="本田 13雅阁2.0L" id="ACCORD_P_B01" pid="HONDA_P_B02" value="2000" />
+    <car name="本田 13-15雅阁2.4L" id="ACCORD_P_B02" pid="HONDA_P_B02" value="2001" />
+
+    <car name="本田 15歌诗图" id="CROSSTOUR_P_B01" pid="HONDA_P_B03" value="2001" />
+
+    <car name="本田 12-14CRV" id="CRV_P_B01" pid="HONDA_P_B04" value="2002" />
+    <car name="本田 15-16CRV/17CRV" id="CRV_P_B02" pid="HONDA_P_B04" value="2003" />
+
+    <car name="本田 12-15思域" id="CIVIC_P_B01" pid="HONDA_P_B05" value="2002" />
+    <car name="本田 16思域" id="CIVIC_P_B02" pid="HONDA_P_B05" value="2003" />
+
+    <car name="本田 13-15凌派" id="CRIDER_P_B01" pid="HONDA_P_B06" value="2003" />
+    <car name="本田 16凌派" id="CRIDER_P_B02" pid="HONDA_P_B06" value="2005" />
+
+    <car name="本田 13杰德/14飞度/14缤智/14XR-V" id="JADE_P_B01" pid="HONDA_P_B07" value="2003" />
+
+    <car name="本田 14锋范" id="CITY_P_B01" pid="HONDA_P_B08" value="2003" />
+    <car name="本田 15锋范" id="CITY_P_B02" pid="HONDA_P_B08" value="2005" />
+
+    <car name="本田 15奥德赛" id="ODYSSEY_P_B01" pid="HONDA_P_B09" value="2003" />
+    <car name="本田 09-14奥德赛" id="ODYSSEY_P_B02" pid="HONDA_P_B09" value="2006" />
+
+    <car name="本田 17冠道" id="AVANCIER_P_B01" pid="HONDA_P_B10" value="2004" />
+
+    <car name="本田 15哥瑞" id="GREIZ_P_B01" pid="HONDA_P_B11" value="2005" />
+
+
+
+
+    <brandType name="全兼容" id="NISSAN_P_B01" pid="BNR_2" value="-1"/>
+    <brandType name="天籁" id="NISSAN_P_B02" pid="BNR_2" value="-1"/>
+    <brandType name="楼兰" id="NISSAN_P_B03" pid="BNR_2" value="-1"/>
+    <brandType name="蓝鸟" id="NISSAN_P_B04" pid="BNR_2" value="-1"/>
+    <brandType name="西玛" id="NISSAN_P_B05" pid="BNR_2" value="-1"/>
+    <brandType name="奇骏" id="NISSAN_P_B06" pid="BNR_2" value="-1"/>
+    <brandType name="逍客" id="NISSAN_P_B07" pid="BNR_2" value="-1"/>
+    <brandType name="骐达/纳瓦拉/途达" id="NISSAN_P_B08" pid="BNR_2" value="-1"/>
+
+
+    <car name="日产 全兼容" id="ALL_P_B01" pid="NISSAN_P_B01" value="2030" />
+
+    <car name="日产 13-16天籁/13天籁公爵" id="TEANA_P_B01" pid="NISSAN_P_B02" value="2030" />
+    <car name="日产 16天籁2.5智尊版/16天籁公爵2.5智享版" id="TEANA_P_B02" pid="NISSAN_P_B02" value="2031" />
+    <car name="日产 2013款新天籁(自动空调)" id="TEANA_P_B03" pid="NISSAN_P_B02" value="2037" />
+    <car name="日产 2013款新天籁(手动空调)" id="TEANA_P_B04" pid="NISSAN_P_B02" value="2038" />
+    <car name="日产 08-12款天籁(自动空调)" id="TEANA_P_B05" pid="NISSAN_P_B02" value="2039" />
+    <car name="日产 08-12款天籁(手动空调)" id="TEANA_P_B06" pid="NISSAN_P_B02" value="2040" />
+
+    <car name="日产 15楼兰" id="MURANO_P_B01" pid="NISSAN_P_B03" value="2030" />
+    <car name="日产 2015款楼兰(自动空调)" id="MURANO_P_B02" pid="NISSAN_P_B03" value="2037" />
+    <car name="日产 2015款楼兰(手动空调)" id="MURANO_P_B03" pid="NISSAN_P_B03" value="2038" />
+
+    <car name="日产 15蓝鸟" id="BLUEBIRD_P_B01" pid="NISSAN_P_B04" value="2030" />
+
+    <car name="日产 16西玛" id="MAXIMA_P_B01" pid="NISSAN_P_B05" value="2031" />
+
+    <car name="日产 2014款新奇骏高配(自动空调)" id="XTRAIL_P_B01" pid="NISSAN_P_B06" value="2033" />
+    <car name="日产 2014款新奇骏低配(手动空调)" id="XTRAIL_P_B02" pid="NISSAN_P_B06" value="2034" />
+
+    <car name="日产 2016款新逍客(自动空调)" id="QASHIQAI_P_B01" pid="NISSAN_P_B07" value="2035" />
+    <car name="日产 2016款新逍客(手动空调)" id="QASHIQAI_P_B02" pid="NISSAN_P_B07" value="2036" />
+
+    <car name="日产 11-16新骐达/2017款纳瓦拉/2018款途达(自动空调)" id="TIIDA_P_B01" pid="NISSAN_P_B08" value="2041" />
+    <car name="日产 11-16新骐达/2017款纳瓦拉/2018款途达(手动空调)" id="TIIDA_P_B02" pid="NISSAN_P_B08" value="2042" />
+
+
+
+    <brandType name="全兼容" id="JEEP_P_B01" pid="BNR_3" value="-1"/>
+    <brandType name="自由侠" id="JEEP_P_B02" pid="BNR_3" value="-1"/>
+    <brandType name="自由光" id="JEEP_P_B03" pid="BNR_3" value="-1"/>
+    <brandType name="指南者" id="JEEP_P_B04" pid="BNR_3" value="-1"/>
+    <brandType name="自由客" id="JEEP_P_B05" pid="BNR_3" value="-1"/>
+    <brandType name="牧马人" id="JEEP_P_B06" pid="BNR_3" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_B01" pid="JEEP_P_B01" value="2051" />
+
+    <car name="16自由侠" id="RENEGADE_P_B01" pid="JEEP_P_B02" value="2051" />
+
+    <car name="16自由光" id="CHEROKEE_P_B01" pid="JEEP_P_B03" value="2052" />
+
+    <car name="17指南者" id="COMPASS_P_B01" pid="JEEP_P_B04" value="2053" />
+    <car name="10-15指南者" id="COMPASS_P_B02" pid="JEEP_P_B04" value="2054" />
+
+    <car name="14-15自由客" id="PATRIOT_P_B01" pid="JEEP_P_B05" value="2054" />
+
+    <car name="11-15牧马人" id="WRANGLER_P_B01" pid="JEEP_P_B06" value="2054" />
+
+
+
+    <brandType name="全兼容" id="CHANGAN_P_B01" pid="BNR_5" value="-1"/>
+    <brandType name="CS75" id="CHANGAN_P_B02" pid="BNR_5" value="-1"/>
+    <brandType name="CS35" id="CHANGAN_P_B03" pid="BNR_5" value="-1"/>
+    <brandType name="CX70" id="CHANGAN_P_B04" pid="BNR_5" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_B01" pid="CHANGAN_P_B01" value="6503" />
+
+    <car name="CS75 低配_手动空调" id="CS75_P_B01" pid="CHANGAN_P_B02" value="6503" />
+    <car name="CS75 中配_自动空调" id="CS75_P_B02" pid="CHANGAN_P_B02" value="6504" />
+    <car name="CS75 高配_自动空调调带右视" id="CS75_P_B03" pid="CHANGAN_P_B02" value="6505" />
+    <car name="CS75 低配_手动空调带360 全景" id="CS75_P_B04" pid="CHANGAN_P_B02" value="6506" />
+    <car name="2017 款CS75" id="CS75_P_B05" pid="CHANGAN_P_B02" value="6507" />
+
+    <car name="2017 款CS35" id="CS35_P_B01" pid="CHANGAN_P_B03" value="6508" />
+
+    <car name="CX70" id="CX70_P_B01" pid="CHANGAN_P_B04" value="6509" />
+
+
+
+    <brandType name="全兼容" id="VOLKSWAGEN-SKODA_P_B01" pid="BNR_7" value="-1"/>
+    <brandType name="途观" id="VOLKSWAGEN-SKODA_P_B02" pid="BNR_7" value="-1"/>
+    <brandType name="迈腾" id="VOLKSWAGEN-SKODA_P_B03" pid="BNR_7" value="-1"/>
+    <brandType name="速腾" id="VOLKSWAGEN-SKODA_P_B04" pid="BNR_7" value="-1"/>
+
+
+
+    <car name="全兼容" id="ALL_P_B01" pid="VOLKSWAGEN-SKODA_P_B01" value="6860" />
+
+    <car name="2010-2015途观" id="TIGUAN_P_B01" pid="VOLKSWAGEN-SKODA_P_B02" value="6860" />
+
+    <car name="17迈腾_自动空调" id="MAGOTAN_P_B01" pid="VOLKSWAGEN-SKODA_P_B03" value="6860" />
+    <car name="17迈腾_手动空调" id="MAGOTAN_P_B02" pid="VOLKSWAGEN-SKODA_P_B03" value="6861" />
+
+    <car name="16-17速腾_手动空调" id="SAGITAR_P_B01" pid="VOLKSWAGEN-SKODA_P_B04" value="6861" />
+
+
+
+    <brandType name="全兼容" id="FORD_P_B01" pid="BNR_8" value="-1"/>
+
+    <car name="福特系列" id="ALL_P_B01" pid="FORD_P_B01" value="2080" />
+
+
+
+    <brandType name="全兼容" id="GS_P_B01" pid="BNR_9" value="-1"/>
+
+    <car name="GS4,GA6,祺智PHEV,广汽吉奥星朗等" id="ALL_P_B01" pid="GS_P_B01" value="2451" />
+
+
+
+
+    <brandType name="全兼容" id="HYUNDAI_KIA_P_B01" pid="BNR_10" value="-1"/>
+    <brandType name="索纳塔" id="HYUNDAI_KIA_P_B02" pid="BNR_10" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_B01" pid="HYUNDAI_KIA_P_B01" value="7050" />
+
+    <car name="索纳塔八" id="SONATA8_P_B01" pid="HYUNDAI_KIA_P_B02" value="7050" />
+
+
+    <brandType name="全兼容" id="JAC_P_B01" pid="BNR_11" value="-1"/>
+    <brandType name="瑞风" id="JAC_P_B02" pid="BNR_11" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_B01" pid="JAC_P_B01" value="2551" />
+
+    <car name="瑞风S2,S3" id="RUIFENG_P_B01" pid="JAC_P_B02" value="2551" />
+
+
+    <brandType name="全兼容" id="BAOJUN_P_B01" pid="BNR_6" value="-1"/>
+    <brandType name="宝骏730" id="BAOJUN_P_B02" pid="BNR_6" value="-1"/>
+    <brandType name="宝骏560" id="BAOJUN_P_B03" pid="BNR_6" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_B01" pid="BAOJUN_P_B01" value="2400" />
+
+    <car name="2014款宝骏730" id="BAOJUN730_P_B01" pid="BAOJUN_P_B02" value="2400" />
+
+    <car name="2015款宝骏560" id="BAOJUN560_P_B01" pid="BAOJUN_P_B03" value="2400" />
+
+
+    <brandType name="全兼容" id="JMC_P_B01" pid="BNR_12" value="-1"/>
+    <brandType name="奴胜" id="JMC_P_B02" pid="BNR_12" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_B01" pid="JMC_P_B01" value="6900" />
+
+    <car name="奴胜S350" id="NUSHEN_P_B01" pid="JMC_P_B02" value="6900" />
+    <car name="奴胜S350(带360全景)" id="NUSHEN_P_B02" pid="JMC_P_B02" value="6901" />
+
+
+
+    <brandType name="全兼容" id="ROEWE_P_B01" pid="BNR_13" value="-1"/>
+    <brandType name="RX5/I6" id="ROEWE_P_B02" pid="BNR_13" value="-1"/>
+
+    <car name="荣威 全兼容" id="ALL_P_B01" pid="ROEWE_P_B01" value="2601" />
+
+    <car name="荣威RX5,I6" id="RX5_P_B01" pid="ROEWE_P_B02" value="2601" />
+
+
+
+    <brandType name="全兼容" id="ZOTYE_P_B01" pid="BNR_14" value="-1"/>
+    <brandType name="SR7" id="ZOTYE_P_B02" pid="BNR_14" value="-1"/>
+    <brandType name="T600" id="ZOTYE_P_B03" pid="BNR_14" value="-1"/>
+
+
+    <car name="众泰 全兼容" id="ALL_P_B01" pid="ZOTYE_P_B01" value="6850" />
+
+    <car name="众泰 SR7" id="SR7_P_B01" pid="ZOTYE_P_B02" value="6850" />
+
+    <car name="众泰 T600" id="T600_P_B01" pid="ZOTYE_P_B03" value="6851" />
+
+
+
+    <brandType name="全兼容" id="GM_P_B01" pid="BNR_15" value="-1"/>
+    <brandType name="君威" id="GM_P_B02" pid="BNR_15" value="-1"/>
+    <brandType name="科鲁兹" id="GM_P_B03" pid="BNR_15" value="-1"/>
+    <brandType name="迈锐宝" id="GM_P_B04" pid="BNR_15" value="-1"/>
+    <brandType name="昂科拉" id="GM_P_B05" pid="BNR_15" value="-1"/>
+    <brandType name="凯迪拉克" id="GM_P_B06" pid="BNR_15" value="-1"/>
+    <brandType name="英朗" id="GM_P_B07" pid="BNR_15" value="-1"/>
+    <brandType name="GL8" id="GM_P_B08" pid="BNR_15" value="-1"/>
+    <brandType name="威朗" id="GM_P_B09" pid="BNR_15" value="-1"/>
+    <brandType name="君越" id="GM_P_B10" pid="BNR_15" value="-1"/>
+    <brandType name="科帕奇" id="GM_P_B11" pid="BNR_15" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_B01" pid="GM_P_B01" value="2260" />
+
+    <car name="新君威" id="REGAL_P_B01" pid="GM_P_B02" value="2260" />
+    <car name="老君威低配" id="REGAL_P_B02" pid="GM_P_B02" value="2264" />
+    <car name="老君威高配" id="REGAL_P_B03" pid="GM_P_B02" value="2265" />
+
+    <car name="新科鲁兹" id="CRUZE_P_B01" pid="GM_P_B03" value="2261" />
+    <car name="老科鲁兹" id="CRUZE_P_B02" pid="GM_P_B03" value="2262" />
+    <car name="新科鲁兹顶配" id="CRUZE_P_B03" pid="GM_P_B03" value="2285" />
+
+    <car name="老迈锐宝低配" id="MALIBU_P_B01" pid="GM_P_B04" value="2262" />
+    <car name="老迈锐宝高配" id="MALIBU_P_B02" pid="GM_P_B04" value="2263" />
+    <car name="迈瑞宝 XL 低配" id="MALIBU_P_B03" pid="GM_P_B04" value="2278" />
+    <car name="迈瑞宝 XL 高配" id="MALIBU_P_B04" pid="GM_P_B04" value="2279" />
+    <car name="老迈瑞宝顶配" id="MALIBU_P_B05" pid="GM_P_B04" value="2284" />
+
+
+    <car name="昂科拉低配" id="ENCORE_P_B01" pid="GM_P_B05" value="2262" />
+
+    <car name="凯迪拉克 SRX 低配" id="CADILLAC_P_B01" pid="GM_P_B06" value="2266" />
+    <car name="凯迪拉克 SRX 高配" id="CADILLAC_P_B02" pid="GM_P_B06" value="2267" />
+    <car name="凯迪拉克 CTS 低配" id="CADILLAC_P_B03" pid="GM_P_B06" value="2276" />
+    <car name="凯迪拉克 CTS 高配" id="CADILLAC_P_B04" pid="GM_P_B06" value="2277" />
+    <car name="ATS-L 低配" id="CADILLAC_P_B05" pid="GM_P_B06" value="2287" />
+    <car name="ATS-L 高配" id="CADILLAC_P_B06" pid="GM_P_B06" value="2288" />
+
+    <car name="新英朗低配" id="EXCELLE_P_B01" pid="GM_P_B07" value="2268" />
+    <car name="新英朗高配" id="EXCELLE_P_B02" pid="GM_P_B07" value="2269" />
+    <car name="老英朗低配" id="EXCELLE_P_B03" pid="GM_P_B07" value="2274" />
+    <car name="老英朗高配" id="EXCELLE_P_B04" pid="GM_P_B07" value="2275" />
+
+    <car name="新GL8 ES 低配" id="GL8_P_B01" pid="GM_P_B08" value="2270" />
+    <car name="新GL8 ES 高配" id="GL8_P_B02" pid="GM_P_B08" value="2271" />
+
+    <car name="威朗低配" id="VERANO_P_B01" pid="GM_P_B09" value="2272" />
+    <car name="威朗高配" id="VERANO_P_B02" pid="GM_P_B09" value="2273" />
+
+    <car name="新君越低配" id="LACROSS_P_B01" pid="GM_P_B10" value="2280" />
+    <car name="新君越高配" id="LACROSS_P_B02" pid="GM_P_B10" value="2281" />
+    <car name="老君越低配" id="LACROSS_P_B03" pid="GM_P_B10" value="2282" />
+    <car name="老君越高配" id="LACROSS_P_B04" pid="GM_P_B10" value="2283" />
+
+    <car name="科帕奇" id="CAPTIVA_P_B01" pid="GM_P_B11" value="2286" />
+
+
+
+
+    <brandType name="全兼容" id="TOYOTA_P_B01" pid="BNR_16" value="-1"/>
+    <brandType name="凯美瑞" id="TOYOTA_P_B02" pid="BNR_16" value="-1"/>
+    <brandType name="霸道/普拉多" id="TOYOTA_P_B03" pid="BNR_16" value="-1"/>
+    <brandType name="锐志" id="TOYOTA_P_B04" pid="BNR_16" value="-1"/>
+    <brandType name="LAND CRUISE" id="TOYOTA_P_B05" pid="BNR_16" value="-1"/>
+    <brandType name="汉兰达" id="TOYOTA_P_B06" pid="BNR_16" value="-1"/>
+    <brandType name="卡罗拉" id="TOYOTA_P_B07" pid="BNR_16" value="-1"/>
+    <brandType name="RAV4" id="TOYOTA_P_B08" pid="BNR_16" value="-1"/>
+    <brandType name="坦途" id="TOYOTA_P_B09" pid="BNR_16" value="-1"/>
+    <brandType name="皇冠" id="TOYOTA_P_B10" pid="BNR_16" value="-1"/>
+    <brandType name="雷克萨斯" id="TOYOTA_P_B11" pid="BNR_16" value="-1"/>
+
+
+
+    <car name="全兼容" id="ALL_P_B01" pid="TOYOTA_P_B01" value="2201" />
+
+    <car name="12凯美瑞（自动空调）" id="CAMRY_P_B01" pid="TOYOTA_P_B02" value="2201" />
+    <car name="15凯美瑞" id="CAMRY_P_B02" pid="TOYOTA_P_B02" value="2202" />
+    <car name="09凯美瑞" id="CAMRY_P_B03" pid="TOYOTA_P_B02" value="2205" />
+    <car name="18凯美瑞（自动空调）" id="CAMRY_P_B04" pid="TOYOTA_P_B02" value="2220" />
+
+    <car name="14霸道自动空调/10霸道（自动空调）" id="PRADO_P_B01" pid="TOYOTA_P_B03" value="2201" />
+    <car name="14霸道（手动空调）" id="PRADO_P_B02" pid="TOYOTA_P_B03" value="2206" />
+    <car name="18霸道（自动空调）" id="PRADO_P_B03" pid="TOYOTA_P_B03" value="2217" />
+    <car name="18霸道手动空调" id="PRADO_P_B04" pid="TOYOTA_P_B03" value="2218" />
+    <car name="02-09 款普拉多低配" id="PRADO_P_B05" pid="TOYOTA_P_B03" value="2232" />
+    <car name="02-09 款普拉多高配" id="PRADO_P_B06" pid="TOYOTA_P_B03" value="2233" />
+
+
+
+    <car name="15锐志" id="REIZ_P_B01" pid="TOYOTA_P_B04" value="2202" />
+    <car name="12锐志" id="REIZ_P_B02" pid="TOYOTA_P_B04" value="2204" />
+    <car name="05-09老锐志（自动空调）" id="REIZ_P_B03" pid="TOYOTA_P_B04" value="2213" />
+
+
+    <car name="12LAND CRUISE" id="LANDCRUISE_P_B01" pid="TOYOTA_P_B05" value="2203" />
+    <car name="16LAND CRUISE" id="LANDCRUISE_P_B02" pid="TOYOTA_P_B05" value="2204" />
+    <car name="07-15兰酷顶配（4区自动空调）" id="LANDCRUISE_P_B03" pid="TOYOTA_P_B05" value="2219" />
+
+    <car name="15汉兰达（自动空调）" id="HIGHLANDER_P_B01" pid="TOYOTA_P_B06" value="2207" />
+    <car name="15汉兰达（手动空调）" id="HIGHLANDER_P_B02" pid="TOYOTA_P_B06" value="2208" />
+    <car name="09汉兰达（手动空调）" id="HIGHLANDER_P_B03" pid="TOYOTA_P_B06" value="2209" />
+    <car name="09汉兰达（自动空调）" id="HIGHLANDER_P_B04" pid="TOYOTA_P_B06" value="2210" />
+
+    <car name="07老卡罗拉（自动空调）" id="COROLLA_P_B01" pid="TOYOTA_P_B07" value="2211" />
+    <car name="14卡罗拉（自动空调）" id="COROLLA_P_B02" pid="TOYOTA_P_B07" value="2212" />
+
+    <car name="09-12老 RAV4(自动空调)" id="RAV4_P_B01" pid="TOYOTA_P_B08" value="2214" />
+
+    <car name="14坦途（自动空调）" id="TUNDRA_P_B01" pid="TOYOTA_P_B09" value="2215" />
+    <car name="14坦途（手动空调）" id="TUNDRA_P_B02" pid="TOYOTA_P_B09" value="2216" />
+
+    <car name="14皇冠低配" id="CROWN_P_B01" pid="TOYOTA_P_B10" value="2221" />
+    <car name="14皇冠中配" id="CROWN_P_B02" pid="TOYOTA_P_B10" value="2222" />
+    <car name="12皇冠低配" id="CROWN_P_B03" pid="TOYOTA_P_B10" value="2223" />
+    <car name="12皇冠中配" id="CROWN_P_B04" pid="TOYOTA_P_B10" value="2224" />
+    <car name="12皇冠高配" id="CROWN_P_B05" pid="TOYOTA_P_B10" value="2225" />
+    <car name="12皇冠低配(拆CD)" id="CROWN_P_B06" pid="TOYOTA_P_B10" value="2237" />
+
+    <car name="06雷克萨斯IS 低配" id="LEXUS_P_B01" pid="TOYOTA_P_B11" value="2226" />
+    <car name="06 款雷克萨斯IS 高配" id="LEXUS_P_B02" pid="TOYOTA_P_B11" value="2227" />
+    <car name="06-12ES 低配" id="LEXUS_P_B03" pid="TOYOTA_P_B11" value="2228" />
+    <car name="06-12ES 高配" id="LEXUS_P_B04" pid="TOYOTA_P_B11" value="2229" />
+    <car name="09雷克萨斯RX 低配" id="LEXUS_P_B05" pid="TOYOTA_P_B11" value="2232" />
+    <car name="09雷克萨斯RX 高配" id="LEXUS_P_B06" pid="TOYOTA_P_B11" value="2233" />
+
+
+
+
+
+    <brandType name="全兼容" id="CHERY_P_B01" pid="BNR_4" value="-1"/>
+    <brandType name="艾瑞泽" id="CHERY_P_B02" pid="BNR_4" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_B01" pid="CHERY_P_B01" value="2501" />
+
+    <car name="艾瑞泽" id="ARRIZO_P_B01" pid="CHERY_P_B02" value="2501" />
+
+
+    <brandType name="全兼容" id="HAWTAI_P_B01" pid="BNR_17" value="-1"/>
+    <brandType name="圣达菲" id="HAWTAI_P_B02" pid="BNR_17" value="-1"/>
+
+    <car name="全兼容" id="ALL_P_B01" pid="HAWTAI_P_B01" value="7001" />
+
+    <car name="圣达菲" id="SANTAFE_P_B01" pid="HAWTAI_P_B02" value="7001" />
+
+
+    <brandType name="全兼容" id="RENAULT_P_B01" pid="BNR_18" value="-1"/>
+    <brandType name="科雷傲" id="RENAULT_P_B02" pid="BNR_18" value="-1"/>
+    <brandType name="科雷嘉" id="RENAULT_P_B03" pid="BNR_18" value="-1"/>
+
+
+
+    <car name="全兼容" id="ALL_P_B01" pid="RENAULT_P_B01" value="7100" />
+
+    <car name="17科雷傲低配(手动空调)" id="KOLEOS_P_B01" pid="RENAULT_P_B02" value="7100" />
+    <car name="17科雷傲中配(自动空调不带屏)" id="KOLEOS_P_B02" pid="RENAULT_P_B02" value="7101" />
+    <car name="17科雷傲高配(自动空调)" id="KOLEOS_P_B03" pid="RENAULT_P_B02" value="7102" />
+    <car name="18科雷傲低配(手动空调)" id="KOLEOS_P_B04" pid="RENAULT_P_B02" value="7105" />
+    <car name="18科雷傲中配(自动空调不带屏)" id="KOLEOS_P_B05" pid="RENAULT_P_B02" value="7106" />
+
+    <car name="17科雷嘉低配(手动空调)" id="KADJAR_P_B01" pid="RENAULT_P_B03" value="7103" />
+    <car name="17科雷嘉高配(自动空调)" id="KADJAR_P_B02" pid="RENAULT_P_B03" value="7104" />
+
+
+
+    <brandType name="全兼容" id="DONGFENG_P_B01" pid="BNR_19" value="-1"/>
+    <brandType name="风神" id="DONGFENG_P_B02" pid="BNR_19" value="-1"/>
+
+
+    <car name="东风 全兼容" id="ALL_P_B01" pid="DONGFENG_P_B01" value="9001" />
+
+
+    <car name="东风风神AX7" id="FENGSHENG_P_B01" pid="DONGFENG_P_B02" value="9001" />
+
+
+
+    <!--欧迪-->
+    <company name="欧迪" id="OD" pid="-1" value="5" />
+    <brand name="长安" id="OD_1" pid="OD" value="-1" />
+    <brand name="三菱" id="OD_4" pid="OD" value="-1" />
+    <brand name="JAC江淮" id="OD_6" pid="OD" value="-1" />
+    <brand name="奔驰" id="OD_12" pid="OD" value="-1" />
+    <brand name="纳智捷" id="OD_13" pid="OD" value="-1" />
+    <brand name="五菱" id="OD_14" pid="OD" value="-1" />
+    <brand name="丰田" id="OD_15" pid="OD" value="-1" />
+    <brand name="一汽（奔腾）" id="OD_16" pid="OD" value="-1" />
+    <brand name="北汽" id="OD_17" pid="OD" value="-1" />
+    <brand name="比亚迪" id="OD_18" pid="OD" value="-1" />
+    <brand name="长城/哈弗" id="OD_19" pid="OD" value="-1" />
+    <brand name="东风" id="OD_20" pid="OD" value="-1" />
+    <brand name="海马" id="OD_42" pid="OD" value="-1"/>
+    <brand name="别克/雪佛兰/凯迪拉克" id="OD_58" pid="OD" value="-1"/>
+    <brand name="长丰" id="OD_59" pid="OD" value="-1"/>
+    <brand name="日产" id="OD_60" pid="OD" value="-1"/>
+    <brand name="中华" id="OD_61" pid="OD" value="-1"/>
+    <brand name="众泰" id="OD_62" pid="OD" value="-1"/>
+    <brand name="奇瑞" id="OD_63" pid="OD" value="-1"/>
+    <brand name="林肯" id="OD_64" pid="OD" value="-1"/>
+    <brand name="启辰" id="OD_65" pid="OD" value="-1"/>
+    <brand name="路虎" id="OD_73" pid="OD" value="-1"/>
+
+
+    <brandType name="全兼容" id="BENZ_P_U01" pid="OD_12" value="-1"/>
+
+    <car name="奔驰 全兼容" id="ALL_P_U01" pid="BENZ_P_U01" value="8351" />
+
+
+    <brandType name="全兼容" id="NAZHIJIE_P_U01" pid="OD_13" value="-1"/>
+    <brandType name="U6/U5/S5" id="NAZHIJIE_P_U02" pid="OD_13" value="-1"/>
+
+
+    <car name="纳智捷 全兼容" id="ALL_P_U01" pid="NAZHIJIE_P_U01" value="3060" />
+
+    <car name="纳智捷 14-16款U6/U5/S5" id="U6_P_U01" pid="NAZHIJIE_P_U02" value="3060" />
+
+
+
+    <brandType name="全兼容" id="SGMW_P_U01" pid="OD_14" value="-1"/>
+
+
+    <car name="宏光 全兼容" id="ALL_P_U01" pid="SGMW_P_U01" value="1333" />
+
+
+
+    <brandType name="全兼容" id="TOYOTA_P_U01" pid="OD_15" value="-1"/>
+    <brandType name="卡罗拉" id="TOYOTA_P_U02" pid="OD_15" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_U01" pid="TOYOTA_P_U01" value="2211" />
+
+    <car name="08-11款卡罗拉" id="COROLLA_P_U01" pid="TOYOTA_P_U02" value="2211" />
+
+
+    <brandType name="全兼容" id="BESTURN_P_U01" pid="OD_16" value="-1"/>
+    <brandType name="B50" id="BESTURN_P_U02" pid="OD_16" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_U01" pid="BESTURN_P_U01" value="1857" />
+
+    <car name="2013款B50" id="B50_P_U01" pid="BESTURN_P_U02" value="1857" />
+
+
+
+    <brandType name="全兼容" id="BAIC_P_U01" pid="OD_17" value="-1"/>
+    <brandType name="幻速" id="BAIC_P_U02" pid="OD_17" value="-1"/>
+    <brandType name="昌河" id="BAIC_P_U03" pid="OD_17" value="-1"/>
+    <brandType name="绅宝" id="BAIC_P_U04" pid="OD_17" value="-1"/>
+    <brandType name="EV160" id="BAIC_P_U05" pid="OD_17" value="-1"/>
+
+
+
+    <car name="北汽 全兼容" id="ALL_P_U01" pid="BAIC_P_U01" value="6861" />
+
+    <car name="北汽 幻速H3F" id="HUANSU_P_U01" pid="BAIC_P_U02" value="6861" />
+
+    <car name="北汽 昌河Q7" id="CHANGHE_P_U01" pid="BAIC_P_U03" value="6865" />
+
+    <car name="北汽 19款绅宝D50（原车带导航） 高配" id="SHENBAO_P_U01" pid="BAIC_P_U04" value="3046" />
+    <car name="北汽 19款绅宝D50（原车不带导航） 低配" id="SHENBAO_P_U02" pid="BAIC_P_U04" value="3047" />
+
+    <car name="北汽 17款 EV160" id="EV160_P_U01" pid="BAIC_P_U05" value="6866" />
+
+
+
+    <brandType name="全兼容" id="BYD_P_U01" pid="OD_18" value="-1"/>
+    <brandType name="E6/G5/宋/速锐" id="BYD_P_U02" pid="OD_18" value="-1"/>
+
+
+
+    <car name="比亚迪 全兼容" id="ALL_P_U01" pid="BYD_P_U01" value="3012" />
+    <car name="比亚迪 全兼容协议V17/e1/S6" id="ALL_P_U02" pid="BYD_P_U01" value="3016" />
+
+    <car name="比亚迪09-17E6低配/14G5低配/16-18宋低配/12-18速锐低配" id="E6_P_U01" pid="BYD_P_U02" value="3012" />
+
+
+
+    <brandType name="全兼容" id="GREATWALL_P_U01" pid="OD_19" value="-1"/>
+    <brandType name="哈弗 H9" id="GREATWALL_P_U02" pid="OD_19" value="-1"/>
+    <brandType name="哈弗 H3" id="GREATWALL_P_U03" pid="OD_19" value="-1"/>
+
+
+
+    <car name="全兼容" id="ALL_P_U01" pid="GREATWALL_P_U01" value="3045" />
+
+    <car name="H9" id="H9_P_U01" pid="GREATWALL_P_U02" value="3045" />
+
+    <car name="哈弗 H3" id="H3_P_U01" pid="GREATWALL_P_U03" value="9962" />
+
+
+
+    <brandType name="全兼容" id="DFM_P_U01" pid="OD_20" value="-1"/>
+    <brandType name="东风 AX7/AX5/AX4" id="DFM_P_U02" pid="OD_20" value="-1"/>
+    <brandType name="东风 风行" id="DFM_P_U03" pid="OD_20" value="-1"/>
+
+
+    <car name="东风 全兼容" id="ALL_P_U01" pid="DFM_P_U01" value="8452" />
+
+    <car name="东风 AX7/AX5/AX4/18款AX7" id="AX7_P_U01" pid="DFM_P_U02" value="8452" />
+
+    <car name="东风 风行T5" id="FENGXING_P_U02" pid="DFM_P_U03" value="8458" />
+
+
+    <brandType name="全兼容" id="HAIMA_P_U01" pid="OD_42" value="-1"/>
+    <brandType name="福美来" id="HAIMA_P_U02" pid="OD_42" value="-1"/>
+    <brandType name="海马S7" id="HAIMA_P_U03" pid="OD_42" value="-1"/>
+    <brandType name="S5 Young" id="HAIMA_P_U04" pid="OD_42" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_U01" pid="HAIMA_P_U01" value="11581" />
+
+    <car name="17款福美来" id="FAMILY_P_U01" pid="HAIMA_P_U02" value="11581" />
+
+    <car name="17款海马S7" id="HAIMAS7_P_U01" pid="HAIMA_P_U03" value="11581" />
+
+    <car name="S5 Young" id="HAIMAS5_P_U01" pid="HAIMA_P_U04" value="11581" />
+
+
+
+    <brandType name="全兼容" id="CHANGAN_P_U01" pid="OD_1" value="-1"/>
+    <brandType name="科赛" id="CHANGAN_P_U02" pid="OD_1" value="-1"/>
+    <brandType name="CS95" id="CHANGAN_P_U03" pid="OD_1" value="-1"/>
+    <brandType name="逸动" id="CHANGAN_P_U04" pid="OD_1" value="-1"/>
+    <brandType name="CS75" id="CHANGAN_P_U05" pid="OD_1" value="-1"/>
+
+
+
+    <car name="全兼容" id="ALL_P_U01" pid="CHANGAN_P_U01" value="3068" />
+
+    <car name="19款长安科赛" id="KESAI_P_U01" pid="CHANGAN_P_U02" value="3068" />
+
+    <car name="长安CS95" id="CS95_P_U01" pid="CHANGAN_P_U03" value="3072" />
+
+    <car name="长安逸动DT高配" id="YIDONG_P_U01" pid="CHANGAN_P_U04" value="3073" />
+    <car name="长安逸动DT低配" id="YIDONG_P_U02" pid="CHANGAN_P_U04" value="3074" />
+    <car name="长安 逸动" id="YIDONG_P_U03" pid="CHANGAN_P_U04" value="3066" />
+
+    <car name="长安 17款CS75" id="CS75_U01" pid="CHANGAN_P_U05" value="3064"/>
+    <car name="长安17CS75(带全景360)" id="CS75_U02" pid="CHANGAN_P_U05" value="3010" />
+    <car name="长安 16款及以前的CS75低配(手动空调)" id="CS75_U03" pid="CHANGAN_P_U05" value="3063" />
+    <car name="长安 16款及以前的CS75低配(手动空调带 360全景)" id="CS75_U04" pid="CHANGAN_P_U05" value="3069" />
+    <car name="长安 16款及以前的CS75中配(自动空调)" id="CS75_U05" pid="CHANGAN_P_U05" value="3071" />
+    <car name="长安 16款及以前的CS75高配(自动空调带右视)" id="CS75_U06" pid="CHANGAN_P_U05" value="3070" />
+
+
+
+    <brandType name="全兼容" id="MITSUBISHI_P_U01" pid="OD_4" value="-1"/>
+    <brandType name="帕杰罗" id="MITSUBISHI_P_U02" pid="OD_4" value="-1"/>
+    <brandType name="LC200" id="MITSUBISHI_P_U03" pid="OD_4" value="-1"/>
+
+
+    <car name="三菱 全兼容" id="ALL_P_U01" pid="MITSUBISHI_P_U01" value="13000" />
+
+    <car name="三菱 18款帕杰罗" id="PAJERO_P_U01" pid="MITSUBISHI_P_U02" value="13000" />
+
+    <car name="三菱 23款LC200" id="LC200_P_U01" pid="MITSUBISHI_P_U03" value="13001" />
+
+
+    <brandType name="全兼容" id="JAC_P_U01" pid="OD_6" value="-1"/>
+    <brandType name="江淮 A5" id="JAC_P_U02" pid="OD_6" value="-1"/>
+
+
+    <car name="江淮 全兼容" id="ALL_P_U01" pid="JAC_P_U01" value="12360" />
+
+
+    <car name="江淮 A5(带360)" id="JACA5_P_U01" pid="JAC_P_U02" value="12360" />
+    <car name="江淮 A5(不带360)" id="JACA5_P_U02" pid="JAC_P_U02" value="12361" />
+
+
+    <brandType name="全兼容" id="GM_P_U01" pid="OD_58" value="-1"/>
+    <brandType name="全凯迪拉克 凯雷德兼容" id="GM_P_U02" pid="OD_58" value="-1"/>
+
+
+    <car name="别克/雪佛兰/凯迪拉克系列保留原车主机换屏 低配" id="ALL_P_U01" pid="GM_P_U01" value="11401" />
+    <car name="别克/雪佛兰/凯迪拉克系列保留原车主机换屏 高配" id="ALL_P_U02" pid="GM_P_U01" value="11402" />
+
+    <car name="凯迪拉克 凯雷德" id="ESCALADE_P_U01" pid="GM_P_U02" value="11405" />
+
+
+    <brandType name="全兼容" id="CHANGFENG_P_U01" pid="OD_59" value="-1"/>
+    <brandType name="猎豹 CS9" id="CHANGFENG_P_U02" pid="OD_59" value="-1"/>
+
+
+    <car name="猎豹 全兼容" id="ALL_P_U01" pid="CHANGFENG_P_U01" value="11451" />
+
+    <car name="猎豹 CS9(自动空调)" id="LEOPAARD_P_U01" pid="CHANGFENG_P_U02" value="11451" />
+    <car name="猎豹 CS9(手动空调)" id="LEOPAARD_P_U02" pid="CHANGFENG_P_U02" value="11452" />
+
+
+
+    <brandType name="全兼容" id="NISSAN_P_U01" pid="OD_60" value="-1"/>
+    <brandType name="途乐" id="NISSAN_P_U02" pid="OD_60" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_U01" pid="NISSAN_P_U01" value="11531" />
+
+    <car name="17-20 途乐低配" id="PATROL_P_U01" pid="NISSAN_P_U02" value="11531" />
+
+
+    <brandType name="全兼容" id="ZHONGHUA_P_U01" pid="OD_61" value="-1"/>
+    <brandType name="中华 V6" id="ZHONGHUA_P_U02" pid="OD_61" value="-1"/>
+
+
+    <car name="中华 全兼容" id="ALL_P_U01" pid="ZHONGHUA_P_U01" value="11541" />
+
+    <car name="中华 V6" id="ZHONGHUAV6_P_U01" pid="ZHONGHUA_P_U02" value="11541" />
+
+
+
+    <brandType name="全兼容" id="ZOTYE_P_U01" pid="OD_62" value="-1"/>
+    <brandType name="T700" id="ZOTYE_P_U02" pid="OD_62" value="-1"/>
+
+
+    <car name="众泰 全兼容" id="ALL_P_U01" pid="ZOTYE_P_U01" value="11002" />
+
+    <car name="众泰 2017-2018款T700" id="T700_P_U01" pid="ZOTYE_P_U02" value="11002" />
+
+
+
+    <brandType name="全兼容" id="CHERY_P_U01" pid="OD_63" value="-1"/>
+    <brandType name="小蚂蚁" id="CHERY_P_U02" pid="OD_63" value="-1"/>
+
+
+    <car name="奇瑞 全兼容 " id="ALL_P_U01" pid="CHERY_P_U01" value="10422" />
+
+    <car name="奇瑞 17-21款小蚂蚁EQ1 高配 " id="ANT_P_U01" pid="CHERY_P_U02" value="10422" />
+    <car name="奇瑞 17-21款小蚂蚁EQ1 低配" id="ANT_P_U02" pid="CHERY_P_U02" value="10423" />
+    <car name="奇瑞 22款小蚂蚁 高配" id="ANT_P_U03" pid="CHERY_P_U02" value="10424"/>
+
+
+
+    <brandType name="全兼容" id="LINCOLN_P_U01" pid="OD_64" value="-1"/>
+    <brandType name="领航员" id="LINCOLN_P_U02" pid="OD_64" value="-1"/>
+
+
+
+    <car name="林肯 全兼容 " id="ALL_P_U01" pid="LINCOLN_P_U01" value="12070" />
+
+    <car name="林肯 10-13款领航员" id="PILOT_P_U01" pid="LINCOLN_P_U02" value="12070" />
+
+
+
+    <brandType name="全兼容" id="VENUCIA_P_U01" pid="OD_65" value="-1"/>
+    <brandType name="D60" id="VENUCIA_P_U02" pid="OD_65" value="-1"/>
+
+
+    <car name="启辰 全兼容" id="ALL_P_U01" pid="VENUCIA_P_U01" value="13271" />
+
+    <car name="启辰 18款D60_EV" id="D60_P_U01" pid="VENUCIA_P_U02" value="13271" />
+
+
+
+    <brandType name="全兼容" id="LANDROVER_P_U01" pid="OD_73" value="-1"/>
+    <brandType name="发现神行" id="LANDROVER_P_U02" pid="OD_73" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_U01" pid="LANDROVER_P_U01" value="12190" />
+
+    <car name="15-16款 发现神行" id="DISCOVERY_P_U01" pid="LANDROVER_P_U02" value="12190" />
+
+
+
+    <!--睿晟威-->
+    <company name="睿晟威" id="RSW" pid="-1" value="8" />
+    <brand name="比亚迪" id="RSW_1" pid="RSW" value="-1" />
+    <brand name="马自达" id="RSW_2" pid="RSW" value="-1" />
+
+
+    <brandType name="全兼容" id="BYD_P_RS01" pid="RSW_1" value="-1"/>
+    <brandType name="比亚迪 S6" id="BYD_P_RS02" pid="RSW_1" value="-1"/>
+
+
+
+    <car name="比亚迪 全兼容" id="ALL_P_RS01" pid="BYD_P_RS01" value="8122" />
+
+    <car name="比亚迪 S6高配" id="BYDS6_P_RS01" pid="BYD_P_RS02" value="8123" />
+    <car name="比亚迪 S6低配" id="BYDS6_P_RS02" pid="BYD_P_RS02" value="8124" />
+
+
+
+    <brandType name="全兼容" id="MAZDA_P_RS01" pid="RSW_2" value="-1"/>
+
+    <car name="马自达 全兼容" id="ALL_P_RS01" pid="MAZDA_P_RS01" value="8400" />
+
+
+
+    <!--长远通-->
+    <company name="长远通" id="CYT" pid="-1" value="10" />
+    <brand name="本田" id="CYT_1" pid="CYT" value="-1" />
+    <brand name="比亚迪" id="CYT_2" pid="CYT" value="-1" />
+    <brand name="福特" id="CYT_3" pid="CYT" value="-1" />
+    <brand name="三菱" id="CYT_4" pid="CYT" value="-1" />
+
+
+    <brandType name="全兼容" id="HONDA_P_C01" pid="CYT_1" value="-1"/>
+    <brandType name="雅阁" id="HONDA_P_C02" pid="CYT_1" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_C01" pid="HONDA_P_C01" value="8700" />
+
+    <car name="雅阁7代" id="ACCORD_P_C01" pid="HONDA_P_C02" value="8700" />
+    <car name="雅阁8代" id="ACCORD_P_C02" pid="HONDA_P_C02" value="8701" />
+
+
+    <brandType name="全兼容" id="BYD_P_C01" pid="CYT_2" value="-1"/>
+    <brandType name="比亚迪F6" id="BYD_P_C02" pid="CYT_2" value="-1"/>
+
+
+    <car name="比亚迪 全兼容" id="ALL_P_C01" pid="BYD_P_C01" value="8700" />
+
+    <car name="比亚迪F6" id="BYDF6_P_C01" pid="BYD_P_C02" value="8700" />
+
+
+    <brandType name="全兼容" id="FORD_P_C01" pid="CYT_3" value="-1"/>
+    <brandType name="野马" id="FORD_P_C02" pid="CYT_3" value="-1"/>
+    <brandType name="福特 F150" id="FORD_P_C03" pid="CYT_3" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_C01" pid="FORD_P_C01" value="8711" />
+
+    <car name="低配野马" id="MUSTANG_P_C01" pid="FORD_P_C02" value="8711" />
+    <car name="高配野马" id="MUSTANG_P_C02" pid="FORD_P_C02" value="8712" />
+    <car name="右肽高配野马" id="MUSTANG_P_C03" pid="FORD_P_C02" value="8713" />
+    <car name="右肽低配野马" id="MUSTANG_P_C04" pid="FORD_P_C02" value="8714" />
+
+    <car name="福特 F150" id="F150_P_C05" pid="FORD_P_C03" value="8715" />
+
+
+
+    <brandType name="全兼容" id="MITSUBISHI_P_C01" pid="CYT_4" value="-1"/>
+    <brandType name="欧蓝德/帕杰罗" id="MITSUBISHI_P_C02" pid="CYT_4" value="-1"/>
+
+
+    <car name="三菱 全兼容" id="ALL_P_C01" pid="MITSUBISHI_P_C01" value="12940" />
+
+
+    <car name="三菱 欧蓝德/帕杰罗 低配" id="OUTLANDER_P_C01" pid="MITSUBISHI_P_C02" value="12940" />
+    <car name="三菱 欧蓝德/帕杰罗 高配" id="OUTLANDER_P_C02" pid="MITSUBISHI_P_C02" value="12941" />
+
+
+
+    <!--鑫巴斯-->
+    <company name="鑫巴斯" id="XBS" pid="-1" value="0" />
+    <brand name="马自达" id="XBS_1" pid="XBS" value="-1" />
+    <brand name="日产" id="XBS_2" pid="XBS" value="-1" />
+    <brand name="现代起亚" id="XBS_3" pid="XBS" value="-1" />
+    <brand name="丰田" id="XBS_9" pid="XBS" value="-1" />
+
+
+    <brandType name="全兼容" id="MAZDA_P_X01" pid="XBS_1" value="-1"/>
+    <brandType name="马六" id="MAZDA_P_X02" pid="XBS_1" value="-1"/>
+
+    <car name="全兼容" id="ALL_P_X01" pid="MAZDA_P_X01" value="6653" />
+
+    <car name="13款马六" id="MAZDA6_P_X01" pid="MAZDA_P_X02" value="6653" />
+
+
+
+    <brandType name="全兼容" id="NISSAN_P_X01" pid="XBS_2" value="-1"/>
+    <brandType name="途乐" id="NISSAN_P_X02" pid="XBS_2" value="-1"/>
+    <brandType name="天籁" id="NISSAN_P_X03" pid="XBS_2" value="-1"/>
+
+
+    <car name="日产 全兼容" id="ALL_P_X01" pid="NISSAN_P_X01" value="8901" />
+
+    <car name="17款日产途乐" id="PATROL_P_X01" pid="NISSAN_P_X02" value="8901" />
+
+    <car name="08款老天籁" id="TEANA_P_X01" pid="NISSAN_P_X03" value="8902" />
+
+
+    <brandType name="全兼容" id="HYUNDAI_KIA_P_X01" pid="XBS_3" value="-1"/>
+    <brandType name="IX35" id="HYUNDAI_KIA_P_X02" pid="XBS_3" value="-1"/>
+
+
+    <car name="现代 全兼容" id="ALL_P_X01" pid="HYUNDAI_KIA_P_X01" value="8951" />
+
+    <car name="18款现代 IX35" id="IX35_P_X01" pid="HYUNDAI_KIA_P_X02" value="8951" />
+
+
+    <brandType name="全兼容" id="TOYOTA_P_X01" pid="XBS_9" value="-1"/>
+    <brandType name="普拉多" id="TOYOTA_P_X02" pid="XBS_9" value="-1"/>
+
+    <car name="全兼容" id="ALL_P_X01" pid="TOYOTA_P_X01" value="11862" />
+
+    <car name="14-18款普拉多" id="PRADO_P_X01" pid="TOYOTA_P_X02" value="11862" />
+
+
+    <!--路征-->
+    <company name="路征/豪正" id="LZ" pid="-1" value="9" />
+    <brand name="奔驰" id="LZ_1" pid="LZ" value="-1" />
+    <brand name="丰田/雷克萨斯" id="LZ_4" pid="LZ" value="-1" />
+    <brand name="马自达" id="LZ_8" pid="LZ" value="-1" />
+    <brand name="日产" id="LZ_9" pid="LZ" value="-1" />
+    <brand name="玛莎拉蒂" id="LZ_10" pid="LZ" value="-1" />
+    <brand name="路虎" id="LZ_11" pid="LZ" value="-1" />
+    <brand name="宾利" id="LZ_12" pid="LZ" value="-1" />
+    <brand name="福特" id="LZ_15" pid="LZ" value="-1" />
+    <brand name="斯威" id="LZ_16" pid="LZ" value="-1" />
+    <brand name="英菲尼迪" id="LZ_17" pid="LZ" value="-1" />
+    <brand name="凯迪拉克" id="LZ_23" pid="LZ" value="-1"/>
+    <brand name="捷豹" id="LZ_24" pid="LZ" value="-1"/>
+    <brand name="奥迪" id="LZ_25" pid="LZ" value="-1"/>
+    <brand name="雪佛兰" id="LZ_26" pid="LZ" value="-1"/>
+
+    <brandType name="全兼容" id="BENZ_P_L01" pid="LZ_1" value="-1"/>
+    <brandType name="B200/Viano/Vito/sprinter/S350" id="BENZ_P_L02" pid="LZ_1" value="-1"/>
+    <brandType name="ML" id="BENZ_P_L03" pid="LZ_1" value="-1"/>
+    <brandType name="GL/R" id="BENZ_P_L04" pid="LZ_1" value="-1"/>
+
+    <car name="奔驰 全兼容" id="ALL_P_L01" pid="BENZ_P_L01" value="8600" />
+
+    <car name="奔驰 B200/Viano/Vito/sprinter/02款S350/ML350" id="B200_P_L01" pid="BENZ_P_L02" value="8600" />
+    <car name="奔驰 VITO" id="B200_P_L02" pid="BENZ_P_L02" value="8602" />
+
+    <car name="奔驰 ML350" id="ML_P_L01" pid="BENZ_P_L03" value="8600" />
+    <car name="奔驰 ML63/ML300/ML350/ML450/ML500" id="ML_P_L02" pid="BENZ_P_L03" value="8603" />
+
+    <car name="奔驰 GL350/GL450/R350" id="GL_P_L01" pid="BENZ_P_L04" value="8603" />
+
+
+
+    <brandType name="全兼容" id="LEXUSIS_P_L01" pid="LZ_4" value="-1"/>
+    <brandType name="雷克萨斯" id="LEXUSIS_P_L02" pid="LZ_4" value="-1"/>
+    <brandType name="锐志" id="LEXUSIS_P_L03" pid="LZ_4" value="-1"/>
+    <brandType name="埃尔法" id="LEXUSIS_P_L04" pid="LZ_4" value="-1"/>
+    <brandType name="霸道" id="LEXUSIS_P_L05" pid="LZ_4" value="-1"/>
+    <brandType name="兰德酷路泽" id="LEXUSIS_P_L06" pid="LZ_4" value="-1"/>
+    <brandType name="普锐斯" id="LEXUSIS_P_L07" pid="LZ_4" value="-1"/>
+    <brandType name="tacoma" id="LEXUSIS_P_L08" pid="LZ_4" value="-1"/>
+    <brandType name="FJ" id="LEXUSIS_P_L09" pid="LZ_4" value="-1"/>
+
+
+
+    <car name="全兼容" id="ALL_P_L01" pid="LEXUSIS_P_L01" value="8635" />
+
+    <car name="06-12款雷克萨斯 ES低配" id="LEX_P_L01" pid="LEXUSIS_P_L02" value="8635" />
+    <car name="06-12款雷克萨斯 ES高配" id="LEX_P_L02" pid="LEXUSIS_P_L02" value="8636" />
+    <car name="06-12款雷克萨斯 IS低配" id="LEX_P_L03" pid="LEXUSIS_P_L02" value="8637" />
+    <car name="06-12款雷克萨斯 IS高配" id="LEX_P_L04" pid="LEXUSIS_P_L02" value="8638" />
+    <car name="LC100 低配" id="LEX_P_L05" pid="LEXUSIS_P_L02" value="8641" />
+    <car name="LC100 高配" id="LEX_P_L06" pid="LEXUSIS_P_L02" value="8642" />
+    <car name="LS460 低配" id="LEX_P_L07" pid="LEXUSIS_P_L02" value="8643" />
+    <car name="LS460 高配" id="LEX_P_L08" pid="LEXUSIS_P_L02" value="8644" />
+    <car name="09-14款雷克萨斯 RX低配" id="LEX_P_L09" pid="LEXUSIS_P_L02" value="8645" />
+    <car name="09-14款雷克萨斯 RX高配" id="LEX_P_L10" pid="LEXUSIS_P_L02" value="8646" />
+    <car name="06-12款雷克萨斯 ES300低配" id="LEX_P_L11" pid="LEXUSIS_P_L02" value="8647" />
+    <car name="06-12款雷克萨斯 ES300高配" id="LEX_P_L12" pid="LEXUSIS_P_L02" value="8648" />
+    <car name="LS430 低配" id="LEX_P_L13" pid="LEXUSIS_P_L02" value="8649" />
+    <car name="LS430 高配" id="LEX_P_L14" pid="LEXUSIS_P_L02" value="8653" />
+    <car name="雷克萨斯10-15款GX460，IS250、ES350、GS300高配带光纤车型"  id="LEX_P_L15" pid="LEXUSIS_P_L02" value="8627" />
+
+    <car name="05-09款丰田锐志 低配" id="REIZ_P_L01" pid="LEXUSIS_P_L03" value="8639" />
+    <car name="05-09款丰田锐志 高配" id="REIZ_P_L02" pid="LEXUSIS_P_L03" value="8640" />
+    <car name="丰田 锐志 低配" id="REIZ_P_L03" pid="LEXUSIS_P_L03" value="8631" />
+    <car name="丰田 锐志 高配" id="REIZ_P_L04" pid="LEXUSIS_P_L03" value="8632" />
+
+
+    <car name="2011-2012丰田埃尔法20系，2015-2020款埃尔法30系" id="ALPHARD_P_L01" pid="LEXUSIS_P_L04" value="8627" />
+
+    <car name="10霸道高配" id="PRADO_P_L01" pid="LEXUSIS_P_L05" value="8627" />
+
+    <car name="08-16款兰德酷路泽、高配带光纤车型" id="LANDCRUISER_P_L01" pid="LEXUSIS_P_L06" value="8627" />
+
+    <car name="丰田 普锐斯 低配" id="PRIUS_P_L01" pid="LEXUSIS_P_L07" value="8628" />
+    <car name="丰田 普锐斯 高配" id="PRIUS_P_L02" pid="LEXUSIS_P_L07" value="8629" />
+
+    <car name="丰田 05-15款 tacoma 高配" id="TACOMA_P_L01" pid="LEXUSIS_P_L08" value="8657" />
+    <car name="丰田 05-15款 tacoma 低配" id="TACOMA_P_L02" pid="LEXUSIS_P_L08" value="8659" />
+
+
+    <car name="丰田 05-10款 FJ 高配" id="FJ_P_L01" pid="LEXUSIS_P_L09" value="8658" />
+    <car name="丰田 05-10款 FJ 低配" id="FJ_P_L02" pid="LEXUSIS_P_L09" value="8663" />
+
+
+
+    <brandType name="全兼容" id="MAZDA_P_L01" pid="LZ_8" value="-1"/>
+    <brandType name="马自达6" id="MAZDA_P_L02" pid="LZ_8" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_L01" pid="MAZDA_P_L01" value="8680" />
+
+    <car name="马自达6" id="MAZDA6_P_L01" pid="MAZDA_P_L02" value="8680" />
+
+
+
+    <brandType name="全兼容" id="NISSAN_P_L01" pid="LZ_9" value="-1"/>
+    <brandType name="QRV" id="NISSAN_P_L02" pid="LZ_9" value="-1"/>
+    <brandType name="天籁" id="NISSAN_P_L03" pid="LZ_9" value="-1"/>
+    <brandType name="GTR" id="NISSAN_P_L04" pid="LZ_9" value="-1"/>
+
+
+
+    <car name="日产 全兼容" id="ALL_P_L01" pid="NISSAN_P_L01" value="11835" />
+
+    <car name="日产QRV台湾版" id="QRV_P_L01" pid="NISSAN_P_L02" value="11835" />
+
+    <car name="日产 2003-2007 天籁 高配" id="TEANA_P_L01" pid="NISSAN_P_L03" value="11836" />
+    <car name="日产 2003-2007 天籁 低配" id="TEANA_P_L02" pid="NISSAN_P_L03" value="11837" />
+
+    <car name="日产 2008-2015款GTR" id="GTR_P_L01" pid="NISSAN_P_L04" value="11838" />
+
+
+    <brandType name="全兼容" id="MASERATI_P_L01" pid="LZ_10" value="-1"/>
+    <brandType name="总裁" id="MASERATI_P_L02" pid="LZ_10" value="-1"/>
+    <brandType name="300C" id="MASERATI_P_L03" pid="LZ_10" value="-1"/>
+    <brandType name="吉博力" id="MASERATI_P_L04" pid="LZ_10" value="-1"/>
+    <brandType name="GT" id="MASERATI_P_L05" pid="LZ_10" value="-1"/>
+    <brandType name="Levante" id="MASERATI_P_L06" pid="LZ_10" value="-1"/>
+
+
+
+    <car name="玛莎拉蒂 全兼容" id="ALL_P_L01" pid="MASERATI_P_L01" value="11990" />
+
+    <car name="玛莎拉蒂 2004-2012款总裁" id="QUATTROPORTE_P_L01" pid="MASERATI_P_L02" value="11990" />
+    <car name="玛莎拉蒂 2013-2019款 总裁" id="QUATTROPORTE_P_L02" pid="MASERATI_P_L02" value="11991" />
+
+    <car name="玛莎拉蒂 300C" id="300C_P_L01" pid="MASERATI_P_L03" value="11991" />
+
+    <car name="玛莎拉蒂 2014-2019款 吉博力" id="GHIBLI_P_L01" pid="MASERATI_P_L04" value="11991" />
+
+    <car name="玛莎拉蒂 2007-2013款GT" id="GT_P_L01" pid="MASERATI_P_L05" value="11991" />
+
+    <car name="玛莎拉蒂 18款Levante" id="LEVANTE_P_L01" pid="MASERATI_P_L06" value="11992" />
+
+
+    <brandType name="全兼容" id="LANDROVER_P_L01" pid="LZ_11" value="-1"/>
+    <brandType name="神行" id="LANDROVER_P_L02" pid="LZ_11" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_L01" pid="LANDROVER_P_L01" value="10827" />
+
+    <car name="路虎神行2" id="FREELANDER_P_L01" pid="LANDROVER_P_L02" value="10827" />
+
+
+    <brandType name="全兼容" id="BENTLEY_P_L01" pid="LZ_12" value="-1"/>
+    <brandType name="欧陆/飞驰" id="BENTLEY_P_L02" pid="LZ_12" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_L01" pid="BENTLEY_P_L01" value="12350" />
+
+    <car name="2004-2017款欧陆/2005-2017款飞驰" id="CONTINENTAL_P_L01" pid="BENTLEY_P_L02" value="12350" />
+
+
+
+    <brandType name="全兼容" id="FORD_P_L01" pid="LZ_15" value="-1"/>
+    <brandType name="S-MAX" id="FORD_P_L02" pid="LZ_15" value="-1"/>
+    <brandType name="野马/锐界" id="FORD_P_L03" pid="LZ_15" value="-1"/>
+    <brandType name="探险者" id="FORD_P_L04" pid="LZ_15" value="-1"/>
+
+
+    <car name="福特 全兼容" id="ALL_P_L01" pid="FORD_P_L01" value="11232" />
+
+    <car name="福特 S-MAX" id="SMAX_P_L01" pid="FORD_P_L02" value="11232" />
+
+    <car name="野马/锐界保留原车CD" id="MUSTANG_P_L01" pid="FORD_P_L03" value="11231" />
+
+    <car name="探险者" id="EXPLORER_P_L01" pid="FORD_P_L04" value="61" />
+
+
+
+    <brandType name="全兼容" id="SWM_P_L01" pid="LZ_16" value="-1"/>
+    <brandType name="斯威 X7" id="SWM_P_L02" pid="LZ_16" value="-1"/>
+
+
+    <car name="斯威 全兼容" id="ALL_P_L01" pid="SWM_P_L01" value="12370" />
+
+    <car name="斯威 X7" id="SWMX7_P_L01" pid="SWM_P_L02" value="12370" />
+
+
+
+    <brandType name="全兼容" id="INFINITI_P_L01" pid="LZ_17" value="-1"/>
+    <brandType name="英菲尼迪 FX35" id="INFINITI_P_L02" pid="LZ_17" value="-1"/>
+
+
+    <car name="英菲尼迪 全兼容" id="ALL_P_L01" pid="INFINITI_P_L01" value="12380" />
+
+    <car name="英菲尼迪 FX35" id="FX35_P_L01" pid="INFINITI_P_L02" value="12380" />
+
+
+    <brandType name="全兼容" id="CADILLAC_P_L01" pid="LZ_23" value="-1"/>
+    <brandType name="赛威/凯雷德/GMC" id="CADILLAC_P_L02" pid="LZ_23" value="-1"/>
+
+
+    <car name="全兼容" id="ALL_P_L01" pid="CADILLAC_P_L01" value="11980" />
+
+    <car name="赛威/凯雷德/GMC" id="SEVILLE_P_L01" pid="CADILLAC_P_L02" value="11980" />
+
+
+
+
+    <brandType name="全兼容" id="JAGUAR_L01" pid="LZ_24" value="-1"/>
+    <brandType name="捷豹 XK" id="JAGUAR_L02" pid="LZ_24" value="-1"/>
+    <brandType name="捷豹 F-TYPE" id="JAGUAR_L03" pid="LZ_24" value="-1"/>
+    <brandType name="揽胜/发现神行" id="JAGUAR_L04" pid="LZ_24" value="-1"/>
+    <brandType name="XJL" id="JAGUAR_L05" pid="LZ_24" value="-1"/>
+    <brandType name="XFL/F_PACE" id="JAGUAR_L06" pid="LZ_24" value="-1"/>
+
+
+
+    <car name="捷豹 全兼容" id="ALL_L01" pid="JAGUAR_L01" value="10803" />
+
+    <car name="捷豹 2006-2013 XK" id="JAGUARXK_L01" pid="JAGUAR_L02" value="10803" />
+
+    <car name="捷豹 2015 F-TYPE" id="FTYPE_L01" pid="JAGUAR_L03" value="10804" />
+
+    <car name="2016 揽胜" id="RANGEROVER_L01" pid="JAGUAR_L04" value="10805" />
+    <car name="揽胜/2018 发现神行" id="RANGEROVER_L02" pid="JAGUAR_L04" value="10807" />
+
+    <car name="捷豹 2012 XJL" id="XJL_L01" pid="JAGUAR_L05" value="10806" />
+
+    <car name="捷豹 2017 XFL/F_PACE" id="XFL_L01" pid="JAGUAR_L06" value="10807" />
+
+
+
+
+    <brandType name="全兼容" id="AUDI_P_L01" pid="LZ_25" value="-1"/>
+    <brandType name="奥迪 A4L Q5/A6 Q7" id="AUDI_P_L02" pid="LZ_25" value="-1"/>
+
+    <car name="奥迪 全兼容" id="ALL_P_L01" pid="AUDI_P_L01" value="10954" />
+
+    <car name="奥迪 A4L Q5/A6 Q7" id="A4L_P_L01" pid="AUDI_P_L02" value="10954" />
+
+
+    <brandType name="全兼容" id="GM_P_L01" pid="LZ_20" value="-1"/>
+    <brandType name="昂克雷" id="GM_P_L02" pid="LZ_20" value="-1"/>
+
+    <car name="全兼容" id="ALL_P_L01" pid="GM_P_L01" value="12403" />
+
+    <car name="2009-2014款 昂克雷" id="ENCLAVE_P_L01" pid="GM_P_L02" value="12403" />
+
+
+
+
+
+    <company name="昕驰/保仕杰" id="XC" pid="-1" value="14" />
+    <brand name="丰田" id="XC_1" pid="XC" value="-1" />
+    <brand name="日产" id="XC_2" pid="XC" value="-1" />
+    <brand name="福特" id="XC_4" pid="XC" value="-1" />
+    <brand name="英菲尼迪" id="XC_6" pid="XC" value="-1" />
+
+
+    <brandType name="全兼容" id="TOYOTA_P_XC01" pid="XC_1" value="-1"/>
+    <brandType name="皇冠" id="TOYOTA_P_XC02" pid="XC_1" value="-1"/>
+    <brandType name="凯美瑞" id="TOYOTA_P_XC03" pid="XC_1" value="-1"/>
+    <brandType name="霸道" id="TOYOTA_P_XC04" pid="XC_1" value="-1"/>
+    <brandType name="锐志" id="TOYOTA_P_XC05" pid="XC_1" value="-1"/>
+    <brandType name="LAND CRUISE" id="TOYOTA_P_XC06" pid="XC_1" value="-1"/>
+    <brandType name="汉兰达" id="TOYOTA_P_XC07" pid="XC_1" value="-1"/>
+    <brandType name="卡罗拉" id="TOYOTA_P_XC08" pid="XC_1" value="-1"/>
+    <brandType name="RAV4" id="TOYOTA_P_XC09" pid="XC_1" value="-1"/>
+    <brandType name="坦途" id="TOYOTA_P_XC10" pid="XC_1" value="-1"/>
+
+
+
+    <car name="全兼容" id="ALL_P_XC01" pid="TOYOTA_P_XC01" value="10351" />
+
+    <car name="05-09款12代皇冠,兼容13代皇冠" id="CROWN_P_XC01" pid="TOYOTA_P_XC02" value="10351" />
+
+    <car name="12凯美瑞（自动空调）" id="CAMRY_P_XC01" pid="TOYOTA_P_XC03" value="2201" />
+    <car name="15凯美瑞" id="CAMRY_P_XC02" pid="TOYOTA_P_XC03" value="2202" />
+    <car name="09凯美瑞" id="CAMRY_P_XC03" pid="TOYOTA_P_XC03" value="2205" />
+    <car name="18凯美瑞（自动空调）" id="CAMRY_P_XC04" pid="TOYOTA_P_XC03" value="2220" />
+
+    <car name="14霸道自动空调/10霸道（自动空调）" id="PRADO_P_XC01" pid="TOYOTA_P_XC04" value="2201" />
+    <car name="14霸道（手动空调）" id="PRADO_P_XC02" pid="TOYOTA_P_XC04" value="2206" />
+    <car name="18霸道（自动空调）" id="PRADO_P_XC03" pid="TOYOTA_P_XC04" value="2217" />
+    <car name="18霸道手动空调" id="PRADO_P_XC04" pid="TOYOTA_P_XC04" value="2218" />
+
+    <car name="15锐志" id="REIZ_P_XC01" pid="TOYOTA_P_XC05" value="2202" />
+    <car name="12锐志" id="REIZ_P_XC02" pid="TOYOTA_P_XC05" value="2204" />
+    <car name="05-09老锐志（自动空调）" id="REIZ_P_XC03" pid="TOYOTA_P_XC05" value="2213" />
+
+    <car name="12LAND CRUISE" id="LANDCRUISE_P_XC01" pid="TOYOTA_P_XC06" value="2203" />
+    <car name="16LAND CRUISE/12锐志" id="LANDCRUISE_P_XC02" pid="TOYOTA_P_XC06" value="2204" />
+    <car name="07-15兰酷顶配（4区自动空调）" id="LANDCRUISE_P_XC03" pid="TOYOTA_P_XC06" value="2219" />
+
+    <car name="15汉兰达（自动空调）" id="HIGHLANDER_P_XC01" pid="TOYOTA_P_XC07" value="2207" />
+    <car name="15汉兰达（手动空调）" id="HIGHLANDER_P_XC02" pid="TOYOTA_P_XC07" value="2208" />
+    <car name="09汉兰达（手动空调）" id="HIGHLANDER_P_XC03" pid="TOYOTA_P_XC07" value="2209" />
+    <car name="09汉兰达（自动空调）" id="HIGHLANDER_P_XC04" pid="TOYOTA_P_XC07" value="2210" />
+
+    <car name="07老卡罗拉（自动空调）" id="COROLLA_P_XC01" pid="TOYOTA_P_XC08" value="2211" />
+    <car name="14卡罗拉（自动空调）" id="COROLLA_P_XC02" pid="TOYOTA_P_XC08" value="2212" />
+
+    <car name="09-12老 RAV4(自动空调)" id="RAV4_P_B_XC01" pid="TOYOTA_P_XC09" value="2214" />
+
+    <car name="14坦途（自动空调）" id="TUNDRA_P_XC01" pid="TOYOTA_P_XC10" value="2215" />
+    <car name="14坦途（手动空调）" id="TUNDRA_P_XC02" pid="TOYOTA_P_XC10" value="2216" />
+
+
+
+
+    <brandType name="全兼容" id="NISSAN_P_XC01" pid="XC_2" value="-1"/>
+    <brandType name="天籁" id="NISSAN_P_XC02" pid="XC_2" value="-1"/>
+    <brandType name="贵士/探路者/楼兰" id="NISSAN_P_XC03" pid="XC_2" value="-1"/>
+
+
+
+    <car name="全兼容" id="ALL_P_XC01" pid="NISSAN_P_XC01" value="10752" />
+
+    <car name="08款天籁公爵（拆屏拆主机-保留面板）" id="TEANA_P_XC01" pid="NISSAN_P_XC02" value="10752" />
+
+    <car name="11-15款贵士/12-16款探路者/09-11款楼兰" id="QUEST_P_XC01" pid="NISSAN_P_XC03" value="10754" />
+
+
+    <brandType name="全兼容" id="FORD_P_XC01" pid="XC_4" value="-1"/>
+    <brandType name="探险者/翼虎/锐界/猛禽/蒙迪欧致胜/金牛座/野马" id="FORD_P_XC02" pid="XC_4" value="-1"/>
+
+
+
+    <car name="福特 全兼容" id="ALL_P_XC01" pid="FORD_P_XC01" value="10361" />
+
+    <car name="福特 11-18款探险者/13-17款翼虎/11-13款进口锐界/09-14款猛禽/07-18款蒙迪欧致胜/15-17国产锐界/15-18款金牛座/09-14款野马" id="EXPLORER_P_XC01" pid="FORD_P_XC02" value="10361" />
+
+
+    <brandType name="全兼容" id="INFINITI_P_XC01" pid="XC_6" value="-1"/>
+    <brandType name="英菲尼迪 FX35" id="INFINITI_P_XC02" pid="XC_6" value="-1"/>
+
+
+    <car name="英菲尼迪 全兼容" id="ALL_P_XC01" pid="INFINITI_P_XC01" value="10901" />
+
+    <car name="英菲尼迪 FX35" id="FX35_P_XC01" pid="INFINITI_P_XC02" value="10901" />
+
+</cartype>

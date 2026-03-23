@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content" >
+
+    <Button
+            android:id="@+id/doblo15_set_item_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="left|center_vertical"
+            android:background="@drawable/doblo15_list_selector"
+            android:paddingLeft="@dimen/x5"
+            android:text="@string/OFF"
+            android:textAllCaps="false"
+            android:textSize="@dimen/x25" />
+
+    <TextView
+        android:id="@+id/doblo15_set_item_text"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="@dimen/x500"
+        android:gravity="left|center_vertical"
+        android:text="@string/OFF"
+        android:textColor="#ffffffff"
+        android:textSize="@dimen/x25" />
+
+</FrameLayout>

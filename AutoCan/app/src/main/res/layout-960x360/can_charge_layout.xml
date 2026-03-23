@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+        <android.support.constraint.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/tv_charge_onOff"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/y10"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginRight="@dimen/x5"
+                android:layout_marginTop="@dimen/y35"
+                android:drawablePadding="10dp"
+                android:drawableRight="@drawable/toggle_button_off"
+                android:text="@string/reservation_charging"
+                android:textColor="@drawable/toyota_white_text"
+                android:visibility="visible"
+                android:textSize="@dimen/x25"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"/>
+
+            <TextView
+                android:id="@+id/tv_fully_charge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/y10"
+                android:layout_marginLeft="@dimen/x15"
+                android:layout_marginRight="@dimen/x5"
+                android:layout_marginTop="@dimen/y35"
+                android:drawablePadding="10dp"
+                android:drawableRight="@drawable/toggle_button_off"
+                android:text="@string/str_fully_charged"
+                android:textColor="@drawable/toyota_white_text"
+                android:visibility="visible"
+                android:textSize="@dimen/x25"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tv_charge_onOff"/>
+
+
+            <TextView
+                android:id="@+id/tv_workday_tip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/x20"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_marginStart="15dp"
+                android:textColor="@color/white"
+                android:text="@string/str_workday_time" />
+
+            <TextView
+                android:id="@+id/tv_workday_star_hour"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/x25"
+                android:textColor="@color/white"
+                android:layout_marginStart="@dimen/content_spacing_40dp"
+                app:layout_constraintStart_toEndOf="@id/tv_workday_tip"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:text="00"/>
+
+            <TextView
+                android:id="@+id/tv_workday_star_colon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/x25"
+                android:textColor="@color/white"
+                android:layout_marginStart="@dimen/content_spacing_20dp"
+                app:layout_constraintStart_toEndOf="@id/tv_workday_star_hour"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:text=":"/>
+
+            <TextView
+                android:id="@+id/tv_workday_star_minute"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/x25"
+                android:textColor="@color/white"
+                android:layout_marginStart="@dimen/content_spacing_20dp"
+                app:layout_constraintStart_toEndOf="@id/tv_workday_star_colon"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:text="00"/>
+
+            <TextView
+                android:id="@+id/tv_tilde"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/x25"
+                android:textColor="@color/white"
+                android:layout_marginStart="@dimen/content_spacing_40dp"
+                app:layout_constraintStart_toEndOf="@id/tv_workday_star_minute"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:text="~"/>
+
+            <TextView
+                android:id="@+id/tv_workday_end_hour"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/x25"
+                android:textColor="@color/white"
+                android:layout_marginStart="@dimen/content_spacing_40dp"
+                app:layout_constraintStart_toEndOf="@id/tv_tilde"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:text="00"/>
+
+            <TextView
+                android:id="@+id/tv_workday_star_colon_2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/x25"
+                android:textColor="@color/white"
+                android:layout_marginStart="@dimen/content_spacing_20dp"
+                app:layout_constraintStart_toEndOf="@id/tv_workday_end_hour"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:text=":"/>
+
+            <TextView
+                android:id="@+id/tv_workday_end_minute"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/x25"
+                android:textColor="@color/white"
+                android:layout_marginStart="@dimen/content_spacing_20dp"
+                app:layout_constraintStart_toEndOf="@id/tv_workday_star_colon_2"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:text="00"/>
+
+            <TextView
+                android:id="@+id/tv_weekday_tip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/x20"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginStart="80dp"
+                android:textColor="@color/white"
+                android:text="@string/str_weekend_time"/>
+
+            <TextView
+                android:id="@+id/tv_week_star_hour"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/x25"
+                android:textColor="@color/white"
+                android:layout_marginStart="@dimen/content_spacing_40dp"
+                app:layout_constraintStart_toEndOf="@id/tv_weekday_tip"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:text="00"/>
+
+            <TextView
+                android:id="@+id/tv_week_star_colon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/x25"
+                android:textColor="@color/white"
+                android:layout_marginStart="@dimen/content_spacing_20dp"
+                app:layout_constraintStart_toEndOf="@id/tv_week_star_hour"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:text=":"/>
+
+            <TextView
+                android:id="@+id/tv_week_star_minute"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/x25"
+                android:textColor="@color/white"
+                android:layout_marginStart="@dimen/content_spacing_20dp"
+                app:layout_constraintStart_toEndOf="@id/tv_week_star_colon"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:text="00"/>
+
+            <TextView
+                android:id="@+id/tv_tilde_2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/x25"
+                android:textColor="@color/white"
+                android:layout_marginStart="@dimen/content_spacing_40dp"
+                app:layout_constraintStart_toEndOf="@id/tv_week_star_minute"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:text="~"/>
+
+            <TextView
+                android:id="@+id/tv_week_end_hour"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/x25"
+                android:textColor="@color/white"
+                android:layout_marginStart="@dimen/content_spacing_40dp"
+                app:layout_constraintStart_toEndOf="@id/tv_tilde_2"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:text="00"/>
+
+            <TextView
+                android:id="@+id/tv_week_end_colon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/x25"
+                android:textColor="@color/white"
+                android:layout_marginStart="@dimen/content_spacing_20dp"
+                app:layout_constraintStart_toEndOf="@id/tv_week_end_hour"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:text=":"/>
+
+            <TextView
+                android:id="@+id/tv_week_end_minute"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/x25"
+                android:textColor="@color/white"
+                android:layout_marginStart="@dimen/content_spacing_20dp"
+                app:layout_constraintStart_toEndOf="@id/tv_week_end_colon"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:text="00"/>
+
+            <Button
+                android:id="@+id/btn_work_star_hour_add"
+                android:layout_width="@dimen/x50"
+                android:layout_height="@dimen/y34"
+                android:layout_alignParentTop="true"
+                android:background="@drawable/kmraddselector"
+                android:layout_marginBottom="@dimen/content_spacing_20dp"
+                app:layout_constraintBottom_toTopOf="@id/tv_workday_star_hour"
+                app:layout_constraintStart_toStartOf="@id/tv_workday_star_hour"
+                app:layout_constraintEnd_toEndOf="@id/tv_workday_star_hour"/>
+
+            <Button
+                android:id="@+id/btn_work_star_hour_sub"
+                android:layout_width="@dimen/x50"
+                android:layout_height="@dimen/y34"
+                android:layout_alignParentTop="true"
+                android:background="@drawable/kmrsubselector"
+                android:layout_marginTop="@dimen/content_spacing_20dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_workday_star_hour"
+                app:layout_constraintStart_toStartOf="@id/tv_workday_star_hour"
+                app:layout_constraintEnd_toEndOf="@id/tv_workday_star_hour"/>
+
+            <Button
+                android:id="@+id/btn_work_star_minute_add"
+                android:layout_width="@dimen/x50"
+                android:layout_height="@dimen/y34"
+                android:layout_alignParentTop="true"
+                android:background="@drawable/kmraddselector"
+                android:layout_marginBottom="@dimen/content_spacing_20dp"
+                app:layout_constraintBottom_toTopOf="@id/tv_workday_star_minute"
+                app:layout_constraintStart_toStartOf="@id/tv_workday_star_minute"
+                app:layout_constraintEnd_toEndOf="@id/tv_workday_star_minute"/>
+
+            <Button
+                android:id="@+id/btn_work_star_minute_sub"
+                android:layout_width="@dimen/x50"
+                android:layout_height="@dimen/y34"
+                android:layout_alignParentTop="true"
+                android:background="@drawable/kmrsubselector"
+                android:layout_marginTop="@dimen/content_spacing_20dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_workday_star_minute"
+                app:layout_constraintStart_toStartOf="@id/tv_workday_star_minute"
+                app:layout_constraintEnd_toEndOf="@id/tv_workday_star_minute"/>
+
+            <Button
+                android:id="@+id/btn_work_end_hour_add"
+                android:layout_width="@dimen/x50"
+                android:layout_height="@dimen/y34"
+                android:layout_alignParentTop="true"
+                android:background="@drawable/kmraddselector"
+                android:layout_marginBottom="@dimen/content_spacing_20dp"
+                app:layout_constraintBottom_toTopOf="@id/tv_workday_end_hour"
+                app:layout_constraintStart_toStartOf="@id/tv_workday_end_hour"
+                app:layout_constraintEnd_toEndOf="@id/tv_workday_end_hour"/>
+
+            <Button
+                android:id="@+id/btn_work_end_hour_sub"
+                android:layout_width="@dimen/x50"
+                android:layout_height="@dimen/y34"
+                android:layout_alignParentTop="true"
+                android:background="@drawable/kmrsubselector"
+                android:layout_marginTop="@dimen/content_spacing_20dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_workday_end_hour"
+                app:layout_constraintStart_toStartOf="@id/tv_workday_end_hour"
+                app:layout_constraintEnd_toEndOf="@id/tv_workday_end_hour"/>
+
+            <Button
+                android:id="@+id/btn_work_end_minute_add"
+                android:layout_width="@dimen/x50"
+                android:layout_height="@dimen/y34"
+                android:layout_alignParentTop="true"
+                android:background="@drawable/kmraddselector"
+                android:layout_marginBottom="@dimen/content_spacing_20dp"
+                app:layout_constraintBottom_toTopOf="@id/tv_workday_end_minute"
+                app:layout_constraintStart_toStartOf="@id/tv_workday_end_minute"
+                app:layout_constraintEnd_toEndOf="@id/tv_workday_end_minute"/>
+
+            <Button
+                android:id="@+id/btn_work_end_minute_sub"
+                android:layout_width="@dimen/x50"
+                android:layout_height="@dimen/y34"
+                android:layout_alignParentTop="true"
+                android:background="@drawable/kmrsubselector"
+                android:layout_marginTop="@dimen/content_spacing_20dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_workday_end_minute"
+                app:layout_constraintStart_toStartOf="@id/tv_workday_end_minute"
+                app:layout_constraintEnd_toEndOf="@id/tv_workday_end_minute"/>
+
+            <Button
+                android:id="@+id/btn_week_start_hour_add"
+                android:layout_width="@dimen/x50"
+                android:layout_height="@dimen/y34"
+                android:layout_alignParentTop="true"
+                android:background="@drawable/kmraddselector"
+                android:layout_marginBottom="@dimen/content_spacing_20dp"
+                app:layout_constraintBottom_toTopOf="@id/tv_week_star_hour"
+                app:layout_constraintStart_toStartOf="@id/tv_week_star_hour"
+                app:layout_constraintEnd_toEndOf="@id/tv_week_star_hour"/>
+
+            <Button
+                android:id="@+id/btn_week_start_hour_sub"
+                android:layout_width="@dimen/x50"
+                android:layout_height="@dimen/y34"
+                android:layout_alignParentTop="true"
+                android:background="@drawable/kmrsubselector"
+                android:layout_marginTop="@dimen/content_spacing_20dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_week_star_hour"
+                app:layout_constraintStart_toStartOf="@id/tv_week_star_hour"
+                app:layout_constraintEnd_toEndOf="@id/tv_week_star_hour"/>
+
+            <Button
+                android:id="@+id/btn_week_start_minute_add"
+                android:layout_width="@dimen/x50"
+                android:layout_height="@dimen/y34"
+                android:layout_alignParentTop="true"
+                android:background="@drawable/kmraddselector"
+                android:layout_marginBottom="@dimen/content_spacing_20dp"
+                app:layout_constraintBottom_toTopOf="@id/tv_week_star_minute"
+                app:layout_constraintStart_toStartOf="@id/tv_week_star_minute"
+                app:layout_constraintEnd_toEndOf="@id/tv_week_star_minute"/>
+
+
+            <Button
+                android:id="@+id/btn_week_start_minute_sub"
+                android:layout_width="@dimen/x50"
+                android:layout_height="@dimen/y34"
+                android:layout_alignParentTop="true"
+                android:background="@drawable/kmrsubselector"
+                android:layout_marginTop="@dimen/content_spacing_20dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_week_star_minute"
+                app:layout_constraintStart_toStartOf="@id/tv_week_star_minute"
+                app:layout_constraintEnd_toEndOf="@id/tv_week_star_minute"/>
+
+            <Button
+                android:id="@+id/btn_week_end_hour_add"
+                android:layout_width="@dimen/x50"
+                android:layout_height="@dimen/y34"
+                android:layout_alignParentTop="true"
+                android:background="@drawable/kmraddselector"
+                android:layout_marginBottom="@dimen/content_spacing_20dp"
+                app:layout_constraintBottom_toTopOf="@id/tv_week_end_hour"
+                app:layout_constraintStart_toStartOf="@id/tv_week_end_hour"
+                app:layout_constraintEnd_toEndOf="@id/tv_week_end_hour"/>
+
+
+            <Button
+                android:id="@+id/btn_week_end_hour_sub"
+                android:layout_width="@dimen/x50"
+                android:layout_height="@dimen/y34"
+                android:layout_alignParentTop="true"
+                android:background="@drawable/kmrsubselector"
+                android:layout_marginTop="@dimen/content_spacing_20dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_week_end_hour"
+                app:layout_constraintStart_toStartOf="@id/tv_week_end_hour"
+                app:layout_constraintEnd_toEndOf="@id/tv_week_end_hour"/>
+
+            <Button
+                android:id="@+id/btn_week_end_minute_add"
+                android:layout_width="@dimen/x50"
+                android:layout_height="@dimen/y34"
+                android:layout_alignParentTop="true"
+                android:background="@drawable/kmraddselector"
+                android:layout_marginBottom="@dimen/content_spacing_20dp"
+                app:layout_constraintBottom_toTopOf="@id/tv_week_end_minute"
+                app:layout_constraintStart_toStartOf="@id/tv_week_end_minute"
+                app:layout_constraintEnd_toEndOf="@id/tv_week_end_minute"/>
+
+
+            <Button
+                android:id="@+id/btn_week_end_minute_sub"
+                android:layout_width="@dimen/x50"
+                android:layout_height="@dimen/y34"
+                android:layout_alignParentTop="true"
+                android:background="@drawable/kmrsubselector"
+                android:layout_marginTop="@dimen/content_spacing_20dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_week_end_minute"
+                app:layout_constraintStart_toStartOf="@id/tv_week_end_minute"
+                app:layout_constraintEnd_toEndOf="@id/tv_week_end_minute"/>
+
+        </android.support.constraint.ConstraintLayout>
+</FrameLayout>

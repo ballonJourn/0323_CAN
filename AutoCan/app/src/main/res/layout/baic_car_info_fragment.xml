@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" >
+
+    <TextView 
+        android:id="@+id/LeftLight"
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:textSize="@dimen/x20"
+        android:layout_margin="@dimen/x20"/>
+    <TextView 
+        android:id="@+id/RightLight"
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_below="@id/LeftLight"
+        android:textSize="@dimen/x20"
+        android:layout_margin="@dimen/x20"/>
+    <TextView 
+        android:id="@+id/FlashLight"
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_below="@id/RightLight"
+        android:textSize="@dimen/x20"
+        android:layout_margin="@dimen/x20"/>
+
+</RelativeLayout>

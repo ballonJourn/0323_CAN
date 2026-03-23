@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+    
+    <LinearLayout
+        android:id="@+id/ll_volume"
+        android:layout_width = "match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:layout_marginLeft="40dp"
+        android:orientation="horizontal">
+
+        <TextView
+	        android:layout_width="160dp"
+	        android:layout_height="wrap_content"
+	        android:text="@string/od_car_volume"
+	        android:textSize="28sp"/>
+        <TextView
+            android:id="@+id/tv_volume"
+	        android:layout_width="140dp"
+	        android:layout_height="wrap_content"
+	        android:textSize="24sp"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width = "match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="60dp"
+        android:layout_marginLeft="40dp"
+        android:orientation="horizontal">
+
+        <TextView
+	        android:layout_width="160dp"
+	        android:layout_height="wrap_content"
+	        android:text="@string/od_car_time"
+	        android:textSize="28sp"/>
+        <TextView
+            android:id="@+id/tv_time"
+	        android:layout_width="140dp"
+	        android:layout_height="wrap_content"
+	        android:textSize="24sp"/>
+    </LinearLayout>
+    
+    <LinearLayout 
+        android:layout_width = "match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="80dp"
+        android:layout_marginLeft="40dp"
+        android:orientation="horizontal">
+        <TextView
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:text="@string/od_car_sound_setting"
+	        android:textSize="28sp"/>
+        <Button
+            android:id="@+id/btn_dvd"
+	        android:layout_width="120dp"
+	        android:layout_height="60dp"
+	        android:layout_marginLeft="30dp"
+	        android:text="@string/od_car_DVD"
+	        android:textSize="24sp"
+	        android:textColor="@color/white"
+	        android:background="@drawable/kmrsmall_n"/>
+        
+        <Button
+            android:id="@+id/btn_aux"
+	        android:layout_width="120dp"
+	        android:layout_height="60dp"
+	        android:layout_marginLeft="30dp"
+	        android:text="@string/od_car_AUX"
+	        android:textSize="24sp"
+	        android:textColor="@color/white"
+	        android:background="@drawable/kmrsmall_n"/>
+    </LinearLayout>
+    
+</LinearLayout>

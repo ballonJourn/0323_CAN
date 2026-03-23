@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/PeugeotSpeedPage"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+
+    <LinearLayout
+        android:id="@+id/linearLayoutM0"
+        android:layout_width="400dp"
+        android:layout_height="wrap_content" >
+
+        <CheckBox
+            android:id="@+id/allCheckbox"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginLeft="30dp"
+            android:layout_marginTop="30dp"
+            android:button="@drawable/checkbox" />
+
+        <TextView
+            android:id="@+id/textM0"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="38dp"
+            android:text="@string/Peugeot_SpeedM0"
+            android:textSize="32sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="500dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:id="@+id/linearLayoutM1"
+        android:layout_below="@+id/linearLayoutM0" >
+
+        <CheckBox
+            android:id="@+id/M1Checkbox"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginLeft="30dp"
+            android:layout_marginTop="30dp"
+            android:button="@drawable/checkbox" />
+
+        <TextView
+            android:id="@+id/textM1"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="38dp"
+            android:text="@string/Peugeot_SpeedM1"
+            android:textSize="32sp" />
+
+        <Button
+            android:id="@+id/btnMinus1"
+            android:layout_width="104dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="38dp"
+            android:background="@drawable/minus" />
+
+        <Button
+            android:id="@+id/btnShowM1"
+            android:layout_width="150dp"
+            android:layout_height="70dp"
+            android:layout_marginTop="38dp"
+            android:textSize="40dp"
+            android:background="@drawable/speed_text" />
+
+        <Button
+            android:id="@+id/btnPlus1"
+            android:layout_width="104dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="38dp"
+            android:background="@drawable/plus" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/linearLayoutM2"
+        android:layout_width="500dp"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/linearLayoutM1"
+        android:layout_toRightOf="@+id/linearLayoutM1" >
+
+        <CheckBox
+            android:id="@+id/M2Checkbox"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginLeft="30dp"
+            android:layout_marginTop="30dp"
+            android:button="@drawable/checkbox" />
+
+        <TextView
+            android:id="@+id/textM2"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="38dp"
+            android:text="@string/Peugeot_SpeedM2"
+            android:textSize="32sp" />
+
+        <Button
+            android:id="@+id/btnMinus2"
+            android:layout_width="104dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="38dp"
+            android:background="@drawable/minus" />
+
+        <Button
+            android:id="@+id/btnShowM2"
+            android:layout_width="150dp"
+            android:layout_height="70dp"
+            android:textSize="40dp"
+            android:layout_marginTop="38dp"
+            android:background="@drawable/speed_text" />
+
+        <Button
+            android:id="@+id/btnPlus2"
+            android:layout_width="104dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="38dp"
+            android:background="@drawable/plus" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/linearLayoutM3"
+        android:layout_width="500dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_centerVertical="true" >
+
+        <CheckBox
+            android:id="@+id/M3Checkbox"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginLeft="30dp"
+            android:layout_marginTop="30dp"
+            android:button="@drawable/checkbox" />
+
+        <TextView
+            android:id="@+id/textM3"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="38dp"
+            android:text="@string/Peugeot_SpeedM3"
+            android:textSize="32sp" />
+
+        <Button
+            android:id="@+id/btnMinus3"
+            android:layout_width="104dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="38dp"
+            android:background="@drawable/minus" />
+
+        <Button
+            android:id="@+id/btnShowM3"
+            android:layout_width="150dp"
+            android:layout_height="70dp"
+            android:layout_marginTop="38dp"
+            android:textSize="40dp"
+            android:background="@drawable/speed_text" />
+
+        <Button
+            android:id="@+id/btnPlus3"
+            android:layout_width="104dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="38dp"
+            android:background="@drawable/plus" />
+    </LinearLayout>
+    
+    <LinearLayout
+        android:id="@+id/linearLayoutM4"
+        android:layout_width="500dp"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/linearLayoutM3"
+        android:layout_toRightOf="@+id/linearLayoutM3" >
+
+        <CheckBox
+            android:id="@+id/M4Checkbox"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginLeft="30dp"
+            android:layout_marginTop="30dp"
+            android:button="@drawable/checkbox" />
+
+        <TextView
+            android:id="@+id/textM4"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="38dp"
+            android:text="@string/Peugeot_SpeedM4"
+            android:textSize="32sp" />
+
+        <Button
+            android:id="@+id/btnMinus4"
+            android:layout_width="104dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="38dp"
+            android:background="@drawable/minus" />
+
+        <Button
+            android:id="@+id/btnShowM4"
+            android:layout_width="150dp"
+            android:layout_height="70dp"
+            android:layout_marginTop="38dp"
+            android:textSize="40dp"
+            android:background="@drawable/speed_text" />
+
+        <Button
+            android:id="@+id/btnPlus4"
+            android:layout_width="104dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="38dp"
+            android:background="@drawable/plus" />
+    </LinearLayout>
+    
+    <LinearLayout
+        android:id="@+id/linearLayoutM6"
+        android:layout_width="500dp"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/linearLayoutM5"
+        android:layout_toRightOf="@+id/linearLayoutM5" >
+
+        <Button
+            android:id="@+id/BtnReset"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:layout_marginLeft="10dp"
+            android:background="@drawable/canoilbtnselector"
+            android:text="@string/Reset"
+            android:textColor="@color/main_menu_txt_color"
+            android:textSize="32sp" />
+
+        <Button
+            android:id="@+id/BtnOK"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:layout_marginLeft="10dp"
+            android:background="@drawable/canoilbtnselector"
+            android:text="@string/OK"
+            android:textColor="@color/main_menu_txt_color"
+            android:textSize="32sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/linearLayoutM5"
+        android:layout_width="500dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/linearLayoutM3"
+        android:layout_marginTop="23dp"
+        android:layout_toLeftOf="@+id/linearLayoutM4" >
+
+        <CheckBox
+            android:id="@+id/M5Checkbox"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginLeft="30dp"
+            android:layout_marginTop="30dp"
+            android:button="@drawable/checkbox" />
+
+        <TextView
+            android:id="@+id/textM5"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="38dp"
+            android:text="@string/Peugeot_SpeedM5"
+            android:textSize="32sp" />
+
+        <Button
+            android:id="@+id/btnMinus5"
+            android:layout_width="104dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="38dp"
+            android:background="@drawable/minus" />
+
+        <Button
+            android:id="@+id/btnShowM5"
+            android:layout_width="150dp"
+            android:layout_height="70dp"
+            android:layout_marginTop="38dp"
+            android:textSize="40dp"
+            android:background="@drawable/speed_text" />
+
+        <Button
+            android:id="@+id/btnPlus5"
+            android:layout_width="104dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="38dp"
+            android:background="@drawable/plus" />
+    </LinearLayout>
+    
+</RelativeLayout>

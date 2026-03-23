@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/tv_self_test"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:text="@string/str_air_self_check"
+        android:textColor="@color/white"
+        android:textSize="30dp"
+        android:visibility="visible" />
+
+
+    <ScrollView
+        android:id="@+id/sv_btn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:visibility="gone">
+
+        <GridLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:columnCount="5"
+            android:padding="@dimen/x5">
+
+            <Button
+                android:id="@+id/button1"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22" />
+
+            <Button
+                android:id="@+id/button2"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22" />
+
+            <Button
+                android:id="@+id/button3"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22" />
+
+            <Button
+                android:id="@+id/button4"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22" />
+
+            <Button
+                android:id="@+id/button5"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22" />
+
+            <Button
+                android:id="@+id/button6"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22" />
+
+            <Button
+                android:id="@+id/button7"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22" />
+
+            <Button
+                android:id="@+id/button8"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22" />
+
+            <Button
+                android:id="@+id/button9"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22" />
+
+            <Button
+                android:id="@+id/button10"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/button11"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/button12"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/button13"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/button14"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/button15"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/button16"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/button17"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/button18"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/button19"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/button20"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/button21"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/button22"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/button23"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/button24"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/button25"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/button26"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/button27"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/button28"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/button29"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/button30"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/button31"
+                android:layout_width="@dimen/x180"
+                android:layout_height="@dimen/y80"
+                android:layout_marginLeft="@dimen/x10"
+                android:layout_marginTop="@dimen/y20"
+                android:layout_marginRight="@dimen/x10"
+                android:background="@drawable/kmrsettingselector"
+                android:textColor="@color/white"
+                android:textSize="@dimen/x22"
+                android:visibility="gone" />
+        </GridLayout>
+    </ScrollView>
+</RelativeLayout>

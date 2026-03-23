@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/x702"
+    android:layout_height="@dimen/y416"
+    android:background="@drawable/radar_pop"
+    >
+	<com.hcn.autocan.View.RadarView
+	         android:id="@+id/radarview1"
+			 android:layout_marginTop="@dimen/y10"
+	         android:layout_width="@dimen/x600"
+	         android:layout_height="@dimen/y350" />
+	<TextView
+		android:id="@+id/radar_text"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="bottom"
+		android:textColor="@color/white"
+		android:text="----"
+		android:visibility="gone"/>
+
+
+	<ImageButton
+	    android:id="@+id/closeradar"
+	    android:layout_width="@dimen/x80"
+	    android:layout_height="@dimen/y80"
+	    android:layout_gravity="right"
+	    android:background="@android:color/transparent"
+	    android:src="@drawable/doorclose" />
+
+</FrameLayout>
+

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/x702"
+    android:layout_height="@dimen/y416"
+    android:background="@drawable/radar_pop" >
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <TextView
+                 android:layout_marginLeft="@dimen/x10"
+                 android:id="@+id/byd_title"
+                 android:layout_width="@dimen/x400"
+                 android:layout_height="@dimen/y80"
+                 android:layout_alignParentLeft="true"
+                 android:layout_alignParentTop="true"
+                 android:background="@android:color/transparent"
+                 android:text="@string/byd_popwindow_title"
+                 android:textSize="@dimen/x45"
+                 android:drawableLeft="@drawable/warnicon"
+                 android:drawablePadding="@dimen/x15"
+                 android:gravity="center_vertical"/>
+            <ImageButton
+                 android:id="@+id/closedoor"
+                 android:layout_width="@dimen/x80"
+                 android:layout_height="@dimen/y80"
+                 android:layout_alignParentRight="true"
+                 android:layout_alignParentTop="true"
+                 android:layout_centerVertical="true"
+                 android:background="@android:color/transparent"
+                 android:contentDescription="@string/app_name"
+                 android:src="@drawable/doorclose" />
+            <ScrollView 
+			    android:layout_width="match_parent"
+			    android:layout_height="@dimen/y320"
+			    android:layout_below="@id/closedoor">
+			    <TextView 
+			        android:layout_width="@dimen/x580"
+			        android:layout_height="@dimen/y400"
+			        android:id="@+id/byd_message"
+			        android:text="@string/byd_popwindow_content"
+			        android:textSize="@dimen/x45"
+			        android:layout_gravity="center"
+			        android:gravity="left|center_vertical"
+					android:textColor="@color/white"/>
+            </ScrollView>
+        </RelativeLayout>
+</FrameLayout>
+
+

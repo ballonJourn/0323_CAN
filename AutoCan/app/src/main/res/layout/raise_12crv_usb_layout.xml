@@ -1,0 +1,204 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="fill_parent"
+	android:layout_height="fill_parent" >
+
+	<LinearLayout
+		android:id="@+id/linearLayout1"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_marginStart="@dimen/x40"
+		android:layout_marginTop="@dimen/y10"
+		android:orientation="horizontal" >
+
+		<LinearLayout
+			android:layout_width="0dp"
+			android:layout_height="wrap_content"
+			android:layout_weight="1.2"
+			android:orientation="horizontal" >
+
+			<TextView
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="@string/raise_usb_state"
+				android:textColor="#ffffffff"
+				android:textSize="@dimen/x20" />
+
+			<TextView
+				android:id="@+id/raise_12crv_usb_state_txt"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="@string/bnr_mazda_null"
+				android:textColor="#ffffffff"
+				android:textSize="@dimen/x20" />
+		</LinearLayout>
+
+		<LinearLayout
+			android:layout_width="0dp"
+			android:layout_height="wrap_content"
+			android:layout_weight="1"
+			android:orientation="horizontal" >
+
+			<TextView
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="@string/raise_media_info"
+				android:textColor="#ffffffff"
+				android:textSize="@dimen/x20" />
+
+			<TextView
+				android:id="@+id/raise_12crv_media_info_txt"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="@string/bnr_mazda_null"
+				android:textColor="#ffffffff"
+				android:textSize="@dimen/x20" />
+		</LinearLayout>
+
+		<LinearLayout
+			android:layout_width="0dp"
+			android:layout_height="wrap_content"
+			android:layout_weight="1"
+			android:orientation="horizontal" >
+
+			<TextView
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="@string/raise_folder"
+				android:textColor="#ffffffff"
+				android:textSize="@dimen/x20" />
+
+			<TextView
+				android:id="@+id/raise_12crv_folder_txt"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="@string/bnr_mazda_null"
+				android:textColor="#ffffffff"
+				android:textSize="@dimen/x20" />
+		</LinearLayout>
+	</LinearLayout>
+
+	<LinearLayout
+		android:id="@+id/linearLayout2"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_below="@+id/linearLayout1"
+		android:layout_marginStart="@dimen/x40"
+		android:layout_marginTop="@dimen/y25"
+		android:orientation="horizontal" >
+
+		<LinearLayout
+			android:layout_width="0dp"
+			android:layout_height="wrap_content"
+			android:layout_weight="1.2"
+			android:orientation="horizontal" >
+
+			<TextView
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="@string/xbs_playtime"
+				android:textColor="#ffffffff"
+				android:textSize="@dimen/x20" />
+
+			<TextView
+				android:id="@+id/raise_12crv_playtime_txt"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="@string/bnr_mazda_null"
+				android:textColor="#ffffffff"
+				android:textSize="@dimen/x20" />
+		</LinearLayout>
+
+		<LinearLayout
+			android:layout_width="0dp"
+			android:layout_height="wrap_content"
+			android:layout_weight="1"
+			android:orientation="horizontal" >
+
+			<TextView
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="@string/bnr_mazda_current_total_song"
+				android:textColor="#ffffffff"
+				android:textSize="@dimen/x20" />
+
+			<TextView
+				android:id="@+id/raise_12crv_current_total_song_txt"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="@string/bnr_mazda_null"
+				android:textColor="#ffffffff"
+				android:textSize="@dimen/x20" />
+		</LinearLayout>
+
+		<LinearLayout
+			android:layout_width="0dp"
+			android:layout_height="wrap_content"
+			android:layout_weight="1"
+			android:orientation="horizontal" >
+
+			<TextView
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="@string/raise_media_progress"
+				android:textColor="#ffffffff"
+				android:textSize="@dimen/x20" />
+
+			<TextView
+				android:id="@+id/raise_12crv_media_progress_txt"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="@string/bnr_mazda_null"
+				android:textColor="#ffffffff"
+				android:textSize="@dimen/x20" />
+		</LinearLayout>
+	</LinearLayout>
+
+	<LinearLayout
+		android:id="@+id/lin1"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_alignParentBottom="true">
+
+		<Button
+			android:id="@+id/raise_12crv_UsbPlayBtn"
+			android:layout_width="@dimen/x204"
+			android:layout_height="@dimen/y83"
+			android:layout_weight="1"
+			android:background="@drawable/usb_play" />
+
+		<Button
+			android:id="@+id/raise_12crv_UsbPauseBtn"
+			android:layout_width="@dimen/x204"
+			android:layout_height="@dimen/y83"
+			android:layout_weight="1"
+			android:background="@drawable/usb_pause" />
+
+		<Button
+			android:id="@+id/raise_12crv_UsbFRBtn"
+			android:layout_width="@dimen/x204"
+			android:layout_height="@dimen/y83"
+			android:layout_weight="1"
+			android:background="@drawable/usb_frbtn" />
+
+		<Button
+			android:id="@+id/raise_12crv_UsbFFBtn"
+			android:layout_width="@dimen/x204"
+			android:layout_height="@dimen/y83"
+			android:layout_weight="1"
+			android:background="@drawable/usb_ffbtn" />
+
+		<Button
+			android:id="@+id/raise_12crv_UsbFileUpBtn"
+			android:layout_width="@dimen/x204"
+			android:layout_height="@dimen/y83"
+			android:layout_weight="1"
+			android:background="@drawable/usb_fileup" />
+
+		<Button
+			android:id="@+id/raise_12crv_UsbFileDownBtn"
+			android:layout_width="@dimen/x204"
+			android:layout_height="@dimen/y83"
+			android:layout_weight="1"
+			android:background="@drawable/usb_filedown" />
+	</LinearLayout>
+</RelativeLayout>

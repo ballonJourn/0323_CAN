@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/PeugeotOilPage"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent"
+    android:layout_marginBottom="0dp"
+    android:layout_marginLeft="0dp"
+    android:layout_marginRight="0dp"
+    android:layout_marginTop="0dp">
+
+    <RelativeLayout
+        android:id="@+id/PeugeotOilLine"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:background="@drawable/peugeot_oil_line" >
+
+        <TextView
+            android:id="@+id/CarPage2"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:layout_alignLeft="@+id/CarPage1"
+            android:layout_centerVertical="true"
+            android:text="@string/Peugeot_Page2"
+            android:textSize="35sp" />
+
+        <TextView
+            android:id="@+id/SurplusOilDis_Data"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBaseline="@+id/SurplusOilDis"
+            android:layout_alignBottom="@+id/SurplusOilDis"
+            android:layout_alignLeft="@+id/HundredOil1_Data"
+            android:text="@string/zero"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/SurplusOilDis_Uint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBaseline="@+id/SurplusOilDis_Data"
+            android:layout_alignBottom="@+id/SurplusOilDis_Data"
+            android:layout_alignLeft="@+id/HundredOil1_Unit"
+            android:text="@string/km"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/HundredOil2_Data"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_above="@+id/CarPage2"
+            android:layout_alignLeft="@+id/SurplusOilDis_Data"
+            android:text="@string/zerotozero"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/HundredOil2_Uint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBaseline="@+id/HundredOil2_Data"
+            android:layout_alignBottom="@+id/HundredOil2_Data"
+            android:layout_alignLeft="@+id/SurplusOilDis_Uint"
+            android:text="@string/hundredMile"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/CarSpeed1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignLeft="@+id/HundredOil2"
+            android:layout_centerVertical="true"
+            android:text="@string/Peugeot_Speed"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/CarSpeed1_Data"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBaseline="@+id/CarSpeed1"
+            android:layout_alignBottom="@+id/CarSpeed1"
+            android:layout_alignLeft="@+id/HundredOil2_Data"
+            android:text="@string/zero"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/CarSpeed1_Uint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBaseline="@+id/CarSpeed1_Data"
+            android:layout_alignBottom="@+id/CarSpeed1_Data"
+            android:layout_alignLeft="@+id/HundredOil2_Uint"
+            android:text="@string/mileHour"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/DestDistanc2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignLeft="@+id/CarSpeed1"
+            android:layout_below="@+id/CarPage2"
+            android:text="@string/Peugeot_Mile"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/DestDistanc2_Data"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBaseline="@+id/DestDistanc2"
+            android:layout_alignBottom="@+id/DestDistanc2"
+            android:layout_alignLeft="@+id/CarSpeed1_Data"
+            android:text="@string/zero"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/DestDistanc2_Uint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBaseline="@+id/DestDistanc2_Data"
+            android:layout_alignBottom="@+id/DestDistanc2_Data"
+            android:layout_alignLeft="@+id/CarSpeed1_Uint"
+            android:text="@string/km"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/HundredOil3_Data"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBaseline="@+id/HundredOil3"
+            android:layout_alignBottom="@+id/HundredOil3"
+            android:layout_alignLeft="@+id/DestDistanc2_Data"
+            android:text="@string/zerotozero"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/HundredOil3_Uint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBaseline="@+id/HundredOil3_Data"
+            android:layout_alignBottom="@+id/HundredOil3_Data"
+            android:layout_alignLeft="@+id/DestDistanc2_Uint"
+            android:text="@string/hundredMile"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/HundredOil1_Data"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_above="@+id/CarPage1"
+            android:layout_marginLeft="48dp"
+            android:layout_toRightOf="@+id/SurplusOilDis"
+            android:text="@string/zerotozero"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/HundredOil2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_above="@+id/CarPage2"
+            android:layout_alignLeft="@+id/SurplusOilDis"
+            android:text="@string/Peugeot_HundredOil"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/HundredOil1_Unit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBaseline="@+id/HundredOil1_Data"
+            android:layout_alignBottom="@+id/HundredOil1_Data"
+            android:layout_toLeftOf="@+id/BtnClear1"
+            android:text="@string/hundredMile"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/DestDistanc3_Uint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBottom="@+id/DestDistanc3"
+            android:layout_alignLeft="@+id/CarSpeed2_Uint"
+            android:text="@string/km"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/DestDistanc3_Data"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBottom="@+id/DestDistanc3"
+            android:layout_alignLeft="@+id/CarSpeed2_Data"
+            android:text="@string/zero"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/DestDistanc3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/CarSpeed2"
+            android:layout_alignLeft="@+id/CarSpeed2"
+            android:layout_marginTop="10dp"
+            android:text="@string/Peugeot_Mile"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/CarPage1"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:layout_alignParentLeft="true"
+            android:layout_below="@+id/HundredOil1"
+            android:layout_marginLeft="31dp"
+            android:text="@string/Peugeot_Page1"
+            android:textSize="35sp" />
+
+        <Button
+            android:id="@+id/BtnClear1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_alignBottom="@id/DestDistanc2"
+            android:layout_marginRight="10dp"
+            android:background="@drawable/canoilbtnselector"
+            android:text="@string/Peugeot_Clear"
+            android:textColor="@color/main_menu_txt_color"
+            android:textSize="28sp" />
+
+        <Button
+            android:id="@+id/BtnClear2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignLeft="@+id/BtnClear1"
+            android:layout_alignBottom="@id/DestDistanc3"
+            android:background="@drawable/canoilbtnselector"
+            android:textColor="@color/main_menu_txt_color"
+            android:text="@string/Peugeot_Clear"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/HundredOil3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignLeft="@+id/DestDistanc2"
+            android:layout_below="@+id/DestDistanc2"
+            android:layout_marginTop="40dp"
+            android:text="@string/Peugeot_HundredOil"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/CarPage3"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/HundredOil3"
+            android:layout_toLeftOf="@+id/HundredOil1"
+            android:text="@string/Peugeot_Page3"
+            android:textSize="35sp" />
+
+        <TextView
+            android:id="@+id/HundredOil1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_marginLeft="68dp"
+            android:layout_toRightOf="@+id/CarPage1"
+            android:paddingTop="10dp"
+            android:text="@string/Peugeot_HundredOil"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/SurplusOilDis"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBottom="@+id/CarPage1"
+            android:layout_alignLeft="@+id/HundredOil1"
+            android:text="@string/Peugeot_OilMiel"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/CarSpeed2_Uint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBottom="@+id/CarSpeed2"
+            android:layout_alignLeft="@+id/HundredOil3_Uint"
+            android:text="@string/mileHour"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/CarSpeed2_Data"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBottom="@+id/CarSpeed2"
+            android:layout_alignLeft="@+id/HundredOil3_Data"
+            android:text="@string/zero"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/CarSpeed2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+			android:layout_alignBottom="@id/CarPage3"
+            android:layout_alignLeft="@+id/HundredOil3"
+            android:text="@string/Peugeot_Speed"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/StarStopFun"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignLeft="@+id/SurplusOilDis"
+            android:layout_below="@+id/CarPage1"
+            android:layout_marginTop="10dp"
+            android:text="@string/Peugeot_StarStopFun"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/StarStopFunTimes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBaseline="@+id/StarStopFun"
+            android:layout_alignBottom="@+id/StarStopFun"
+            android:layout_alignLeft="@+id/HundredOil2_Uint"
+            android:textSize="28sp" />
+
+    </RelativeLayout>
+
+</RelativeLayout>

@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/kmrhistoryoilpage"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" >
+
+     
+    <FrameLayout 
+    android:id="@+id/historyoilroot"
+    android:layout_width="@dimen/x901"
+    android:layout_height="@dimen/y297"
+    android:layout_marginTop="@dimen/y80"
+    android:layout_marginLeft="@dimen/x50"
+    android:background="@drawable/backoil">
+       
+    </FrameLayout>
+    
+    
+     <com.hcn.autocan.View.VerticalProgress 
+    android:id="@+id/oilprogressex1"
+    android:layout_width="@dimen/x140"
+    android:layout_height="@dimen/y286"
+    android:layout_marginLeft="@dimen/x50"
+    android:layout_marginTop="@dimen/y82"
+    android:max="30"
+    android:progress="0"
+    style="?android:attr/progressBarStyleHorizontal" 
+    android:progressDrawable="@drawable/oilprogressex"/>
+    
+      
+    <com.hcn.autocan.View.VerticalProgress 
+    android:id="@+id/oilprogressex2"
+        android:layout_width="@dimen/x140"
+        android:layout_height="@dimen/y286"
+    android:layout_marginLeft="@dimen/x200"
+    android:layout_marginTop="@dimen/y82"
+    android:max="30"
+    android:progress="0"
+    style="?android:attr/progressBarStyleHorizontal" 
+    android:progressDrawable="@drawable/oilprogressex"/>
+    
+      
+    <com.hcn.autocan.View.VerticalProgress 
+    android:id="@+id/oilprogressex3"
+        android:layout_width="@dimen/x140"
+        android:layout_height="@dimen/y286"
+    android:layout_marginLeft="@dimen/x350"
+    android:layout_marginTop="@dimen/y82"
+    android:max="30"
+    android:progress="0"
+    style="?android:attr/progressBarStyleHorizontal" 
+    android:progressDrawable="@drawable/oilprogressex"/>
+    
+      
+    <com.hcn.autocan.View.VerticalProgress 
+    android:id="@+id/oilprogressex4"
+        android:layout_width="@dimen/x140"
+        android:layout_height="@dimen/y286"
+    android:layout_marginLeft="@dimen/x500"
+    android:layout_marginTop="@dimen/y82"
+    android:max="30"
+    android:progress="0"
+    style="?android:attr/progressBarStyleHorizontal" 
+    android:progressDrawable="@drawable/oilprogressex"/>
+    
+      
+    <com.hcn.autocan.View.VerticalProgress 
+    android:id="@+id/oilprogressex5"
+        android:layout_width="@dimen/x140"
+        android:layout_height="@dimen/y286"
+    android:layout_marginLeft="@dimen/x650"
+    android:layout_marginTop="@dimen/y82"
+    android:max="30"
+    android:progress="0"
+    style="?android:attr/progressBarStyleHorizontal" 
+    android:progressDrawable="@drawable/oilprogressex"/>
+    
+      
+    <com.hcn.autocan.View.VerticalProgress 
+    android:id="@+id/oilprogressex6"
+        android:layout_width="@dimen/x140"
+        android:layout_height="@dimen/y286"
+    android:layout_marginLeft="@dimen/x800"
+    android:layout_marginTop="@dimen/y82"
+    android:max="30"
+    android:progress="0"
+    style="?android:attr/progressBarStyleHorizontal" 
+    android:progressDrawable="@drawable/oilprogressex"/>
+    
+    <TextView
+        android:id="@+id/agonumthree"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@+id/historyoilroot"
+        android:layout_marginTop="@dimen/y70"
+        android:text="@string/thirty"
+        android:textSize="@dimen/y20"
+        android:textColor="@color/main_menu_txt_color" />
+
+      <TextView
+        android:id="@+id/agonumtwo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@+id/historyoilroot"
+        android:layout_marginTop="@dimen/y165"
+        android:text="@string/twenty"
+        android:textSize="@dimen/y20"
+        android:textColor="@color/main_menu_txt_color" />
+
+       <TextView
+        android:id="@+id/agonumone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@+id/historyoilroot"
+        android:layout_marginTop="@dimen/y260"
+        android:text="@string/ten"
+        android:textSize="@dimen/y20"
+        android:textColor="@color/main_menu_txt_color" />
+
+        <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@+id/historyoilroot"
+        android:layout_marginTop="@dimen/y355"
+        android:text="@string/zero"
+        android:textSize="@dimen/y20"
+        android:textColor="@color/main_menu_txt_color" />
+
+       <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/historyoilroot"
+         android:layout_marginLeft="@dimen/x850"
+        android:layout_marginTop="@dimen/y10"
+        android:textSize="@dimen/y20"
+        android:text="@string/current"
+        android:textColor="@color/main_menu_txt_color" />
+
+
+
+      <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/historyoilroot"
+        android:layout_marginLeft="@dimen/x700"
+        android:layout_marginTop="@dimen/y10"
+        android:textSize="@dimen/y20"
+        android:text="@string/xingcheng5"
+        android:textColor="@color/main_menu_txt_color" />
+
+     <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/historyoilroot"
+        android:layout_marginLeft="@dimen/x550"
+        android:layout_marginTop="@dimen/y10"
+        android:textSize="@dimen/y20"
+        android:text="@string/xingcheng4"
+        android:textColor="@color/main_menu_txt_color" />
+
+        <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/historyoilroot"
+        android:layout_marginLeft="@dimen/x400"
+        android:layout_marginTop="@dimen/y10"
+        android:textSize="@dimen/y20"
+        android:text="@string/xingcheng3"
+        android:textColor="@color/main_menu_txt_color" />
+
+        <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/historyoilroot"
+        android:layout_marginLeft="@dimen/x250"
+        android:layout_marginTop="@dimen/y10"
+        android:textSize="@dimen/y20"
+        android:text="@string/xingcheng2"
+        android:textColor="@color/main_menu_txt_color" />
+
+        <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/historyoilroot"
+        android:layout_marginLeft="@dimen/x100"
+        android:layout_marginTop="@dimen/y10"
+        android:textSize="@dimen/y20"
+        android:text="@string/xingcheng1"
+        android:textColor="@color/main_menu_txt_color" />
+
+
+
+   <Button
+        android:id="@+id/minuteoil"
+        android:layout_width="@dimen/x236"
+        android:layout_height="@dimen/y74"
+        android:layout_marginLeft="@dimen/x60"
+        android:gravity="center"
+        android:layout_below="@+id/historyoilroot"
+        android:layout_marginTop="@dimen/y60"
+        android:text="@string/minute_oil"
+        android:textSize="@dimen/y20"
+        android:background="@drawable/canoilbtnselector"
+        android:textColor="@color/main_menu_txt_color"
+        />
+
+    <Button
+        android:id="@+id/agoupdate"
+        android:layout_width="@dimen/x236"
+        android:layout_height="@dimen/y74"
+        android:layout_marginLeft="@dimen/x500"
+        android:gravity="center"
+        android:layout_below="@+id/historyoilroot"
+        android:layout_marginTop="@dimen/y60"
+        android:text="@string/update"
+        android:textSize="@dimen/y20"
+        android:background="@drawable/canoilbtnselctoeex"
+        android:textColor="@color/main_menu_txt_color"
+         />
+
+     <Button
+        android:id="@+id/agoclear"
+         android:layout_width="@dimen/x236"
+         android:layout_height="@dimen/y74"
+        android:gravity="center"
+        android:layout_marginLeft="@dimen/x760"
+        android:layout_below="@+id/historyoilroot"
+        android:layout_marginTop="@dimen/y60"
+        android:textSize="@dimen/y20"
+        android:text="@string/clear"
+        android:background="@drawable/canoilbtnselctoeex"
+        android:textColor="@color/main_menu_txt_color"
+       />
+
+
+    <TextView
+        android:id="@+id/agouint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/x820"
+        android:layout_marginTop="@dimen/y30"
+        android:text="@string/hundredMile"
+        android:textSize="@dimen/y20"
+        android:textColor="@color/main_menu_txt_color" />
+    
+  
+</RelativeLayout>

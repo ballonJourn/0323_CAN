@@ -1,0 +1,428 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <attr name="center_x" format="integer" />
+    <attr name="center_y" format="integer" />
+    <attr name="circle_r" format="integer" />
+    <attr name="scroll_bar" format="integer" />
+    <attr name="scroll_item" format="integer" />
+    <attr name="scroll_begin" format="float" />
+    <attr name="scroll_end" format="float" />
+    <attr name="scroll_uid" format="integer" />
+    <attr name="copy_scroll_bar" format="integer" />
+    <attr name="copy_scroll_item" format="integer" />
+    <attr name="copy_scroll_begin_angle" format="float" />
+    <attr name="copy_scroll_end_angle" format="float" />
+
+
+    <!-- t600 -->
+    <array name="modeItemArray">
+        <item>head</item>
+        <item>head_foot</item>
+        <item>foot</item>
+        <item>foot_windod</item>
+        <item>changemode</item>
+    </array>
+        <array name="airloopmodeItemArray">
+        <item>吹头</item>
+        <item>吹头吹脚</item>
+        
+    </array>
+        <array name="windpowerItemArray">
+        <item>WIND_PWOER:LOW </item>
+        <item>WIND_PWOER:CENTER </item> 
+        <item>WIND_PWOER:HI </item>  
+    </array>
+    
+   
+   <array name="tempItemArray">
+         <item>LOW</item>
+		 <item>19℃</item>
+		 <item>20℃</item>
+		 <item>21℃</item>
+		 <item>22℃</item>
+		 <item>23℃</item>
+		 <item>24℃</item>
+		 <item>25℃</item>
+		 <item>26℃</item>
+		 <item>27℃</item>
+		 <item>28℃</item>
+		 <item>29℃</item>
+		 <item>30℃</item>
+		 <item>31℃</item>
+		 <item>HI</item>
+    </array>
+    
+    <array name="tempLHItemArray">
+		 <item>LOW(18℃)</item>
+		 <item>HI(32℃)</item>		  
+    </array> 
+  
+
+
+<!--  
+    <array name="setListItems">
+        <item>AVM Setting</item>
+        <item>CMD</item>
+        <item>TEMP of engine warter</item>
+        <item>PM2.5</item>
+    </array>
+    --> 
+    <array name="setListItems">
+        <item>TEMP of engine warter</item>
+        
+    </array>
+    <array name="pm25Results">
+        <item>PM2.5 :--</item>
+        <item>PM2.5 :Excellent</item>
+        <item>PM2.5 :Good</item>
+        <item>PM2.5 :Slightly polluted</item>
+        <item>PM2.5 :Moderately polluted</item>        
+        <item>PM2.5 :Severe pollution</item>
+        <item>PM2.5 :Serious pollution</item>
+    </array>
+    
+        <!-- justWarn -->
+       <array name="mJustWarnStrings">
+         <item>Low key battery content</item>
+		 <item>Key is not detected </item>
+         <item>Switch to the P range press the start button </item>
+		 <item>Press the Start button to switch to the N range start</item>
+		 <item>Press the Start button to start </item>
+		 <item>Switch to the N range start </item>
+		 <item>Press the Start button on the brakes</item>
+		 <item>Press the key to the end of the start button </item>
+		 <item>Switch to the P range or N range start</item>
+		 <item>Step off press the start button</item>	  
+    </array>  
+              <!-- 前左轮胎，前右轮胎，后右轮胎，后左轮胎这4类警告 后接六种情况 -->
+   <array name="mTPMSWarnStrings">
+         <item>Front left tire temperature Warning</item>
+		 <item>Front right tire temperature Warning</item>
+		 <item>Rear right tire temperature Warning</item>
+		 <item>Rear left tire temperature Warning</item>
+		 <item>System failure</item>
+		 <item>Front left tire</item>
+		 <item>Front right tire</item>
+		 <item>Rear right tire</item> 
+		 <item>Rear left tire</item> 
+ 
+     	         
+    </array>
+    
+      <!-- 前左轮胎，前右轮胎，后右轮胎，后左轮胎这4类警告 后接的六种情况 -->
+       <array name="mTPMSWarnStringsSub">
+         <item> High Pressure Warning</item>
+		 <item> Low Pressure Warning</item>
+		 <item> Quik Leakage</item>
+		 <item> Lost Sensor</item>
+		 <item> Sensor Battery Low</item>
+		 <item> Sensor Failure</item>   
+    </array> 
+    <!-- Golf7 mode set -->
+    <array name="modearray1">
+         <item> @string/Standard</item>
+		 <item> @string/sports</item>
+    </array>
+    <array name="modearray1_1">
+         <item> @string/sports</item>
+         <item> @string/Standard</item>
+    </array>
+    <array name="modearray2">
+         <item> @string/Standard</item>
+		 <item> @string/sports</item>
+		 <item> @string/economic</item>
+    </array>
+    <array name="modearray3">
+         <item> @string/Standard</item>
+		 <item> @string/economic</item>
+    </array>
+         <array name="modearray3_1">
+         <item> @string/economic</item>
+         <item> @string/Standard</item>
+    </array>
+     <array name="modearray4">
+         <item> @string/Standard</item>
+         <item> @string/crosscountry</item>
+    </array>
+     <array name="modearray5">
+         <item> @string/comfort</item>
+         <item> @string/Standard</item>
+         <item> @string/sports</item>
+    </array>
+      <array name="modearrayCloseOpen">
+         <item> @string/Close</item>
+         <item> @string/Open</item>
+    </array>
+      <array name="jh_charge_set">
+         <item>普通充电模式</item>
+	 <item>长寿充电模式</item>
+         <item>定时充电开始</item>
+         <item>定时充电结束</item>
+    </array>
+          <array name="jh_charge_set_mode">
+         <item>按百分比充电</item>
+		 <item>按时间段充电</item>  
+    </array>
+      <array name="jh_week">
+         <item>星期一</item>
+		 <item>星期二</item>
+		 <item>星期三</item>
+		 <item>星期四</item>
+		 <item>星期五</item>
+		 <item>星期六</item>
+		 <item>星期日</item> 
+    </array>
+     <string-array name="audio">
+        <item>流行/摇滚</item>
+        <item>经典</item>
+        <item>电子</item>
+        <item>爵士/蓝调</item>
+        <item>声乐</item>
+         <item>自定义</item>
+    </string-array>
+     
+ 
+  <declare-styleable name="WarpLinearLayout">
+    <attr name="grivate" format="enum"><!--对齐方式 !-->
+      <enum name="right" value="0"></enum>
+      <enum name="left" value="1"></enum>
+      <enum name="center" value="2"></enum>
+    </attr>
+    <attr name="horizontal_Space" format="dimension"></attr>
+    <attr name="vertical_Space" format="dimension"></attr>
+    <attr name="isFull" format="boolean"></attr>
+  </declare-styleable> 
+  
+  	<array name="mitsubishi_equalizer">
+        <item>ROCK</item>
+        <item>POP</item>
+        <item>HIPPOP</item>
+        <item>JAZZ</item>
+        <item>NORMAL</item>
+    </array>
+  
+  	<array name="mitsubishi_surround_type">
+        <item>OFF</item>
+        <item>DTS Neural</item>
+        <item>PREMIDIA WIDE</item>
+    </array>
+    
+  	<array name="mitsubishi_listening_position">
+        <item>ALL</item>
+        <item>Front</item>
+        <item>Driver</item>
+    </array>
+    
+  	<array name="mitsubishi_premidia_hd">
+        <item>OFF</item>
+        <item>LOW</item>
+        <item>HIGH</item>
+    </array>
+    
+  	<array name="mitsubishi_scv">
+        <item>OFF</item>
+        <item>LOW</item>
+        <item>MID</item>
+        <item>HIGH</item>
+    </array>
+    
+  	<array name="mitsubishi_dolby_volume">
+        <item>OFF</item>
+        <item>LOW</item>
+        <item>HIGH</item>
+    </array>
+
+    <array name="mitsubishi_dolby_volume_xp">
+        <item>OFF</item>
+        <item>LOW</item>
+        <item>MID</item>
+        <item>HIGH</item>
+    </array>
+    
+  	<array name="mitsubishi_state">
+        <item>OFF</item>
+        <item>ON</item>
+    </array>
+
+    <array name="key_map">
+        <item>Power</item>
+        <item>Mute</item>
+        <item>Next</item>
+        <item>Pre</item>
+        <item>Vol+</item>
+        <item>Vol-</item>
+        <item>Home</item>
+        <item>Play And Pause</item>
+        <item>Call On</item>
+        <item>Call Off</item>
+        <item>SRC</item>
+        <item>BAND</item>
+        <item>Return</item>
+        <item>Random</item>
+        <item>Repeat</item>
+        <item>EQ</item>
+        <item>Navi</item>
+        <item>Speech</item>
+        <item>AUX</item>
+        <item>MENU</item>
+    </array>
+
+    <array name="sub_key_map">
+        <item>Power</item>
+        <item>Mute</item>
+        <item>Next</item>
+        <item>Pre</item>
+        <item>Vol+</item>
+        <item>Vol-</item>
+        <item>Home</item>
+        <item>Play And Pause</item>
+        <item>Call On</item>
+        <item>Call Off</item>
+        <item>SRC</item>
+        <item>BAND</item>
+        <item>Return</item>
+        <item>Random</item>
+        <item>Repeat</item>
+        <item>EQ</item>
+        <item>Navi</item>
+        <item>Speech</item>
+        <item>MENU</item>
+    </array>
+    <array name="doop_map">
+        <item>front left door</item>
+        <item>front right door</item>
+        <item>rear left door</item>
+        <item>rear right door</item>
+        <item>front</item>
+        <item>rear</item>
+    </array>
+
+    <array name="energy_recycle">
+        <item>close</item>
+        <item>low</item>
+        <item>ligh</item>
+        <item>mid</item>
+    </array>
+
+    <array name="driving_mode">
+        <item>ECO</item>
+        <item>NORMAL</item>
+        <item>Sport</item>
+    </array>
+
+    <array name="battery_insulation">
+        <item>OFF</item>
+        <item>1 Hour</item>
+        <item>2 Hour</item>
+        <item>3 Hour</item>
+        <item>4 Hour</item>
+        <item>5 Hour</item>
+        <item>6 Hour</item>
+        <item>7 Hour</item>
+        <item>8 Hour</item>
+        <item>9 Hour</item>
+        <item>10 Hour</item>
+        <item>11 Hour</item>
+        <item>12 Hour</item>
+    </array>
+
+    <array name="charge_limit">
+        <item>OFF</item>
+        <item>50 %</item>
+        <item>55 %</item>
+        <item>60 %</item>
+        <item>65 %</item>
+        <item>70 %</item>
+        <item>75 %</item>
+        <item>80 %</item>
+        <item>85 %</item>
+        <item>90 %</item>
+        <item>95 %</item>
+        <item>100 %</item>
+    </array>
+    <array name="discharge_threshold">
+        <item>OFF</item>
+        <item>20 %</item>
+        <item>25 %</item>
+        <item>30 %</item>
+        <item>35 %</item>
+        <item>40 %</item>
+        <item>45 %</item>
+        <item>50 %</item>
+        <item>55 %</item>
+        <item>60 %</item>
+        <item>65 %</item>
+        <item>70 %</item>
+        <item>75 %</item>
+        <item>80 %</item>
+        <item>85 %</item>
+        <item>90 %</item>
+        <item>95 %</item>
+        <item>100 %</item>
+    </array>
+
+    <array name="new_energy_set_current">
+        <item>Max</item>
+        <item>Medium</item>
+        <item>Min</item>
+    </array>
+
+    <array name="new_energy_discount">
+        <item>Preferential charging</item>
+        <item>Only Preferential charging</item>
+    </array>
+    <array name="radio_am_fm">
+        <item>FM1</item>
+        <item>FM2</item>
+        <item>FM3</item>
+        <item>AM1</item>
+        <item>AM2</item>
+    </array>
+    <array name="radio_resert">
+        <item>Prefabricated radio-P1</item>
+        <item>Prefabricated radio-P2</item>
+        <item>Prefabricated radio-P3</item>
+        <item>Prefabricated radio-P4</item>
+        <item>Prefabricated radio-P5</item>
+        <item>Prefabricated radio-P6</item>
+        <item>Prestored radio-P1</item>
+        <item>Prestored radio-P2</item>
+        <item>Prestored radio-P3</item>
+        <item>Prestored radio-P4</item>
+        <item>Prestored radio-P5</item>
+        <item>Prestored radio-P6</item>
+    </array>
+    <array name="next_service_menu">
+        <item>Automatic</item>
+        <item>Manual</item>
+        <item>Oil change distance reset</item>
+    </array>
+    <array name="next_service_reset">
+        <item>Invalid</item>
+        <item>Reset</item>
+    </array>
+    <array name="new_energy_k5">
+        <item>off</item>
+        <item>ChargingMode 1:BeginTime+Battery100%</item>
+        <item>ChargingMode 2:BeginTime+EndTime</item>
+    </array>
+
+    <declare-styleable name="MySeekbar_Style">
+        <attr name="bg_Drawable" format="reference"></attr>
+        <attr name="fg_Drawable" format="reference"></attr>
+        <attr name="thumb_Drawable" format="reference"></attr>
+        <attr name="maxNum" format="integer"></attr>
+    </declare-styleable>
+
+    <attr name="Attr_Title" format="reference" />
+    <attr name="Attr_SubTitle" format="reference" />
+    <attr name="Attr_deiver" format="reference"></attr>
+
+    <declare-styleable name="ItemStyle">
+        <attr name="item_title" format="string|reference"></attr>
+        <attr name="item_subtitle" format="string|reference"></attr>
+        <attr name="item_switch" format="boolean"></attr>
+        <attr name="item_go" format="boolean"></attr>
+    </declare-styleable>
+</resources>

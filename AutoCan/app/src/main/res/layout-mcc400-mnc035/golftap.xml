@@ -1,0 +1,432 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/golfSetBack"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+
+    <TabHost
+        android:id="@+id/myTabHost"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" >
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:orientation="vertical" >
+
+            <TabWidget
+                android:id="@android:id/tabs"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="0"
+                android:orientation="horizontal" />
+
+            <FrameLayout
+                android:id="@android:id/tabcontent"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="0" >
+
+                <RelativeLayout
+                    android:id="@+id/dianqi"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/y600" >
+
+                    <TextView
+                        android:id="@+id/textView2"
+                        android:layout_width="@dimen/x300"
+                        android:layout_height="@dimen/y60"
+                        android:layout_alignLeft="@+id/textView1"
+                        android:layout_alignParentTop="true"
+                        android:layout_marginTop="@dimen/y31"
+                        android:gravity="center_vertical"
+                        android:text="@string/Convconsumers"
+                        android:textSize="@dimen/y30" />
+
+                    <ListView
+                        android:id="@+id/listconsumers"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/y180"
+                        android:cacheColorHint="#00000000"
+                        android:listSelector="#00000000"
+                        android:divider="@drawable/shape"
+                    	android:dividerHeight="@dimen/x1"
+                        android:focusable="false"
+                        android:layout_alignParentRight="true"
+                        android:layout_alignTop="@+id/textView2"
+                        android:layout_toRightOf="@+id/textView1" >
+                    </ListView>
+
+                    <TextView
+                        android:id="@+id/textView1"
+                        android:layout_width="@dimen/x300"
+                        android:layout_height="@dimen/y60"
+                        android:layout_alignParentLeft="true"
+                        android:layout_alignTop="@+id/progressBarshushi"
+                        android:layout_marginLeft="@dimen/x100"
+                        android:gravity="center_vertical"
+                        android:text="@string/Consumption"
+                        android:textSize="@dimen/y30" />
+
+                    <ImageView
+                        android:id="@+id/progressBarshushiBg"
+                        android:layout_width="@dimen/x450"
+                        android:layout_height="@dimen/y36"
+                        android:layout_alignLeft="@+id/listconsumers"
+                        android:layout_below="@+id/listconsumers"
+                        android:layout_marginLeft="@dimen/x34"
+                        android:layout_marginTop="@dimen/y76"
+         				android:visibility="invisible"
+                        android:src="@drawable/sliderbg" />
+					<ProgressBar
+						android:id="@+id/progressBarshushi"
+						style="?android:attr/progressBarStyleHorizontal"
+						android:layout_width="@dimen/x390"
+						android:layout_height="@dimen/y45"
+						android:layout_below="@+id/listconsumers"
+						android:layout_alignLeft="@+id/listconsumers"
+						android:layout_marginLeft="@dimen/x44"
+						android:layout_marginTop="@dimen/y76"
+						android:max="100"
+						android:progress="0"
+						android:progressDrawable="@drawable/golfshushiprogress" />
+                    <TextView
+                        android:id="@+id/textviewUnit"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_above="@+id/textView1"
+                        android:layout_alignRight="@+id/progressBarshushi"
+                        android:textSize="@dimen/y25" />
+                    
+
+                    <TextView
+                        android:id="@+id/textviewvalue"
+                        android:layout_width="@dimen/x40"
+                        android:layout_height="wrap_content"
+                        android:layout_alignLeft="@+id/progressBarshushi"
+                        android:layout_below="@+id/progressBarshushi"
+                        
+                        android:textSize="@dimen/y25" />
+                    <TextView
+                         android:id="@+id/textviewvalue1"
+                         android:layout_width="@dimen/x60"
+                         android:layout_height="wrap_content"
+                         android:layout_below="@+id/progressBarshushi"
+                         android:layout_marginLeft="@dimen/x154"
+                         android:layout_toRightOf="@+id/textviewvalue"
+                         android:gravity="center"
+                        
+                         android:textSize="@dimen/y25" />
+
+                     <TextView
+                         android:id="@+id/textviewvalue2"
+                         android:layout_width="@dimen/x40"
+                         android:layout_height="wrap_content"
+                         android:layout_alignRight="@+id/progressBarshushi"
+                         android:layout_below="@+id/progressBarshushi"
+                         android:gravity="right"
+                        
+                         android:textSize="@dimen/y25" />
+
+                 
+
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/wranInfo"
+		    android:layout_marginLeft="@dimen/x10"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/y600" >
+
+                    <ListView
+                        android:id="@+id/listwarninfo"
+                        android:layout_width="@dimen/x800"
+                        android:layout_height="@dimen/y400"
+                        android:cacheColorHint="#00000000"
+                        android:listSelector="#00000000"
+                        android:focusable="false"
+                        android:divider="@drawable/shape"
+                    	android:dividerHeight="@dimen/x1"
+                        android:layout_alignParentRight="true"
+                        android:layout_alignParentTop="true" >
+                    </ListView>
+
+                    <TextView
+                        android:id="@+id/StartStop"
+                        android:layout_width="@dimen/x200"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentLeft="true"
+                        android:layout_toLeftOf="@+id/listwarninfo"
+                        android:text="@string/StartStopinfo"
+                        android:textSize="@dimen/y35" />
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/DrvingInfo"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/y600" >
+
+                    <ListView
+                        android:id="@+id/listSelfstarting"
+                        android:layout_width="@dimen/x300"
+                        android:layout_height="@dimen/y400"
+                        android:cacheColorHint="#00000000"
+                        android:listSelector="#00000000"
+                        android:focusable="false"
+                        android:divider="@drawable/shape"
+                    	android:dividerHeight="@dimen/x1"
+                        android:layout_alignParentLeft="true"
+                        android:layout_below="@+id/Selfstarting"
+                        android:layout_marginLeft="@dimen/x30"
+                        android:layout_marginTop="@dimen/y10" >
+                    </ListView>
+
+                    <TextView
+                        android:id="@+id/Selfrefueling"
+                        android:layout_width="@dimen/x322"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentTop="true"
+                        android:layout_centerHorizontal="true"
+                        android:layout_marginTop="@dimen/y20"
+                        android:gravity="center"
+                        android:text="@string/SelfrefuelingStr"
+                        android:textSize="@dimen/y30" />
+
+                    <TextView
+                        android:id="@+id/Selfstarting"
+                        android:layout_width="@dimen/x322"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentTop="true"
+                        android:layout_marginTop="@dimen/y20"
+                        android:gravity="center"
+                        android:text="@string/SelfstartingStr"
+                        android:textSize="@dimen/y30" />
+
+                    <ListView
+                        android:id="@+id/listSelfrefueling"
+                        android:layout_width="@dimen/x300"
+                        android:layout_height="@dimen/y400"
+                        android:cacheColorHint="#00000000"
+                        android:listSelector="#00000000"
+                        android:divider="@drawable/shape"
+                    	android:dividerHeight="@dimen/x1"
+                        android:focusable="false"
+                        android:layout_alignTop="@+id/listSelfstarting"
+                        android:layout_centerHorizontal="true" >
+                    </ListView>
+
+                    <ListView
+                        android:id="@+id/listLongrive"
+                        android:layout_width="@dimen/x300"
+                        android:layout_height="@dimen/y400"
+                        android:cacheColorHint="#00000000"
+                        android:listSelector="#00000000"
+                        android:divider="@drawable/shape"
+                    	android:dividerHeight="@dimen/x1"
+                        android:focusable="false"
+                        android:layout_alignTop="@+id/listSelfrefueling"
+                        android:layout_marginLeft="@dimen/x26"
+                        android:layout_toRightOf="@+id/Selfrefueling" >
+                    </ListView>
+
+                    <TextView
+                        android:id="@+id/Longdrive"
+                        android:layout_width="@dimen/x322"
+                        android:layout_height="wrap_content"
+                        android:layout_above="@+id/listSelfstarting"
+                        android:layout_alignRight="@+id/listLongrive"
+                        android:gravity="center"
+                        android:text="@string/LongriveStr"
+                        android:textSize="@dimen/y30" />
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/ReportInfo"
+                    android:layout_width="match_parent"
+		    android:layout_marginLeft="@dimen/x10"
+                    android:layout_height="@dimen/y600" >
+
+                    <ListView
+                        android:id="@+id/listReport"
+                        android:layout_width="@dimen/x800"
+                        android:layout_height="@dimen/y400"
+                        android:cacheColorHint="#00000000"
+                        android:listSelector="#00000000"
+                        android:divider="@drawable/shape"
+                    	android:dividerHeight="@dimen/x1"
+                        android:focusable="false"
+                        android:layout_alignParentRight="true"
+                        android:layout_alignParentTop="true" >
+                    </ListView>
+
+                    <TextView
+                        android:id="@+id/Report"
+                        android:layout_width="@dimen/x200"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentLeft="true"
+                        android:layout_toLeftOf="@+id/listReport"
+                        android:text="@string/ReportInfo"
+                        android:textSize="@dimen/y35" />
+                </RelativeLayout>
+                
+                <ScrollView    
+	               android:id="@+id/volkswagenGolfVehicleInfo"
+	               android:layout_width="fill_parent"    
+	               android:layout_height="fill_parent"    
+	               android:scrollbars="vertical"  
+	               android:visibility="gone"  
+	               android:fadingEdge="vertical">    
+	               <RelativeLayout
+	                   
+	                   android:layout_width="@dimen/x624"
+	                   android:layout_height="@dimen/y465"
+	                   android:layout_marginLeft="@dimen/x40"
+	                   android:layout_marginTop="@dimen/y2"
+	                   android:visibility="visible"
+	                    >
+	   
+	                   <TextView
+	                       android:id="@+id/textView2_1"
+	                       android:layout_width="wrap_content"
+	                       android:layout_height="wrap_content"
+	                       android:layout_alignParentLeft="true"
+	                       android:layout_alignParentTop="true"
+	                       android:layout_marginLeft="@dimen/x42"
+	                       
+	                       android:text="@string/VehicleIdentificationCode"
+	                       android:textSize="@dimen/y35" />
+	   
+	                   <TextView
+	                       android:id="@+id/TextVehicleIdentificationCode"
+	                       android:layout_width="wrap_content"
+	                       android:layout_height="wrap_content"
+	                       android:layout_alignLeft="@+id/textView2_1"
+	                       android:layout_below="@+id/textView2_1"
+	                       android:textColor="@color/golf_TextColor"
+	                       android:textSize="@dimen/y25" />
+	   
+	                   <TextView
+	                       android:id="@+id/textView3"
+	                       android:layout_width="wrap_content"
+	                       android:layout_height="wrap_content"
+	                       android:layout_alignLeft="@+id/TextVehicleIdentificationCode"
+	                       android:layout_below="@+id/TextVehicleIdentificationCode"
+	                       android:layout_marginTop="@dimen/y5"
+	                       android:text="@string/CheckTheConditionNumberOfDays"
+	                       android:textSize="@dimen/y35" />
+	   
+	                   <TextView
+	                       android:id="@+id/TextCheckTheConditionNumberOfDays"
+	                       android:layout_width="wrap_content"
+	                       android:layout_height="wrap_content"
+	                       android:layout_alignLeft="@+id/textView3"
+	                       android:layout_below="@+id/textView3"
+	                   
+	                       android:textColor="@color/golf_TextColor"
+	                       android:textSize="@dimen/y25" />
+	   
+	                    <TextView
+	                       android:id="@+id/textView4"
+	                       android:layout_width="wrap_content"
+	                       android:layout_height="wrap_content"
+	                       android:layout_alignLeft="@+id/TextCheckTheConditionNumberOfDays"
+	                       android:layout_below="@+id/TextCheckTheConditionNumberOfDays"
+	                       android:layout_marginTop="@dimen/y5"
+	                       android:text="@string/CheckTheVehicleMileage"
+	                       android:textSize="@dimen/y35" />
+	   
+	                   <TextView
+	                       android:id="@+id/TextCheckTheVehicleMileage"
+	                       android:layout_width="wrap_content"
+	                       android:layout_height="wrap_content"
+	                       android:layout_alignLeft="@+id/textView4"
+	                       android:layout_below="@+id/textView4"
+	                      
+	                       android:textColor="@color/golf_TextColor"
+	                       android:textSize="@dimen/y25" />
+	   
+	                   <TextView
+	                       android:id="@+id/textView5"
+	                       android:layout_width="wrap_content"
+	                       android:layout_height="wrap_content"
+	                       android:layout_alignLeft="@+id/TextCheckTheVehicleMileage"
+	                       android:layout_below="@+id/TextCheckTheVehicleMileage"
+	                       android:layout_marginTop="@dimen/y5"
+	                       android:text="@string/ReplacingOilMaintenanceDay"
+	                       android:textSize="@dimen/y35" />
+	   
+	                   <TextView
+	                       android:id="@+id/TextReplacingOilMaintenanceDay"
+	                       android:layout_width="wrap_content"
+	                       android:layout_height="wrap_content"
+	                       android:layout_alignLeft="@+id/textView5"
+	                       android:layout_below="@+id/textView5"
+	                       android:textColor="@color/golf_TextColor"
+	                       android:textSize="@dimen/y25" />
+	   
+	                    <TextView
+	                       android:id="@+id/textView6"
+	                       android:layout_width="wrap_content"
+	                       android:layout_height="wrap_content"
+	                       android:layout_alignLeft="@+id/TextReplacingOilMaintenanceDay"
+	                       android:layout_below="@+id/TextReplacingOilMaintenanceDay"
+	                       android:layout_marginTop="@dimen/y5"
+	                       android:text="@string/ReplacementOfOilMaintenanceMileage"
+	                       android:textSize="@dimen/y35" />
+	   
+	                   <TextView
+	                       android:id="@+id/TextReplacementOfOilMaintenanceMileage"
+	                       android:layout_width="wrap_content"
+	                       android:layout_height="wrap_content"
+	                       android:layout_alignLeft="@+id/textView6"
+	                       android:layout_below="@+id/textView6"
+	                       android:textColor="@color/golf_TextColor"
+	                       android:textSize="@dimen/y25" />
+
+					   <TextView
+						   android:id="@+id/textView7"
+						   android:layout_width="wrap_content"
+						   android:layout_height="wrap_content"
+						   android:layout_alignLeft="@+id/TextReplacementOfOilMaintenanceMileage"
+						   android:layout_below="@+id/TextReplacementOfOilMaintenanceMileage"
+						   android:layout_marginTop="@dimen/y5"
+						   android:text="@string/oil_status"
+						   android:textSize="@dimen/y35" />
+
+					   <TextView
+						   android:id="@+id/text_oil_status"
+						   android:layout_width="wrap_content"
+						   android:layout_height="wrap_content"
+						   android:layout_alignLeft="@+id/textView7"
+						   android:layout_below="@+id/textView7"
+						   android:textColor="@color/golf_TextColor"
+						   android:textSize="@dimen/y25" />
+					   <TextView
+						   android:id="@+id/textView8"
+						   android:layout_width="wrap_content"
+						   android:layout_height="wrap_content"
+						   android:layout_alignLeft="@+id/text_oil_status"
+						   android:layout_below="@+id/text_oil_status"
+						   android:layout_marginTop="@dimen/y5"
+						   android:text="@string/oil_display"
+						   android:textSize="@dimen/y35" />
+
+					   <TextView
+						   android:id="@+id/text_oil_display"
+						   android:layout_width="wrap_content"
+						   android:layout_height="wrap_content"
+						   android:layout_marginBottom="@dimen/x20"
+						   android:layout_alignLeft="@+id/textView8"
+						   android:layout_below="@+id/textView8"
+						   android:textColor="@color/golf_TextColor"
+						   android:textSize="@dimen/y25" />
+	       
+	               </RelativeLayout>
+                </ScrollView>
+                
+            </FrameLayout>
+        </LinearLayout>
+    </TabHost>
+
+</LinearLayout>

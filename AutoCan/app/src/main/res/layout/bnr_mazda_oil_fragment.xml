@@ -1,0 +1,1319 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent">
+
+    <LinearLayout
+        android:id="@+id/bnr_mazda_current_oil_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="visible">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/x100"
+            android:layout_marginTop="@dimen/y50"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:text="@string/bnr_mazda_average_fuel_consumption"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+
+            <ProgressBar
+                android:id="@+id/bnr_mazda_average_oil_progress"
+                android:layout_width="0dp"
+                android:layout_weight="2"
+                android:layout_height="@dimen/y30"
+                android:layout_marginEnd="@dimen/x20"
+                android:alpha="10"
+                android:max="21"
+                android:progress="5"
+                android:background="@drawable/hondaprogressbackgrund"
+                android:progressDrawable="@drawable/hondaoilprogress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:visibility="visible" />
+
+            <TextView
+                android:id="@+id/bnr_mazda_average_oil_value_txt"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:text="@string/bnr_mzd_20"
+                android:layout_gravity="center_vertical"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="@string/bnr_mazda_oil_unit"
+                android:layout_gravity="center_vertical"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/x100"
+            android:layout_marginTop="@dimen/y100"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:text="@string/bnr_mazda_I_ELOOP"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+
+            <ProgressBar
+                android:id="@+id/bnr_mazda_i_eloop_oil_progress"
+                android:layout_width="0dp"
+                android:layout_weight="2"
+                android:layout_height="@dimen/y30"
+                android:layout_marginEnd="@dimen/x20"
+                android:alpha="10"
+                android:max="21"
+                android:progress="5"
+                android:background="@drawable/hondaprogressbackgrund"
+                android:progressDrawable="@drawable/hondaoilprogress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:visibility="visible" />
+
+            <TextView
+                android:id="@+id/bnr_mazda_i_eloop_oil_value_txt"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:text="@string/bnr_mzd_50"
+                android:layout_gravity="center_vertical"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="@string/bnr_mazda_oil_unit"
+                android:layout_gravity="center_vertical"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/x100"
+            android:layout_marginTop="@dimen/x100"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:text="@string/bnr_mazda_recharge_mileage"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+            <TextView
+                android:id="@+id/bnr_mazda_rechagre_mileage_txt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/x20"
+                android:text="@string/bnr_mzd_50"
+                android:layout_gravity="center_vertical"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/bnr_mazda_oil_unit_KM"
+                android:layout_gravity="center_vertical"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/bnr_mazda_history_oil_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/x100"
+            android:layout_marginTop="@dimen/x50"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:text="@string/bnr_mazda_current_oil_history"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+
+            <ProgressBar
+                android:id="@+id/bnr_mazda_first_history_progress"
+                android:layout_width="0dp"
+                android:layout_weight="2"
+                android:layout_height="@dimen/x30"
+                android:layout_marginEnd="@dimen/x20"
+                android:alpha="10"
+                android:max="21"
+                android:progress="5"
+                android:background="@drawable/hondaprogressbackgrund"
+                android:progressDrawable="@drawable/hondaoilprogress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:visibility="visible" />
+
+            <TextView
+                android:id="@+id/bnr_mazda_first_history_value_txt"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:text="@string/bnr_mzd_20"
+                android:layout_gravity="center_vertical"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="@string/bnr_mazda_oil_unit"
+                android:layout_gravity="center_vertical"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/x100"
+            android:layout_marginTop="@dimen/x30"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:text="@string/bnr_mazda_2_oil_history"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+
+            <ProgressBar
+                android:id="@+id/bnr_mazda_second_history_progress"
+                android:layout_width="0dp"
+                android:layout_weight="2"
+                android:layout_height="@dimen/x30"
+                android:layout_marginEnd="@dimen/x20"
+                android:alpha="10"
+                android:max="21"
+                android:progress="5"
+                android:background="@drawable/hondaprogressbackgrund"
+                android:progressDrawable="@drawable/hondaoilprogress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:visibility="visible" />
+
+            <TextView
+                android:id="@+id/bnr_mazda_second_history_value_txt"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:text="@string/bnr_mzd_20"
+                android:layout_gravity="center_vertical"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="@string/bnr_mazda_oil_unit"
+                android:layout_gravity="center_vertical"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/x100"
+            android:layout_marginTop="@dimen/x30"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:text="@string/bnr_mazda_3_oil_history"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+
+            <ProgressBar
+                android:id="@+id/bnr_mazda_third_history_progress"
+                android:layout_width="0dp"
+                android:layout_weight="2"
+                android:layout_height="@dimen/x30"
+                android:layout_marginEnd="@dimen/x20"
+                android:alpha="10"
+                android:max="21"
+                android:progress="5"
+                android:background="@drawable/hondaprogressbackgrund"
+                android:progressDrawable="@drawable/hondaoilprogress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:visibility="visible" />
+
+            <TextView
+                android:id="@+id/bnr_mazda_third_history_value_txt"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:text="@string/bnr_mzd_20"
+                android:layout_gravity="center_vertical"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="@string/bnr_mazda_oil_unit"
+                android:layout_gravity="center_vertical"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/x100"
+            android:layout_marginTop="@dimen/x30"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:text="@string/bnr_mazda_4_oil_history"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+
+            <ProgressBar
+                android:id="@+id/bnr_mazda_fourth_history_progress"
+                android:layout_width="0dp"
+                android:layout_weight="2"
+                android:layout_height="@dimen/x30"
+                android:layout_marginEnd="@dimen/x20"
+                android:alpha="10"
+                android:max="21"
+                android:progress="5"
+                android:background="@drawable/hondaprogressbackgrund"
+                android:progressDrawable="@drawable/hondaoilprogress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:visibility="visible" />
+
+            <TextView
+                android:id="@+id/bnr_mazda_fourth_history_vlaue_txt"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:text="@string/bnr_mzd_20"
+                android:layout_gravity="center_vertical"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="@string/bnr_mazda_oil_unit"
+                android:layout_gravity="center_vertical"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/x100"
+            android:layout_marginTop="@dimen/x30"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:text="@string/bnr_mazda_5_oil_history"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+
+            <ProgressBar
+                android:id="@+id/bnr_mazda_fifth_history_progress"
+                android:layout_width="0dp"
+                android:layout_weight="2"
+                android:layout_height="@dimen/x30"
+                android:layout_marginEnd="@dimen/x20"
+                android:alpha="10"
+                android:max="21"
+                android:progress="5"
+                android:background="@drawable/hondaprogressbackgrund"
+                android:progressDrawable="@drawable/hondaoilprogress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:visibility="visible" />
+
+            <TextView
+                android:id="@+id/bnr_mazda_fifth_history_value_txt"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:text="@string/bnr_mzd_20"
+                android:layout_gravity="center_vertical"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="@string/bnr_mazda_oil_unit"
+                android:layout_gravity="center_vertical"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/x100"
+            android:layout_marginTop="@dimen/x30"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:text="@string/bnr_mazda_6_oil_history"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+
+            <ProgressBar
+                android:id="@+id/bnr_mazda_sixth_history_progress"
+                android:layout_width="0dp"
+                android:layout_weight="2"
+                android:layout_height="@dimen/x30"
+                android:layout_marginEnd="@dimen/x20"
+                android:alpha="10"
+                android:max="21"
+                android:progress="5"
+                android:background="@drawable/hondaprogressbackgrund"
+                android:progressDrawable="@drawable/hondaoilprogress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:visibility="visible" />
+
+            <TextView
+                android:id="@+id/bnr_mazda_sixth_history_value_txt"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:text="@string/bnr_mzd_20"
+                android:layout_gravity="center_vertical"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="@string/bnr_mazda_oil_unit"
+                android:layout_gravity="center_vertical"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/x20" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/bnr_mazda_every_minute_oil_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/x50"
+                android:layout_marginTop="@dimen/x30"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/bnr_mazda_every_minute_1_oil_history"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+
+                <ProgressBar
+                    android:id="@+id/bnr_mazda_1_minute_progress"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="@dimen/x30"
+                    android:layout_marginEnd="@dimen/x20"
+                    android:alpha="10"
+                    android:max="21"
+                    android:progress="5"
+                    android:background="@drawable/hondaprogressbackgrund"
+                    android:progressDrawable="@drawable/hondaoilprogress"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/bnr_mazda_1_minute_value_txt"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mzd_20"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mazda_oil_unit"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/x50"
+                android:layout_marginTop="@dimen/x20"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/bnr_mazda_every_minute_2_oil_history"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+
+                <ProgressBar
+                    android:id="@+id/bnr_mazda_2_minute_progress"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="@dimen/x30"
+                    android:layout_marginEnd="@dimen/x20"
+                    android:alpha="10"
+                    android:max="21"
+                    android:progress="5"
+                    android:background="@drawable/hondaprogressbackgrund"
+                    android:progressDrawable="@drawable/hondaoilprogress"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/bnr_mazda_2_minute_value_txt"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mzd_20"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mazda_oil_unit"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/x50"
+                android:layout_marginTop="@dimen/x20"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/bnr_mazda_every_minute_3_oil_history"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+
+                <ProgressBar
+                    android:id="@+id/bnr_mazda_3_minute_progress"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="@dimen/x30"
+                    android:layout_marginEnd="@dimen/x20"
+                    android:alpha="10"
+                    android:max="21"
+                    android:progress="5"
+                    android:background="@drawable/hondaprogressbackgrund"
+                    android:progressDrawable="@drawable/hondaoilprogress"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/bnr_mazda_3_minute_value_txt"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mzd_20"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mazda_oil_unit"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/x50"
+                android:layout_marginTop="@dimen/x20"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/bnr_mazda_every_minute_4_oil_history"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+
+                <ProgressBar
+                    android:id="@+id/bnr_mazda_4_minute_progress"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="@dimen/x30"
+                    android:layout_marginEnd="@dimen/x20"
+                    android:alpha="10"
+                    android:max="21"
+                    android:progress="5"
+                    android:background="@drawable/hondaprogressbackgrund"
+                    android:progressDrawable="@drawable/hondaoilprogress"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/bnr_mazda_4_minute_value_txt"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mzd_20"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mazda_oil_unit"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/x50"
+                android:layout_marginTop="@dimen/x20"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/bnr_mazda_every_minute_5_oil_history"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+
+                <ProgressBar
+                    android:id="@+id/bnr_mazda_5_minute_progress"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="@dimen/x30"
+                    android:layout_marginEnd="@dimen/x20"
+                    android:alpha="10"
+                    android:max="21"
+                    android:progress="5"
+                    android:background="@drawable/hondaprogressbackgrund"
+                    android:progressDrawable="@drawable/hondaoilprogress"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/bnr_mazda_5_minute_value_txt"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mzd_20"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mazda_oil_unit"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/x50"
+                android:layout_marginTop="@dimen/x20"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/bnr_mazda_every_minute_6_oil_history"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+
+                <ProgressBar
+                    android:id="@+id/bnr_mazda_6_minute_progress"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="@dimen/x30"
+                    android:layout_marginEnd="@dimen/x20"
+                    android:alpha="10"
+                    android:max="21"
+                    android:progress="5"
+                    android:background="@drawable/hondaprogressbackgrund"
+                    android:progressDrawable="@drawable/hondaoilprogress"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/bnr_mazda_6_minute_value_txt"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mzd_20"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mazda_oil_unit"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/x50"
+                android:layout_marginTop="@dimen/x20"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/bnr_mazda_every_minute_7_oil_history"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+
+                <ProgressBar
+                    android:id="@+id/bnr_mazda_7_minute_progress"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="@dimen/x30"
+                    android:layout_marginEnd="@dimen/x20"
+                    android:alpha="10"
+                    android:max="21"
+                    android:progress="5"
+                    android:background="@drawable/hondaprogressbackgrund"
+                    android:progressDrawable="@drawable/hondaoilprogress"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/bnr_mazda_7_minute_value_txt"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mzd_20"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mazda_oil_unit"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/x50"
+                android:layout_marginTop="@dimen/x20"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/bnr_mazda_every_minute_8_oil_history"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+
+                <ProgressBar
+                    android:id="@+id/bnr_mazda_8_minute_progress"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="@dimen/x30"
+                    android:layout_marginEnd="@dimen/x20"
+                    android:alpha="10"
+                    android:max="21"
+                    android:progress="5"
+                    android:background="@drawable/hondaprogressbackgrund"
+                    android:progressDrawable="@drawable/hondaoilprogress"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/bnr_mazda_8_minute_value_txt"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mzd_20"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mazda_oil_unit"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/x20"
+                android:layout_marginTop="@dimen/x30"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/bnr_mazda_every_minute_9_oil_history"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+
+                <ProgressBar
+                    android:id="@+id/bnr_mazda_9_minute_progress"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="@dimen/x30"
+                    android:layout_marginEnd="@dimen/x20"
+                    android:alpha="10"
+                    android:max="21"
+                    android:progress="5"
+                    android:background="@drawable/hondaprogressbackgrund"
+                    android:progressDrawable="@drawable/hondaoilprogress"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/bnr_mazda_9_minute_value_txt"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mzd_20"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mazda_oil_unit"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/x20"
+                android:layout_marginTop="@dimen/x20"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/bnr_mazda_every_minute_10_oil_history"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+
+                <ProgressBar
+                    android:id="@+id/bnr_mazda_10_minute_progress"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="@dimen/x30"
+                    android:layout_marginEnd="@dimen/x20"
+                    android:alpha="10"
+                    android:max="21"
+                    android:progress="5"
+                    android:background="@drawable/hondaprogressbackgrund"
+                    android:progressDrawable="@drawable/hondaoilprogress"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/bnr_mazda_10_minute_value_txt"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mzd_20"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mazda_oil_unit"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/x20"
+                android:layout_marginTop="@dimen/x20"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/bnr_mazda_every_minute_11_oil_history"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+
+                <ProgressBar
+                    android:id="@+id/bnr_mazda_11_minute_progress"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="@dimen/x30"
+                    android:layout_marginEnd="@dimen/x20"
+                    android:alpha="10"
+                    android:max="21"
+                    android:progress="5"
+                    android:background="@drawable/hondaprogressbackgrund"
+                    android:progressDrawable="@drawable/hondaoilprogress"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/bnr_mazda_11_minute_value_txt"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mzd_20"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mazda_oil_unit"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/x20"
+                android:layout_marginTop="@dimen/x20"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/bnr_mazda_every_minute_21_oil_history"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+
+                <ProgressBar
+                    android:id="@+id/bnr_mazda_21_minute_progress"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="@dimen/x30"
+                    android:layout_marginEnd="@dimen/x20"
+                    android:alpha="10"
+                    android:max="21"
+                    android:progress="5"
+                    android:background="@drawable/hondaprogressbackgrund"
+                    android:progressDrawable="@drawable/hondaoilprogress"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/bnr_mazda_21_minute_value_txt"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mzd_20"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mazda_oil_unit"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/x20"
+                android:layout_marginTop="@dimen/x20"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/bnr_mazda_every_minute_31_oil_history"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+
+                <ProgressBar
+                    android:id="@+id/bnr_mazda_31_minute_progress"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="@dimen/x30"
+                    android:layout_marginEnd="@dimen/x20"
+                    android:alpha="10"
+                    android:max="21"
+                    android:progress="5"
+                    android:background="@drawable/hondaprogressbackgrund"
+                    android:progressDrawable="@drawable/hondaoilprogress"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/bnr_mazda_31_minute_value_txt"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mzd_20"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mazda_oil_unit"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/x20"
+                android:layout_marginTop="@dimen/x20"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/bnr_mazda_every_minute_41_oil_history"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+
+                <ProgressBar
+                    android:id="@+id/bnr_mazda_41_minute_progress"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="@dimen/x30"
+                    android:layout_marginEnd="@dimen/x20"
+                    android:alpha="10"
+                    android:max="21"
+                    android:progress="5"
+                    android:background="@drawable/hondaprogressbackgrund"
+                    android:progressDrawable="@drawable/hondaoilprogress"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/bnr_mazda_41_minute_value_txt"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mzd_20"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mazda_oil_unit"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/x20"
+                android:layout_marginTop="@dimen/x20"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/bnr_mazda_every_minute_51_oil_history"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+
+                <ProgressBar
+                    android:id="@+id/bnr_mazda_51_minute_progress"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="@dimen/x30"
+                    android:layout_marginEnd="@dimen/x20"
+                    android:alpha="10"
+                    android:max="21"
+                    android:progress="5"
+                    android:background="@drawable/hondaprogressbackgrund"
+                    android:progressDrawable="@drawable/hondaoilprogress"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/bnr_mazda_51_minute_value_txt"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mzd_20"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bnr_mazda_oil_unit"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/x20" />
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/x40"
+        android:layout_marginEnd="@dimen/x40"
+        android:layout_marginBottom="@dimen/y10"
+        android:layout_alignParentBottom="true">
+
+        <Button
+            android:id="@+id/bnr_mazda_oil_current_btn"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bnr_mazda_btn_selector"
+            android:text="@string/bnr_mazda_currnet_info"
+            android:textColor="#ffffffff"
+            android:textSize="@dimen/x30" />
+
+
+        <Button
+            android:id="@+id/bnr_mazda_oil_history_btn"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bnr_mazda_btn_selector"
+            android:text="@string/bnr_mazda_history_info"
+            android:textColor="#ffffffff"
+            android:textSize="@dimen/x30" />
+
+
+        <Button
+            android:id="@+id/bnr_mazda_oil_every_minute"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/y10"
+            android:background="@drawable/bnr_mazda_btn_selector"
+            android:text="@string/bnr_mazda_every_minute_oil"
+            android:textColor="#ffffffff"
+            android:textSize="@dimen/x30" />
+
+
+        <Button
+            android:id="@+id/bnr_mazda_oil_main_update"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bnr_mazda_btn_selector"
+            android:text="@string/bnr_mazda_every_update"
+            android:textColor="#ffffffff"
+            android:textSize="@dimen/x30" />
+
+
+
+    </LinearLayout>
+
+</RelativeLayout>

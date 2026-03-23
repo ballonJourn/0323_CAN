@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+    <LinearLayout 
+        android:layout_width = "match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:layout_marginLeft="30dp"
+        android:orientation="horizontal">
+        <TextView
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:text="@string/dj_speed"
+	        android:textSize="28sp"/>
+        <TextView
+            android:id="@+id/tv_speed"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:layout_marginLeft="30dp"
+	        android:textSize="24sp"/>
+    </LinearLayout>
+    <LinearLayout 
+        android:layout_width = "match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:layout_marginLeft="30dp"
+        android:orientation="horizontal">
+        <TextView
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:text="@string/dj_rotation"
+	        android:textSize="28sp"/>
+        <TextView
+            android:id="@+id/tv_rotation"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:layout_marginLeft="30dp"
+	        android:textSize="24sp"/>
+    </LinearLayout>
+    
+    <LinearLayout 
+        android:layout_width = "match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:layout_marginLeft="30dp"
+        android:orientation="horizontal">
+        <TextView
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:text="@string/dj_can_update_select"
+	        android:textSize="28sp"/>
+        <Button
+            android:id="@+id/btn_mcu"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:layout_marginLeft="30dp"
+	        android:text="@string/dj_update_mcu"
+	        android:textSize="24sp"/>
+        
+        <Button
+            android:id="@+id/btn_flash"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:layout_marginLeft="30dp"
+	        android:text="@string/dj_update_flash"
+	        android:textSize="24sp"/>
+    </LinearLayout>
+    
+    <LinearLayout 
+        android:layout_width = "match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:layout_marginLeft="30dp"
+        android:orientation="horizontal">
+        <Button
+                android:id="@+id/btn_digital_eq"
+                android:layout_width="160dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="25dp"
+                android:layout_marginLeft="20dp"
+                android:layout_marginTop="35dp"
+                android:background="@drawable/air_btn_bg"
+                android:text="@string/dj_byd_digital_eq"
+                android:textSize="24sp"
+                android:textColor="@color/white"/>
+        
+        <Button
+                android:id="@+id/btn_aux_control"
+                android:layout_width="160dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="25dp"
+                android:layout_marginLeft="40dp"
+                android:layout_marginTop="35dp"
+                android:background="@drawable/air_btn_bg"
+                android:text="@string/dj_byd_aux_control"
+                android:textSize="24sp"
+                android:textColor="@color/white"/>
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/y180"
+    android:layout_marginTop="@dimen/y45"
+    android:background="@drawable/diagnosis_bg"
+    android:orientation="horizontal" >
+
+    <TextView
+        android:id="@+id/DiagSettingView"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/y50"
+        android:layout_marginTop="@dimen/y100"
+        android:textSize="@dimen/x40"
+        android:gravity="center"
+        android:textColor="#FF0000" />
+
+</LinearLayout>

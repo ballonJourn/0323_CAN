@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/CanCDPage"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg"
+    android:orientation="vertical" >
+    
+     <LinearLayout 
+         android:layout_width="match_parent"
+         android:layout_height="wrap_content"
+         android:orientation="horizontal"
+         android:layout_marginTop="30dp"
+         >
+        
+             <Button 
+             android:id="@+id/random"
+             android:layout_width="240dp"
+             android:layout_height="wrap_content"
+             android:text="@string/random"
+             android:textColor="@color/white"
+             android:layout_marginLeft="50dp"
+             android:background="@drawable/air_btn_black_bg"
+             android:textSize="25sp"
+             />
+              <Button 
+             android:id="@+id/repeat"
+             android:layout_width="240dp"
+             android:layout_height="wrap_content"
+             android:text="@string/repeat"
+             android:textColor="@color/white"
+             android:background="@drawable/air_btn_black_bg"
+             android:layout_marginLeft="50dp"
+             android:textSize="25sp"
+             />
+            
+     </LinearLayout>
+    
+    <LinearLayout 
+      android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+      	 android:layout_marginTop="20dp"
+      	 android:layout_marginLeft="50dp">
+        <TextView
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:text="@string/disk_1"
+            android:textSize="25sp"
+            android:textColor="@drawable/toyota_white_text"/>
+        
+        
+        <TextView
+	        android:id="@+id/disk1state"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:drawablePadding="10dp"
+	        android:drawableRight="@drawable/toggle_button_off"
+	        android:text="@string/disk_state"
+	        android:textColor="@drawable/toyota_white_text"
+	        android:textSize="25sp" />
+        
+         <TextView
+            android:id="@+id/change_status"
+            android:layout_width="280dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="130dp"
+            android:singleLine="true"
+            android:textSize="30sp"
+            android:textColor="@drawable/toyota_white_text"/>
+    </LinearLayout>
+    
+    <LinearLayout 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+      	android:layout_marginLeft="50dp"
+      	android:orientation="horizontal"
+        >
+        <TextView
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:text="@string/disk_2"
+            android:textSize="25sp"
+            android:textColor="@drawable/toyota_white_text"
+            />
+        
+        <TextView
+	        android:id="@+id/disk2state"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:drawablePadding="10dp"
+	        android:drawableRight="@drawable/toggle_button_off"
+	        android:text="@string/disk_state"
+	        android:textColor="@drawable/toyota_white_text"
+	        android:textSize="25sp" />
+        
+          <TextView
+	        android:id="@+id/singlestate"
+	        android:layout_width="150dp"
+	        android:layout_height="wrap_content"
+	        android:drawablePadding="10dp"
+	        android:textColor="@drawable/toyota_white_text"
+	        android:layout_marginLeft="50dp"
+	        android:textSize="30sp" />
+    </LinearLayout>
+    
+    <LinearLayout 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+      	android:layout_marginTop="15dp"
+      	android:layout_marginLeft="50dp"
+      	android:orientation="horizontal"
+        >
+        <TextView
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:text="@string/disk_3"
+            android:textSize="25sp"
+            android:textColor="@drawable/toyota_white_text"
+            />
+        
+        
+        <TextView
+	        android:id="@+id/disk3state"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:drawablePadding="10dp"
+	        android:drawableRight="@drawable/toggle_button_off"
+	        android:text="@string/disk_state"
+	        android:textColor="@drawable/toyota_white_text"
+	        android:textSize="25sp" />
+        
+         <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/disk_current_disk"
+            android:layout_marginLeft="50dp"
+            android:textSize="25sp" />
+         
+         <TextView
+            android:id="@+id/UsbCurrentDisk"
+            android:layout_width="wrap_content"
+            android:layout_marginLeft="15dp"
+            android:layout_height="wrap_content"
+            android:textSize="25sp" />
+        
+    </LinearLayout>
+    
+    <LinearLayout 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+      	android:layout_marginLeft="50dp"
+      	android:orientation="horizontal">
+        <TextView
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:text="@string/disk_4"
+            android:textSize="25sp"
+            android:textColor="@drawable/toyota_white_text"
+            />
+        
+        
+        <TextView
+	        android:id="@+id/disk4state"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:drawablePadding="10dp"
+	        android:drawableRight="@drawable/toggle_button_off"
+	        android:text="@string/disk_state"
+	        android:textColor="@drawable/toyota_white_text"
+	        android:textSize="25sp" />
+        <TextView
+	          android:layout_width="wrap_content"
+	          android:layout_height="30dp"
+	          android:layout_marginLeft="50dp"
+	          android:text="@string/cdTile"
+	          android:textSize="25sp" />
+        
+        <TextView
+            android:id="@+id/cdTitle"
+            android:layout_width="120dp"
+            android:layout_height="30dp"  
+            android:layout_marginLeft="15dp"
+            android:textSize="25sp" />
+          
+         
+    </LinearLayout>
+    
+    <LinearLayout 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+      	android:layout_marginLeft="50dp"
+      	android:orientation="horizontal"
+        >
+        <TextView
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:text="@string/disk_5"
+            android:textSize="25sp"
+            android:textColor="@drawable/toyota_white_text"
+            />
+        
+        
+        <TextView
+	        android:id="@+id/disk5state"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:drawablePadding="10dp"
+	        android:drawableRight="@drawable/toggle_button_off"
+	        android:text="@string/disk_state"
+	        android:textColor="@drawable/toyota_white_text"
+	        android:textSize="25sp" />
+         <TextView
+	          android:layout_width="wrap_content"
+	          android:layout_height="30dp"
+	          android:layout_marginLeft="50dp"
+	          android:text="@string/cdArist"
+	          android:textSize="25sp" />
+        
+        <TextView
+            android:id="@+id/cdArist"
+            android:layout_width="120dp"
+            android:layout_height="30dp"  
+            android:layout_marginLeft="15dp"
+            android:textSize="25sp" />
+
+    </LinearLayout>
+    
+     <LinearLayout 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+      	android:layout_marginLeft="50dp"
+      	android:orientation="horizontal">
+        <TextView
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:text="@string/disk_6"
+            android:textSize="25sp"
+            android:textColor="@drawable/toyota_white_text"
+            />
+        
+        <TextView
+	        android:id="@+id/disk6state"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:drawablePadding="10dp"
+	        android:drawableRight="@drawable/toggle_button_off"
+	        android:text="@string/disk_state"
+	        android:textColor="@drawable/toyota_white_text"
+	        android:textSize="25sp" />
+        <TextView
+	          android:layout_width="wrap_content"
+	          android:layout_height="30dp"
+	          android:layout_marginLeft="50dp"
+	          android:text="@string/disk_current_time"
+	          android:textSize="25sp" />
+        
+        <TextView
+            android:id="@+id/UsbCurrentTime"
+            android:layout_width="120dp"
+            android:layout_height="30dp"  
+            android:layout_marginLeft="15dp"
+            android:textSize="25sp" />
+    </LinearLayout>
+    
+        <LinearLayout 
+              android:id="@+id/lin1"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:layout_marginTop="34dp"
+              android:layout_alignParentBottom="true">
+            
+	        <Button
+	            android:id="@+id/UsbPlayBtn"
+	             android:layout_width="204dp"
+	            android:layout_height="83dp"
+	            android:layout_weight="1"
+	            android:background="@drawable/usb_play" />
+
+	         <Button
+	            android:id="@+id/UsbFRBtn"
+	            android:layout_width="204dp"
+	            android:layout_height="83dp"
+	            android:layout_weight="1"
+	            android:background="@drawable/usb_frbtn" />
+
+	         <Button
+	             android:id="@+id/UsbFFBtn"
+	             android:layout_width="178dp"
+	             android:layout_height="83dp"
+	             android:background="@drawable/usb_ffbtn" />
+	        
+	          <Button
+	            android:id="@+id/UsbFileUpBtn"
+	            android:layout_width="204dp"
+	            android:layout_height="83dp"
+	              android:layout_weight="1"
+	            android:background="@drawable/usb_fileup" />
+	
+	        <Button
+	            android:id="@+id/UsbFileDownBtn"
+	            android:layout_width="204dp"
+	            android:layout_height="83dp"
+	            android:layout_weight="1"
+	            android:background="@drawable/usb_filedown" />
+	        <Button
+	            android:id="@+id/UsbList"
+	            android:layout_width="204dp"
+	            android:layout_height="83dp"
+	            android:layout_weight="1"
+	            android:background="@drawable/usb_list" />
+      </LinearLayout>
+
+</LinearLayout>

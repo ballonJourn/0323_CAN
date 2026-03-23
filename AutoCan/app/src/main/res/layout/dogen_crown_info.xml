@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+    
+    <LinearLayout
+        android:layout_width = "match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/y40"
+        android:layout_marginLeft="@dimen/x30"
+        android:orientation="horizontal">
+        <TextView
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:text="@string/dj_speed"
+	        android:textSize="@dimen/x28"/>
+        <TextView
+            android:id="@+id/tv_speed"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:layout_marginLeft="@dimen/x30"
+	        android:textSize="@dimen/x24"/>
+    </LinearLayout>
+    
+    <LinearLayout 
+        android:layout_width = "match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/y40"
+        android:layout_marginLeft="@dimen/x30"
+        android:orientation="horizontal">
+        <TextView
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:text="@string/dj_rotation"
+	        android:textSize="@dimen/x28"/>
+        <TextView
+            android:id="@+id/tv_rotation"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:layout_marginLeft="@dimen/x30"
+	        android:textSize="@dimen/x24"/>
+    </LinearLayout>
+    
+    <LinearLayout 
+        android:layout_width = "match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/y40"
+        android:layout_marginLeft="@dimen/x30"
+        android:orientation="horizontal">
+        <Button
+                android:id="@+id/btn_rear_syslock"
+                android:layout_width="@dimen/x160"
+                android:layout_height="@dimen/x80"
+                android:layout_marginBottom="@dimen/y25"
+                android:layout_marginLeft="@dimen/x20"
+                android:layout_marginTop="@dimen/y35"
+                android:background="@drawable/air_btn_bg"
+                android:text="@string/dogen_crown_rear_syslock"
+                android:textSize="@dimen/x24"
+                android:textColor="@color/white"/>
+        
+        <Button
+                android:id="@+id/btn_rear_pic"
+                android:layout_width="@dimen/x160"
+				android:layout_height="@dimen/x80"
+                android:layout_marginBottom="@dimen/y25"
+                android:layout_marginLeft="@dimen/x40"
+                android:layout_marginTop="@dimen/y35"
+                android:background="@drawable/air_btn_bg"
+                android:text="@string/dogen_crown_rear_picture"
+                android:textSize="@dimen/x24"
+                android:textColor="@color/white"/>
+    </LinearLayout>
+    
+
+</LinearLayout>

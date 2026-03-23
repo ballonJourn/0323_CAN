@@ -1,0 +1,188 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent" >
+
+    <LinearLayout
+        android:id="@+id/linearLayout1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentRight="true" >
+
+        <Button
+            android:id="@+id/btn_play"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/canoilbtnselctoeex"
+            android:text="@string/bnr_jp_play"
+            android:textColor="#ffffffff"
+            android:textSize="25sp" /> 
+ 		<Button
+            android:id="@+id/btn_pause"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/canoilbtnselctoeex"
+            android:text="@string/bnr_jp_pause"
+            android:textColor="#ffffffff"
+            android:textSize="25sp" /> 
+        
+        
+        <Button
+            android:id="@+id/btn_pre"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/canoilbtnselctoeex"
+            android:text="@string/bnr_jp_pre"
+            android:textColor="#ffffffff"
+            android:textSize="25sp" />
+
+        <Button
+            android:id="@+id/btn_next"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/canoilbtnselctoeex"
+            android:text="@string/bnr_jp_next"
+            android:textColor="#ffffffff"
+            android:textSize="25sp" />
+
+        <Button
+            android:id="@+id/btn_quick_pre"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/canoilbtnselctoeex"
+            android:text="@string/bnr_jp_quick_pre"
+            android:textColor="#ffffffff"
+            android:textSize="25sp" />
+
+        <Button
+            android:id="@+id/btn_quick_next"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/canoilbtnselctoeex"
+            android:text="@string/bnr_jp_quick_next"
+            android:textColor="#ffffffff"
+            android:textSize="25sp" />
+
+        <Button
+            android:id="@+id/btn_cycle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/canoilbtnselctoeex"
+            android:text="@string/bnr_jp_cycle"
+            
+            android:textColor="#ffffffff"
+            android:textSize="25sp" />
+
+        <Button
+            android:id="@+id/btn_ramdom"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/canoilbtnselctoeex"
+            android:text="@string/bnr_jp_ramdom"
+            android:textColor="@color/white"
+            android:textSize="25sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/linearLayout1"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentRight="true"
+        android:layout_marginBottom="54dp" android:id="@+id/linearLayout2">
+
+        <TextView
+            android:id="@+id/tv_current_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/bnr_defalut_cur_time" 
+            android:layout_marginLeft="130dp"
+            android:textSize="25sp"/>
+
+        <ProgressBar
+                android:id="@+id/bar_time"
+                android:layout_marginLeft="50dp"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="550dp"
+                android:layout_height="30dp"  
+                android:layout_marginEnd="20dp"
+                android:background="@drawable/hondaprogressbackgrund"
+                android:max="100"
+                android:progress="50"
+                android:progressDrawable="@drawable/hondaoilprogress" />
+
+        <TextView
+            android:id="@+id/tv_all_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/bnr_default_all_time" 
+            android:textSize="25sp"/>
+
+    </LinearLayout>
+
+    
+    <TextView
+        android:id="@+id/tv_cd_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="141dp"
+        android:text="@string/bnr_jp_nodisk"
+        android:textSize="35sp" />
+
+    
+    
+     <com.hcn.autocan.View.MyTextView
+            android:id="@+id/tv_cd_song_msg"
+            android:layout_width="600dp"
+            android:layout_height="wrap_content"
+       	 	android:layout_alignParentTop="true"
+        	android:layout_centerHorizontal="true"
+       		 android:layout_marginTop="241dp" 
+       		 android:gravity="center_horizontal" 
+            style="@style/AudioFileInfoOverlayText" 
+            android:ellipsize="marquee"
+            android:marqueeRepeatLimit="marquee_forever"
+            android:singleLine="true" 
+            android:textSize="30dp"
+                         />
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/layout_song"
+        android:layout_above="@+id/linearLayout2"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="31dp" >
+
+          <TextView
+            android:id="@+id/tv_cur_song"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/bnr_default_song"
+            android:textSize="25sp" />
+        <TextView
+            android:id="@+id/textView1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/bnr_default_clip"
+            android:textSize="25sp" />
+
+        <TextView
+            android:id="@+id/tv_all_song"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/bnr_default_song"
+            android:textSize="25sp" />
+    </LinearLayout>
+
+</RelativeLayout>

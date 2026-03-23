@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+    
+    <LinearLayout 
+	android:layout_width="match_parent"
+	android:layout_height="wrap_content">
+    
+	    <TextView android:id="@+id/current_radio"
+	        android:layout_width="400dp"
+	        android:layout_height="150dp"
+	        android:textSize="80sp"
+	        android:gravity="center"
+	        android:layout_marginLeft="50dp"
+	        android:layout_marginTop="50dp"
+	        android:textColor="@color/white"/>
+	    
+	    <TextView android:id="@+id/frep_brand"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:text="@string/fm"
+	        android:textSize="50sp"/>
+	    
+	    <Button android:id="@+id/seek_up"
+	        android:layout_width="80dp"
+	        android:layout_height="80dp"
+	        android:layout_marginLeft="50dp"
+	        android:background="@drawable/btn_eq_left"
+	        />
+	    
+	      <Button android:id="@+id/seek_down"
+	        android:layout_width="80dp"
+	        android:layout_height="80dp"
+	        android:layout_marginLeft="30dp"
+	        android:background="@drawable/btn_eq_right"
+	        />
+	      
+	      <LinearLayout android:layout_width="150dp"
+	          android:layout_height="wrap_content"
+	          android:layout_marginLeft="50dp"
+	          android:orientation="vertical">
+	          
+	            <TextView android:id="@+id/turn_state"
+	              android:layout_width="match_parent"
+	              android:layout_height="wrap_content"
+	              android:textColor="@color/white"
+	              android:layout_marginTop="50dp"
+	              android:textSize="30sp"
+	              /> 
+	              
+	          <TextView android:id="@+id/st"
+	              android:layout_width="match_parent"
+	              android:layout_height="wrap_content"
+	              android:layout_marginTop="30dp"
+	              android:textColor="@color/white"
+	              android:textSize="20sp"                          
+	              /> 
+	              
+	             <TextView android:id="@+id/am_st"
+	              android:layout_width="match_parent"
+	              android:layout_height="wrap_content"
+	              android:layout_marginTop="10dp"
+	              android:textColor="@color/white"
+	              android:textSize="20sp"                                                      
+	              /> 
+	          </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="60dp"
+		android:gravity="center_vertical">
+
+		<Button
+			android:id="@+id/brand_btn"
+			android:layout_width="200dp"
+			android:layout_height="80dp"
+			android:layout_marginLeft="30dp"
+			android:layout_marginRight="20dp"
+			android:background="@drawable/air_btn_black_bg"
+			android:text="@string/xbs_honda_radio_band_switch"
+			android:textColor="@color/white"
+			android:textSize="25sp" />
+
+		<Button
+			android:id="@+id/preset_scan"
+			android:layout_width="200dp"
+			android:layout_height="100dp"
+			android:background="@drawable/air_btn_bg"
+			android:text="@string/preset_scan"
+			android:textColor="@color/white"
+			android:textSize="25sp"/>
+         
+
+
+         <Button android:id="@+id/scan"
+				android:layout_width="200dp"
+				android:layout_height="100dp"
+				android:layout_marginLeft="15dp"
+				android:layout_marginRight="15dp"
+            	android:textColor="@color/white"
+            	android:text="@string/scan"
+            	android:textSize="25sp"
+            	android:background="@drawable/air_btn_bg"/>
+         
+           <Button android:id="@+id/auto_store"
+				android:layout_width="200dp"
+				android:layout_height="100dp"
+            	android:textColor="@color/white"
+            	android:text="@string/auto_store"
+            	android:textSize="25sp"
+            	android:background="@drawable/air_btn_bg"/>
+        
+        </LinearLayout>
+
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_marginTop="30dp"
+		>
+		<Button android:id="@+id/preset1"
+				android:layout_weight="1"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:background="@drawable/opel_button1"
+				android:textColor="@color/white"
+				android:textSize="50sp"
+		/>
+
+		<Button
+			android:id="@+id/preset2"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:background="@drawable/opel_button1"
+			android:textColor="@color/white"
+			android:textSize="50sp" />
+
+		<Button
+			android:id="@+id/preset3"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_weight="1"
+			android:background="@drawable/opel_button1"
+			android:textColor="@color/white"
+			android:textSize="50sp" />
+
+		<Button
+			android:id="@+id/preset4"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_weight="1"
+			android:background="@drawable/opel_button1"
+			android:textColor="@color/white"
+			android:textSize="50sp" />
+
+		<Button
+			android:id="@+id/preset5"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_weight="1"
+			android:background="@drawable/opel_button1"
+			android:textColor="@color/white"
+			android:textSize="50sp" />
+
+		<Button android:id="@+id/preset6"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:background="@drawable/opel_button1"
+				android:layout_weight="1"
+				android:textColor="@color/white"
+				android:textSize="50sp"
+		/>
+
+
+	</LinearLayout>
+
+</LinearLayout>

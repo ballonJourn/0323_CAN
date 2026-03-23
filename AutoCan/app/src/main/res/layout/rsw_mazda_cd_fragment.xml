@@ -1,0 +1,156 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:ignore="MissingDefaultResource"
+    android:orientation="horizontal">
+
+
+    <LinearLayout
+        android:layout_weight="1"
+        android:layout_width="0dp"
+        android:paddingStart="@dimen/x50"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/y60"
+            android:gravity="center"
+            android:text="@string/whether_to_display_double_quotes"
+            android:textSize="@dimen/x30" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/y60"
+            android:gravity="center"
+            android:text="@string/whether_to_display_single_quotes"
+            android:textSize="@dimen/x30" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/y60"
+            android:gravity="center"
+            android:text="@string/whether_to_display_decimal_point"
+            android:textSize="@dimen/x30" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/y60"
+            android:gravity="center"
+            android:text="@string/whether_to_display_RDM"
+            android:textSize="@dimen/x30" />
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/y60"
+            android:gravity="center"
+            android:text="@string/whether_to_display_RPT"
+            android:textSize="@dimen/x30" />
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/y60"
+            android:gravity="center"
+            android:text="@string/whether_to_display_ST"
+            android:textSize="@dimen/x30" />
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/y60"
+            android:gravity="center"
+            android:text="@string/whether_to_display_USB"
+            android:textSize="@dimen/x30" />
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/whether_to_display_DISC_IN"
+            android:textSize="@dimen/x30" />
+
+
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_weight="1"
+        android:layout_width="0dp"
+        android:paddingStart="@dimen/x100"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/display_double_quotes"
+            android:layout_width="@dimen/x120"
+            android:layout_height="@dimen/y60"
+            android:gravity="center"
+            android:text="@string/not_show"
+            android:textSize="@dimen/x23" />
+
+        <Button
+            android:id="@+id/display_single_quotes"
+            android:layout_width="@dimen/x120"
+            android:layout_height="@dimen/y60"
+            android:gravity="center"
+            android:text="@string/not_show"
+            android:textSize="@dimen/x23" />
+
+
+        <Button
+            android:id="@+id/display_decimal_point"
+            android:layout_width="@dimen/x120"
+            android:layout_height="@dimen/y60"
+            android:gravity="center"
+            android:text="@string/not_show"
+            android:textSize="@dimen/x23" />
+
+
+        <Button
+            android:id="@+id/display_RDM"
+            android:layout_width="@dimen/x120"
+            android:layout_height="@dimen/y60"
+            android:gravity="center"
+            android:text="@string/not_show"
+            android:textSize="@dimen/x23" />
+
+        <Button
+            android:id="@+id/display_RPT"
+            android:layout_width="@dimen/x120"
+            android:layout_height="@dimen/y60"
+            android:gravity="center"
+            android:text="@string/not_show"
+            android:textSize="@dimen/x23" />
+
+
+        <Button
+            android:id="@+id/display_ST"
+            android:layout_width="@dimen/x120"
+            android:layout_height="@dimen/y60"
+            android:gravity="center"
+            android:text="@string/not_show"
+            android:textSize="@dimen/x23" />
+        <Button
+            android:id="@+id/display_USB"
+            android:layout_width="@dimen/x120"
+            android:layout_height="@dimen/y60"
+            android:gravity="center"
+            android:text="@string/not_show"
+            android:textSize="@dimen/x23" />
+        <Button
+            android:id="@+id/display_DISC_IN"
+            android:layout_width="@dimen/x120"
+            android:layout_height="@dimen/y60"
+            android:gravity="center"
+            android:text="@string/not_show"
+            android:textSize="@dimen/x23" />
+
+    </LinearLayout>
+
+
+
+</LinearLayout>

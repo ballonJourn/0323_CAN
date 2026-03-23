@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/oilbg"
+    android:padding="@dimen/x15">
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/y360"
+        android:fadeScrollbars="false">
+        <LinearLayout
+            android:id="@+id/diagram_list"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"/>
+    </HorizontalScrollView>
+
+    <TextView
+        android:id="@+id/diagram_title"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/y35"
+        android:textSize="@dimen/x28"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/y10"/>
+
+</LinearLayout>

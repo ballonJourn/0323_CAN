@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+    
+    <LinearLayout 
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/y60"
+        android:layout_marginTop="@dimen/y20"
+        android:layout_marginLeft="@dimen/x30">
+        <TextView
+            android:layout_width="@dimen/x190"
+            android:layout_height="@dimen/y60"
+            android:textSize="@dimen/x24"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:text="@string/oudi_media_state"/>
+        <TextView
+            android:id="@+id/tv_media_state"
+            android:layout_width="@dimen/x120"
+            android:layout_height="@dimen/y60"
+            android:textSize="@dimen/x24"
+            android:gravity="center"
+            android:textColor="@color/white"/>
+    </LinearLayout>
+    
+    <LinearLayout 
+        android:id="@+id/layout_FM"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/y400"
+        android:layout_marginTop="@dimen/y100"
+        android:orientation="vertical"
+        android:paddingLeft="@dimen/x60"
+        android:visibility="gone"
+        >
+        <TextView
+            android:id="@+id/oudi_band"
+            android:layout_width="@dimen/x200"
+            android:layout_height="@dimen/y80"
+            android:textSize="@dimen/x42"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:text="@string/oudi_fm1"/>
+        
+        <LinearLayout 
+	        android:layout_width = "match_parent"
+	        android:layout_height="wrap_content"
+	        android:layout_marginTop="@dimen/y30"
+	        android:layout_marginLeft="@dimen/x30"
+	        android:orientation="horizontal">
+        <TextView
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:text="@string/oudi_current_preset"
+	        android:textSize="@dimen/x32"/>
+        <TextView
+            android:id="@+id/tv_preset"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:layout_marginLeft="@dimen/x30"
+	        android:textSize="@dimen/x32"/>
+    </LinearLayout>
+        
+        <LinearLayout 
+        android:layout_width = "match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/y40"
+        android:layout_marginLeft="@dimen/x30"
+        android:orientation="horizontal">
+        <TextView
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:text="@string/oudi_current_freq"
+	        android:textSize="@dimen/x32"/>
+        <TextView
+            android:id="@+id/tv_freq"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:layout_marginLeft="@dimen/x30"
+	        android:textSize="@dimen/x32"/>
+    </LinearLayout>
+    
+        <LinearLayout 
+        android:layout_width = "match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/y40"
+        android:layout_marginLeft="@dimen/x30"
+        android:orientation="horizontal">
+        <Button
+            android:id="@+id/tuner_Prev"
+            android:layout_width="@dimen/x204"
+            android:layout_height="@dimen/y80"
+            android:background="@drawable/usb_frbtn" />
+
+        <Button
+            android:id="@+id/tuner_Next"
+            android:layout_width="@dimen/x204"
+            android:layout_height="@dimen/y80"
+            android:layout_marginLeft="@dimen/x30"
+            android:background="@drawable/usb_ffbtn" />
+    </LinearLayout>
+        
+    </LinearLayout>
+    
+    <LinearLayout 
+        android:id="@+id/layout_CD"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/y400"
+        android:layout_marginTop="@dimen/y100"
+        android:visibility="gone"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/x30"
+            android:layout_marginTop="@dimen/y40"
+            android:orientation="horizontal" >
+
+            <ImageView
+                android:layout_width="@dimen/x174"
+                android:layout_height="@dimen/y260"
+                android:background="@drawable/cd_img" />
+
+            <LinearLayout
+                android:layout_width="@dimen/x160"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="@dimen/x60"
+                android:orientation="vertical" >
+
+                <TextView
+                    android:id="@+id/cd1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/y10"
+                    android:textSize="@dimen/x24" />
+
+                <TextView
+                    android:id="@+id/cd2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/y10"
+                    android:textSize="@dimen/x24" />
+
+                <TextView
+                    android:id="@+id/cd3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/y10"
+                    android:textSize="@dimen/x24" />
+
+                <TextView
+                    android:id="@+id/cd4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/y10"
+                    android:textSize="@dimen/x24" />
+
+                <TextView
+                    android:id="@+id/cd5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/y10"
+                    android:textSize="@dimen/x24" />
+
+                <TextView
+                    android:id="@+id/cd6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/y10"
+                    android:textSize="@dimen/x24" />
+            </LinearLayout>
+            
+            <LinearLayout
+                android:layout_width="@dimen/x340"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="@dimen/x50"
+                android:orientation="vertical" >
+                	<TextView
+                    android:id="@+id/tv_currentCD"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/y25"
+                    android:textSize="@dimen/x34" />
+
+                <TextView
+                    android:id="@+id/tv_currentSong"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/y25"
+                    android:textSize="@dimen/x34" />
+
+                <TextView
+                    android:id="@+id/tv_state"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/y25"
+                    android:textSize="@dimen/x34" />
+
+                </LinearLayout>
+            
+        </LinearLayout>
+        
+        <LinearLayout 
+	        android:layout_width = "match_parent"
+	        android:layout_height="wrap_content"
+	        android:layout_marginTop="@dimen/y25"
+	        android:layout_marginLeft="@dimen/x30"
+	        android:orientation="horizontal">
+        
+            <TextView
+	            android:id="@+id/tv_current_time"
+		        android:layout_width="wrap_content"
+		        android:layout_height="wrap_content"
+		        android:layout_marginLeft="@dimen/x30"
+		        android:textSize="@dimen/x32"/>
+            
+        <Button
+            android:id="@+id/cd_Prev"
+            android:layout_width="@dimen/x204"
+            android:layout_height="@dimen/y80"
+            android:layout_marginLeft="@dimen/x380"
+            android:background="@drawable/usb_frbtn" />
+
+        <Button
+            android:id="@+id/cd_Next"
+            android:layout_width="@dimen/x204"
+            android:layout_height="@dimen/y80"
+            android:layout_marginLeft="@dimen/x30"
+            android:layout_marginRight="@dimen/x30"
+            android:background="@drawable/usb_ffbtn" />
+    </LinearLayout>
+        
+    </LinearLayout>
+
+</FrameLayout>

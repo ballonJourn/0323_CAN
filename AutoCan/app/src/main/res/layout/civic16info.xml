@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" >
+
+    <LinearLayout
+        android:id="@+id/lifeofoil"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/y100"
+        android:gravity="center_horizontal" >
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/honda_LifeOfOil"
+            android:textSize="@dimen/x40" />
+
+        <TextView
+            android:id="@+id/oillifevalue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/x20"
+            android:textSize="@dimen/x40" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_gravity="center"
+        android:layout_marginTop="@dimen/y200"
+        android:layout_below="@id/lifeofoil" >
+
+        <ImageView
+            android:id="@+id/reset"
+            android:layout_width="@dimen/x330"
+            android:layout_height="@dimen/y72"
+            android:src="@drawable/btn_civici16" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            
+            android:gravity="center"
+            android:text="@string/Reset"
+            android:textSize="@dimen/x40" />
+    </FrameLayout>
+
+</RelativeLayout>

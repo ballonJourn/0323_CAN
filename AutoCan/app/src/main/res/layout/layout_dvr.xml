@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/x270"
+    android:layout_height="@dimen/y360"
+    android:orientation="vertical"
+    android:background="#405E5E5E">
+
+    <Button
+        android:id="@+id/btn_close"
+        android:layout_width="@dimen/x50"
+        android:layout_height="@dimen/y50"
+        android:background="@drawable/sync_icon_144"
+        android:layout_gravity="end"/>
+
+    <TextView
+    android:id="@+id/video_record"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/y10"
+    android:layout_marginLeft="@dimen/x15"
+    android:layout_marginRight="@dimen/x5"
+    android:layout_marginTop="@dimen/y10"
+    android:drawablePadding="10dp"
+    android:drawableRight="@drawable/toggle_button_off"
+    android:text="@string/video_record"
+    android:textColor="@drawable/toyota_white_text"
+    android:textSize="@dimen/x25"/>
+    <TextView
+        android:id="@+id/sound_record"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/y5"
+        android:layout_marginLeft="@dimen/x15"
+        android:layout_marginRight="@dimen/x5"
+        android:layout_marginTop="@dimen/y5"
+        android:drawablePadding="10dp"
+        android:drawableRight="@drawable/toggle_button_off"
+        android:text="@string/sound_record"
+        android:textColor="@drawable/toyota_white_text"
+        android:textSize="@dimen/x25"/>
+    <Button
+    android:id="@+id/photogragh"
+    android:layout_width="@dimen/x200"
+    android:layout_height="@dimen/y60"
+    android:layout_marginBottom="@dimen/y5"
+    android:layout_marginLeft="@dimen/x15"
+    android:layout_marginRight="@dimen/x15"
+    android:layout_marginTop="@dimen/y5"
+    android:background="@drawable/canoilbtnselctoeex"
+    android:text="@string/photogragh"
+    android:textColor="#ffffffff"
+    android:paddingBottom="@dimen/x10"
+    android:textSize="@dimen/x22"
+    android:visibility="visible" />
+    <Button
+        android:id="@+id/format"
+        android:layout_width="@dimen/x200"
+        android:layout_height="@dimen/y60"
+        android:layout_marginBottom="@dimen/y5"
+        android:layout_marginLeft="@dimen/x15"
+        android:layout_marginRight="@dimen/x15"
+        android:layout_marginTop="@dimen/y5"
+        android:background="@drawable/canoilbtnselctoeex"
+        android:text="@string/format_memory_card"
+        android:textColor="#ffffffff"
+        android:paddingBottom="@dimen/x10"
+        android:textSize="@dimen/x22"
+        android:visibility="visible" />
+    <Button
+        android:id="@+id/circle_time"
+        android:layout_width="@dimen/x200"
+        android:layout_height="@dimen/y60"
+        android:layout_marginBottom="@dimen/y5"
+        android:layout_marginLeft="@dimen/x15"
+        android:layout_marginRight="@dimen/x15"
+        android:layout_marginTop="@dimen/y5"
+        android:background="@drawable/canoilbtnselctoeex"
+        android:text="@string/recording_circle_time"
+        android:textColor="#ffffffff"
+        android:paddingBottom="@dimen/x10"
+        android:textSize="@dimen/x22"
+        android:visibility="visible" />
+</LinearLayout>

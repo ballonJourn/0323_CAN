@@ -1,0 +1,1203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/radarview_layout_frame"
+    android:layout_width="720dp"
+    android:layout_height="fill_parent"
+    android:layout_marginTop="0dp" >
+
+    <RelativeLayout
+        android:id="@+id/dynamicbackcarpage"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_marginTop="80dp" >
+
+        <FrameLayout
+            android:layout_width="768dp"
+            android:layout_height="fill_parent" >
+
+            <SurfaceView
+                android:id="@+id/dynamicbackcarView"
+                android:layout_width="768dp"
+                android:layout_height="fill_parent"
+                android:layout_marginTop="115dp"
+                android:fitsSystemWindows="false" />
+        </FrameLayout>
+    </RelativeLayout>
+
+    <!-- android:background="@android:color/transparent" -->
+
+    <RelativeLayout
+        android:id="@+id/rav4_prado"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clickable="true"
+        android:visibility="gone" >
+        
+       <LinearLayout
+            android:id="@+id/rav4_prado_bottom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:visibility="gone"
+            android:layout_marginBottom="110dp" >
+
+            <Button
+                android:id="@+id/btn_rav4_prado_left_bottom"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="150dp" />
+
+            <Button
+                android:id="@+id/btn_rav4_prado_left_mid_bottom"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:visibility="invisible"
+                android:layout_height="150dp"/>
+            
+           <Button
+                android:id="@+id/btn_rav4_prado_right_mid_bottom"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="150dp"/>
+
+            <Button
+                android:id="@+id/btn_rav4_prado_right_bottom"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="150dp" />
+
+           <Button
+               android:id="@+id/btn_360_all_view"
+               android:layout_width="0dp"
+               android:layout_weight="1"
+               android:layout_height="150dp"
+               android:visibility="gone"/>
+        </LinearLayout>
+    </RelativeLayout>
+
+        <RelativeLayout
+        android:id="@+id/rav4_prado_avm"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clickable="true"
+        android:visibility="gone" >
+
+        <RelativeLayout
+            android:id="@+id/rav4_prado_avm_bottom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="12dp" >
+
+            <Button
+                android:id="@+id/btn_rav4_prado_avm_left_bottom"
+                android:layout_width="155dp"
+                android:layout_height="100dp"
+                android:layout_alignParentLeft="true" />
+
+            <Button
+                android:id="@+id/btn_rav4_prado_avm_mid_bottom"
+                android:layout_width="170dp"
+                android:layout_height="100dp"
+                android:layout_marginLeft="550dp" />
+
+            <Button
+                android:id="@+id/btn_rav4_prado_avm_right_bottom"
+                android:layout_width="155dp"
+                android:layout_height="100dp"
+                android:layout_alignParentRight="true" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rav4_prado_avm_top"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true" >
+
+            <Button
+                android:id="@+id/btn_rav4_prado_avm_left_top"
+                android:layout_width="155dp"
+                android:layout_height="100dp"
+                android:layout_alignParentLeft="true" />
+
+            <Button
+                android:id="@+id/btn_rav4_prado_avm_mid_top"
+                android:layout_width="170dp"
+                android:layout_height="100dp"
+                android:layout_marginLeft="550dp" />
+
+            <Button
+                android:id="@+id/btn_rav4_prado_avm_right_top"
+                android:layout_width="155dp"
+                android:layout_height="100dp"
+                android:layout_alignParentRight="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/radar_right_show_layout"
+        android:layout_width="720dp"
+        android:layout_height="fill_parent"
+        android:layout_marginTop="125dp"
+        android:visibility="invisible"
+          >
+
+        <ImageView
+            android:id="@+id/radarbg"
+            android:layout_width="210dp"
+            android:layout_marginTop="22dp"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentTop="true"
+            android:src="@drawable/radar_rightbg" />
+
+        <ImageView
+            android:id="@+id/radarbgfull"
+            android:layout_marginTop="22dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/radar_bg" />
+
+        <com.hcn.autocan.View.RadarView
+            android:id="@+id/radarview"
+            android:layout_width="200dp"
+            android:layout_height="600dp"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="92dp" />
+
+        <ImageButton
+            android:id="@+id/mute_switch"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_toRightOf="@+id/park_switch"
+            android:background="@android:color/transparent"
+            android:src="@drawable/muteoffselector"
+            android:visibility="invisible" />
+
+        <ImageButton
+            android:id="@+id/park_switch"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:src="@drawable/parkstandselector"
+            android:visibility="gone" />
+
+        <ImageButton
+            android:id="@+id/btn_hide_right_radar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="235dp"
+            android:layout_marginRight="-15dp"
+            android:layout_toLeftOf="@+id/radarbg"
+            android:background="@android:color/transparent"
+            android:src="@drawable/radarrightbtn" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/radar_right_hide_layout" 
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:gravity="right"
+        android:visibility="invisible" >
+
+        <ImageButton
+            android:id="@+id/btn_show_right_radar"
+            android:layout_marginTop="364dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_marginRight="50dp"
+            android:layout_centerVertical="true"
+            android:background="@android:color/transparent"
+            android:src="@drawable/radarleftbtn" />
+    </RelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/videoview_dz"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="@drawable/dz_camera_bk"
+        android:orientation="vertical"
+        android:visibility="invisible" >
+
+        <ImageButton
+            android:id="@+id/camera_exit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="0dp"
+            android:layout_marginLeft="0dp"
+            android:layout_marginTop="35dp"
+            android:background="#00000000"
+            android:src="@drawable/dz_camera_exit" />
+
+        <ImageButton
+            android:id="@+id/camera_standard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="0dp"
+            android:layout_marginLeft="0dp"
+            android:layout_marginTop="10dp"
+            android:background="#00000000"
+            android:src="@drawable/dz_camera_standard" />
+
+        <ImageButton
+            android:id="@+id/camera_border"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="0dp"
+            android:layout_marginLeft="0dp"
+            android:layout_marginTop="10dp"
+            android:background="#00000000"
+            android:src="@drawable/dz_camera_border" />
+
+        <ImageButton
+            android:id="@+id/camera_elevation"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="0dp"
+            android:layout_marginLeft="0dp"
+            android:layout_marginTop="10dp"
+            android:background="#00000000"
+            android:src="@drawable/dz_camera_elevation" />
+
+        <ImageButton
+            android:id="@+id/camera_wide_angle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="0dp"
+            android:layout_marginLeft="0dp"
+            android:layout_marginTop="10dp"
+            android:background="#00000000"
+            android:src="@drawable/dz_camera_wide_angle" />
+
+        <ImageButton
+            android:id="@+id/camera_tone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="0dp"
+            android:layout_marginLeft="0dp"
+            android:layout_marginTop="10dp"
+            android:background="#00000000"
+            android:src="@drawable/dz_camera_tone" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/videotone_dz"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:visibility="invisible" >
+
+        <LinearLayout
+            android:id="@+id/videotone_dz_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginLeft="0dp"
+            android:layout_marginTop="0dp"
+            android:background="@drawable/dz_camera_bk"
+            android:orientation="vertical"
+            android:visibility="visible" >
+
+            <ImageButton
+                android:id="@+id/camera_return"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginTop="60dp"
+                android:background="#00000000"
+                android:src="@drawable/dz_camera_return" />
+
+            <ImageButton
+                android:id="@+id/camera_brightness"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginTop="40dp"
+                android:background="#00000000"
+                android:src="@drawable/dz_camera_brightness" />
+
+            <ImageButton
+                android:id="@+id/camera_chroma"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginTop="50dp"
+                android:background="#00000000"
+                android:src="@drawable/dz_camera_chroma" />
+
+            <ImageButton
+                android:id="@+id/camera_contrast_ratio"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginTop="50dp"
+                android:background="#00000000"
+                android:src="@drawable/dz_camera_contrast_ratio" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/videotone_dz_pro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="visible" >
+
+            <SeekBar
+                android:id="@+id/seekBar_brightness"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="53dp"
+                android:layout_marginTop="170dp"
+                android:maxHeight="5.0dip"
+                android:minHeight="5.0dip"
+                android:paddingBottom="16dp"
+                android:paddingEnd="20dp"
+                android:paddingStart="20dp"
+                android:paddingTop="16dp"
+                android:progressDrawable="@drawable/vw_seekbar" />
+
+            <SeekBar
+                android:id="@+id/seekBar_chroma"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="53dp"
+                android:layout_marginTop="50dp"
+                android:maxHeight="5.0dip"
+                android:minHeight="5.0dip"
+                android:paddingBottom="16dp"
+                android:paddingEnd="20dp"
+                android:paddingStart="20dp"
+                android:paddingTop="16dp"
+                android:progressDrawable="@drawable/vw_seekbar" />
+
+            <SeekBar
+                android:id="@+id/seekBar_contrast_ratio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="53dp"
+                android:layout_marginTop="50dp"
+                android:maxHeight="5.0dip"
+                android:minHeight="5.0dip"
+                android:paddingBottom="16dp"
+                android:paddingEnd="20dp"
+                android:paddingStart="20dp"
+                android:paddingTop="16dp"
+                android:progressDrawable="@drawable/vw_seekbar" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/honda_video_mode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:visibility="gone" >
+
+        <ImageView
+            android:id="@+id/honda_video_normal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/btn_civici16_normal" />
+
+        <ImageView
+            android:id="@+id/honda_video_overlook"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/btn_civici16_overlook" />
+
+        <ImageView
+            android:id="@+id/honda_video_wide"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/btn_civici16_wide" />
+
+        <ImageView
+            android:id="@+id/honda_video_allwide"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/btn_civici16_allwide" />
+    </LinearLayout>
+    
+    <LinearLayout
+        android:id="@+id/frlr_360_video"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:visibility="gone" >
+        <ImageView
+            android:id="@+id/a360_front"
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:contentDescription="@string/app_name"
+            android:src="@drawable/a360_front" />
+		<ImageView
+            android:id="@+id/a360_rear"
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:contentDescription="@string/app_name"
+            android:src="@drawable/a360_rear" />
+		<ImageView
+            android:id="@+id/a360_left"
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:contentDescription="@string/app_name"
+            android:src="@drawable/a360_left" />
+		<ImageView
+            android:id="@+id/a360_right"
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:contentDescription="@string/app_name"
+            android:src="@drawable/a360_right" />
+		<ImageView
+            android:id="@+id/a360_home"
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:contentDescription="@string/app_name"
+            android:src="@drawable/a360_home" />
+    </LinearLayout>
+
+    <RelativeLayout
+        android:id="@+id/ford12_active_park"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="invisible" >
+
+        <ImageView
+            android:id="@+id/left_image"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="50dp"
+            android:layout_marginTop="20dp"/>
+
+        <ImageView
+            android:id="@+id/right_image"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_marginRight="50dp"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:id="@+id/mainText"
+            android:layout_width="600dp"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_toLeftOf="@id/right_image"
+            android:layout_toRightOf="@id/left_image"
+            android:gravity="center_horizontal"
+            android:padding="20dp"
+            android:textSize="30sp" />
+
+        <TextView
+            android:id="@+id/msgbox"
+            android:layout_width="400dp"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:background="@drawable/ford_msg_bk"
+            android:drawableTop="@drawable/ford_warn_yellow"
+            android:gravity="center_horizontal"
+            android:padding="20dp"
+            android:textSize="30sp"
+            android:visibility="invisible" />
+    </RelativeLayout>
+ 		<ImageButton
+            android:id="@+id/camera_change"
+            android:layout_width="160dp"
+            android:layout_height="89dp"
+            android:visibility="gone"
+            android:layout_marginLeft="590dp" 
+            android:layout_marginTop="740dp"
+            android:background="#00000000"
+            android:src="@drawable/cam_vertical" />
+ 		<ImageButton
+            android:id="@+id/camera_close"
+            android:layout_width="100dp"
+            android:layout_height="60dp"  
+            android:layout_marginLeft="650dp" 
+            android:layout_marginTop="90dp"
+            android:background="#00000000"
+            android:visibility="gone"
+            android:src="@drawable/dz_camera_exit" />
+
+    <ScrollView
+        android:layout_width="300dp"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="30dp"
+        android:scrollbars="none"
+        android:orientation="vertical"
+        android:visibility="gone">
+        <!-- Kia 360 menu begin -->
+        <LinearLayout
+            android:id="@+id/layout_kia_360"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:id="@+id/layout_kia_page1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <Button
+                    android:id="@+id/kia_po1"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/kia_po_front"
+                    android:textSize="24sp"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/kia_po2"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/kia_front"
+                    android:textSize="24sp"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/kia_po3"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/kia_front_left"
+                    android:textSize="24sp"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/kia_po4"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/kia_front_right"
+                    android:textSize="24sp"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/kia_po5"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/kia_rear_front"
+                    android:textSize="18sp"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/kia_po6"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/kia_po_rear"
+                    android:textSize="24sp"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/kia_po7"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/kia_rear_rear"
+                    android:textSize="18sp"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/kia_po8"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/kia_rear_left"
+                    android:textSize="24sp"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/kia_po9"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/kia_rear_right"
+                    android:textSize="24sp"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/kia_poA"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/kia_rear_down"
+                    android:textSize="24sp"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/kia_poB"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/kia_front_left_right"
+                    android:textSize="24sp"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/kia_poC"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/kia_po_rear"
+                    android:textSize="24sp"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/kia_poD"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/panorama_front_downview"
+                    android:textSize="24sp"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/kia_poE"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/panorama_front_sideview"
+                    android:textSize="24sp"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/kia_poF"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/panorama_back_downview"
+                    android:textSize="24sp"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/kia_p10"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/panorama_back_sideview"
+                    android:textSize="24sp"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/kia_p80"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/zoomed_view"
+                    android:textSize="24sp"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/kia_p81"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/peugoet_quanjing_large"
+                    android:textSize="24sp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layout_kia_page2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <Button
+                    android:id="@+id/kia_set1"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/kia_rear_park_guide"
+                    android:textSize="24sp" />
+
+                <Button
+                    android:id="@+id/kia_set2"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/kia_park_distance_warn"
+                    android:textSize="24sp" />
+
+                <Button
+                    android:id="@+id/kia_set3"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/canoilbtnselctoeex"
+                    android:text="@string/kia_front_view_mode"
+                    android:textSize="18sp" />
+
+                <Button
+                    android:id="@+id/kia_set4"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/canoilbtnselctoeex"
+                    android:text="@string/kia_rear_view_mode"
+                    android:textSize="18sp" />
+                <Button
+                    android:id="@+id/kia_set5"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/canoilbtnselctoeex"
+                    android:text="@string/str_top_parking_guidance"
+                    android:textSize="18sp" />
+                <Button
+                    android:id="@+id/kia_set6"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/canoilbtnselctoeex"
+                    android:text="@string/zoomed_view"
+                    android:textSize="18sp" />
+                <Button
+                    android:id="@+id/kia_set7"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/canoilbtnselctoeex"
+                    android:text="@string/ODB_Normal"
+                    android:textSize="18sp" />
+                <Button
+                    android:id="@+id/kia_set8"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/canoilbtnselctoeex"
+                    android:text="@string/peugoet_quanjing_large"
+                    android:textSize="18sp" />
+
+                <Button
+                    android:id="@+id/kia_page2_back"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/canoilbtnselctoeex"
+                    android:text="@string/kia_po_back"
+                    android:textSize="24sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layout_kia_page3_front"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <Button
+                    android:id="@+id/kia_3f_1"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/kia_fv_all"
+                    android:textSize="24sp" />
+
+                <Button
+                    android:id="@+id/kia_3f_2"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/kia_fv_front"
+                    android:textSize="24sp" />
+
+                <Button
+                    android:id="@+id/kia_3f_3"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/kia_fv_front_left"
+                    android:textSize="24sp" />
+
+                <Button
+                    android:id="@+id/kia_3f_4"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/kia_fv_front_right"
+                    android:textSize="24sp" />
+                <Button
+                    android:id="@+id/kia_3f_5"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/front_overlook"
+                    android:textSize="24sp" />
+                <Button
+                    android:id="@+id/kia_3f_6"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/front_left_right_view"
+                    android:textSize="24sp" />
+
+                <Button
+                    android:id="@+id/kia_page3f_back"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/canoilbtnselctoeex"
+                    android:text="@string/kia_po_back"
+                    android:textSize="24sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layout_kia_page3_rear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <Button
+                    android:id="@+id/kia_3r_1"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/kia_fv_all"
+                    android:textSize="24sp" />
+
+                <Button
+                    android:id="@+id/kia_3r_2"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/kia_rv_rear"
+                    android:textSize="24sp" />
+
+                <Button
+                    android:id="@+id/kia_3r_3"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/kia_rv_rear_left"
+                    android:textSize="24sp" />
+
+                <Button
+                    android:id="@+id/kia_3r_4"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/kia_rv_rear_right"
+                    android:textSize="24sp" />
+                <Button
+                    android:id="@+id/kia_3r_5"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/rear_overlook"
+                    android:textSize="24sp" />
+
+                <Button
+                    android:id="@+id/kia_3r_6"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/kmrsmall_n"
+                    android:text="@string/back_left_right_view"
+                    android:textSize="24sp" />
+
+                <Button
+                    android:id="@+id/kia_page3r_back"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/canoilbtnselctoeex"
+                    android:text="@string/kia_po_back"
+                    android:textSize="24sp" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/kia_po_setting"
+                android:layout_width="200dp"
+                android:layout_height="60dp"
+                android:background="@drawable/canoilbtnselctoeex"
+                android:text="@string/kia_po_setting"
+                android:textSize="24sp" />
+
+        </LinearLayout>
+        <!-- Kia 360 menu end -->
+    </ScrollView>
+ 		
+ 		<LinearLayout 
+ 		 android:id="@+id/layout_360_ctrl"
+ 		 android:layout_marginLeft="20dp"
+ 		 android:layout_marginTop="210dp"
+        android:layout_width="300dp"
+        android:visibility="gone"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+ 		    <Button
+            android:id="@+id/crtl_360_front"
+            android:layout_width="150dp"
+            android:layout_height="60dp" 
+            android:textSize="30dp"  
+            android:src="@drawable/canoilbtnselctoeex" 
+            android:text="@string/raz_chAn_cam_front"/>
+ 		    
+ 		    <Button
+            android:id="@+id/crtl_360_rear"
+              android:layout_width="150dp"
+            android:layout_height="60dp" 
+            android:textSize="30dp"   
+            android:text="@string/raz_chAn_cam_rear"  
+            android:src="@drawable/canoilbtnselctoeex" />
+ 		    <Button
+            android:id="@+id/crtl_360_left"
+              android:layout_width="150dp"
+            android:layout_height="60dp" 
+            android:textSize="30dp"    
+            android:text="@string/raz_chAn_cam_left"
+            android:src="@drawable/canoilbtnselctoeex" />
+ 		    <Button
+            android:id="@+id/crtl_360_right"
+              android:layout_width="150dp"
+            android:layout_height="60dp" 
+            android:textSize="30dp"    
+            android:text="@string/raz_chAn_cam_right"
+            android:src="@drawable/canoilbtnselctoeex" />
+ 		    
+ 		    <Button
+            android:id="@+id/crtl_360_state"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:src="@drawable/canoilbtnselctoeex"
+            android:text="@string/raz_chAn_cam_360state"
+            android:visibility="gone"
+            android:textSize="30dp" />
+ 		    
+        <!-- peugeot 360 begin-->
+        <Button
+            android:id="@+id/quanjing_standard"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:src="@drawable/canoilbtnselctoeex"
+            android:text="@string/peugoet_quanjing_standard"
+            android:visibility="gone"
+            android:textSize="30dp" />
+        <Button
+            android:id="@+id/quanjing_180view"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:src="@drawable/canoilbtnselctoeex"
+            android:text="@string/peugoet_quanjing_180"
+            android:visibility="gone"
+            android:textSize="30dp" />
+        <Button
+            android:id="@+id/quanjing_largerview"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:src="@drawable/canoilbtnselctoeex"
+            android:text="@string/peugoet_quanjing_large"
+            android:visibility="gone"
+            android:textSize="30dp" />
+        <Button
+            android:id="@+id/quanjing_autoview"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:src="@drawable/canoilbtnselctoeex"
+            android:text="@string/peugoet_quanjing_auto"
+            android:visibility="gone"
+            android:textSize="30dp" />
+		<!-- peugeot 360 end-->
+        <Button
+            android:id="@+id/crtl_360_left_right"
+            android:layout_width="150dp"
+            android:layout_height="60dp" 
+            android:textSize="30dp"    
+            android:text="@string/raz_chAn_cam_left_right"
+            android:src="@drawable/canoilbtnselctoeex" />
+ 		    <Button
+            android:id="@+id/crtl_360_vision_set"
+              android:layout_width="150dp"
+            android:layout_height="60dp" 
+            android:textSize="30dp"   
+            android:text="@string/raz_chAn_cam_vision" 
+            android:src="@drawable/canoilbtnselctoeex" />
+
+            <Button
+                    android:id="@+id/ctrl_360_serven"
+                    android:layout_width="150dp"
+                    android:layout_height="60dp"
+                    android:src="@drawable/canoilbtnselctoeex"
+                    android:textSize="30dp"
+                    android:visibility="gone" />
+            <Button
+                    android:id="@+id/ctrl_360_eight"
+                    android:layout_width="@dimen/x150"
+                    android:layout_height="@dimen/y60"
+                    android:src="@drawable/canoilbtnselctoeex"
+                    android:textSize="@dimen/x30"
+                    android:visibility="gone" />
+ 		</LinearLayout>
+
+
+    <ScrollView
+        android:id="@+id/layout_backcar_button"
+        android:layout_width="300dp"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="20dp"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:padding="5dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+        <Button
+            android:id="@+id/backcar_button1"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:src="@drawable/canoilbtnselctoeex"
+            android:textSize="30dp"
+            android:visibility="gone" />
+        <Button
+            android:id="@+id/backcar_button2"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:src="@drawable/canoilbtnselctoeex"
+            android:textSize="30dp"
+            android:visibility="gone" />
+        <Button
+            android:id="@+id/backcar_button3"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:src="@drawable/canoilbtnselctoeex"
+            android:textSize="30dp"
+            android:visibility="gone" />
+        <Button
+            android:id="@+id/backcar_button4"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:src="@drawable/canoilbtnselctoeex"
+            android:textSize="30dp"
+            android:visibility="gone" />
+        <Button
+            android:id="@+id/backcar_button5"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:src="@drawable/canoilbtnselctoeex"
+            android:textSize="30dp"
+            android:visibility="gone" />
+        <Button
+            android:id="@+id/backcar_button6"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:src="@drawable/canoilbtnselctoeex"
+            android:textSize="30dp"
+            android:visibility="gone" />
+        <Button
+            android:id="@+id/backcar_button7"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:src="@drawable/canoilbtnselctoeex"
+            android:textSize="30dp"
+            android:visibility="gone" />
+        <Button
+            android:id="@+id/backcar_button8"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:src="@drawable/canoilbtnselctoeex"
+            android:textSize="30dp"
+            android:visibility="gone" />
+        <Button
+            android:id="@+id/backcar_button9"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:src="@drawable/canoilbtnselctoeex"
+            android:textSize="30dp"
+            android:visibility="gone" />
+        <Button
+            android:id="@+id/backcar_button10"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:src="@drawable/canoilbtnselctoeex"
+            android:textSize="30dp"
+            android:visibility="gone" />
+        <Button
+            android:id="@+id/backcar_button11"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:src="@drawable/canoilbtnselctoeex"
+            android:textSize="30dp"
+            android:visibility="gone" />
+        <Button
+            android:id="@+id/backcar_button12"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:src="@drawable/canoilbtnselctoeex"
+            android:textSize="30dp"
+            android:visibility="gone" />
+        <Button
+            android:id="@+id/backcar_button13"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:src="@drawable/canoilbtnselctoeex"
+            android:textSize="30dp"
+            android:visibility="gone" />
+        <Button
+            android:id="@+id/backcar_button14"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:src="@drawable/canoilbtnselctoeex"
+            android:textSize="30dp"
+            android:visibility="gone" />
+        <Button
+            android:id="@+id/backcar_button15"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:src="@drawable/canoilbtnselctoeex"
+            android:textSize="30dp"
+            android:visibility="gone" />
+        </LinearLayout>
+    </ScrollView>
+
+ 		<LinearLayout 
+ 		 android:id="@+id/layout_360_ctrl_haval"
+ 		 android:layout_marginLeft="600dp"
+ 		 android:layout_marginTop="260dp"
+ 		 android:visibility="gone"
+        android:layout_width="wrap_content" 
+        android:layout_height="match_parent"
+        
+        android:orientation="vertical">
+ 		    <Button
+            android:id="@+id/crtl_360_rear_haval"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" 
+            android:textSize="30dp"  
+            android:background="@drawable/haval_rear" />
+ 		    
+ 		    <Button
+            android:id="@+id/crtl_360_ce_haval"
+              android:layout_width="wrap_content"
+            android:layout_height="wrap_content" 
+            android:textSize="30dp"    
+            android:background="@drawable/haval_ce" />
+ 		    <Button
+            android:id="@+id/crtl_360_vertical_haval"
+              android:layout_width="wrap_content"
+            android:layout_height="wrap_content" 
+            android:textSize="30dp"     
+            android:background="@drawable/haval_vertical" /> 
+
+ 		</LinearLayout>
+ 		<include layout="@layout/radarview_layout_include_toyota_vedio"/>
+</FrameLayout>

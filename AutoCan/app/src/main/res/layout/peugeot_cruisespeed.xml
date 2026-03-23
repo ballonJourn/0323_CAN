@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/PeugeotCruiseSpeedPage"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+
+    <LinearLayout
+        android:id="@+id/linearLayoutM0"
+        android:layout_width="@dimen/x400"
+        android:layout_height="wrap_content" >
+
+        <TextView
+            android:id="@+id/textM0"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="@dimen/y20"
+            android:layout_marginLeft="@dimen/x20"
+            android:text="@string/PeugeotCruiseSpeed"
+            android:textSize="@dimen/x40" />
+    </LinearLayout>
+
+   	<LinearLayout
+        android:id="@+id/linearLayoutM2"
+        android:layout_width="@dimen/x500"
+        android:layout_height="@dimen/y80"
+        android:layout_alignTop="@+id/linearLayoutM1"
+        android:layout_toRightOf="@+id/linearLayoutM1" >
+        
+        <TextView
+            android:id="@+id/textM2"
+            android:layout_width="@dimen/x50"
+            android:layout_height="@dimen/y50"
+            android:layout_marginLeft="@dimen/x30"
+            android:text="@string/Peugeot_SpeedM2"
+            android:textSize="@dimen/x32" />
+
+        <Button
+            android:id="@+id/btnMinus2"
+            android:layout_width="@dimen/x104"
+            android:layout_height="@dimen/y54"
+            android:background="@drawable/minus" />
+
+        <Button
+            android:id="@+id/btnShowM2"
+            android:layout_width="@dimen/x150"
+            android:layout_height="@dimen/y70"
+            android:textSize="@dimen/x40"
+            android:background="@drawable/speed_text" />
+
+        <Button
+            android:id="@+id/btnPlus2"
+            android:layout_width="@dimen/x104"
+            android:layout_height="@dimen/y54"
+            android:background="@drawable/plus" />
+    </LinearLayout>
+    
+    <LinearLayout
+        android:id="@+id/linearLayoutM4"
+        android:layout_width="@dimen/x500"
+        android:layout_height="@dimen/y80"
+        android:layout_marginLeft="@dimen/x30"
+        android:layout_alignTop="@+id/linearLayoutM3"
+        android:layout_toRightOf="@+id/linearLayoutM3" >
+
+        <TextView
+            android:id="@+id/textM4"
+            android:layout_width="@dimen/x50"
+            android:layout_height="@dimen/y50"
+            android:text="@string/Peugeot_SpeedM4"
+            android:textSize="@dimen/x32" />
+
+        <Button
+            android:id="@+id/btnMinus4"
+            android:layout_width="@dimen/x104"
+            android:layout_height="@dimen/y54"
+            android:background="@drawable/minus" />
+
+        <Button
+            android:id="@+id/btnShowM4"
+            android:layout_width="@dimen/x150"
+            android:layout_height="@dimen/y70"
+            android:textSize="@dimen/x40"
+            android:background="@drawable/speed_text" />
+
+        <Button
+            android:id="@+id/btnPlus4"
+            android:layout_width="@dimen/x104"
+            android:layout_height="@dimen/y54"
+            android:background="@drawable/plus" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/linearLayoutM3"
+        android:layout_width="@dimen/x500"
+        android:layout_height="@dimen/y80"
+        android:layout_alignParentLeft="true"
+        android:layout_below="@+id/linearLayoutM1"
+        android:layout_marginTop="@dimen/y44" >
+
+        <TextView
+            android:id="@+id/textM3"
+            android:layout_width="@dimen/x50"
+            android:layout_height="@dimen/y50"
+            android:layout_marginLeft="@dimen/x30"
+            android:text="@string/Peugeot_SpeedM3"
+            android:textSize="@dimen/x32" />
+
+        <Button
+            android:id="@+id/btnMinus3"
+            android:layout_width="@dimen/x104"
+            android:layout_height="@dimen/y54"
+            android:background="@drawable/minus" />
+
+        <Button
+            android:id="@+id/btnShowM3"
+            android:layout_width="@dimen/x150"
+            android:layout_height="@dimen/y70"
+            android:background="@drawable/speed_text"
+            android:textSize="@dimen/x40" />
+
+        <Button
+            android:id="@+id/btnPlus3"
+            android:layout_width="@dimen/x104"
+            android:layout_height="@dimen/y54"
+            android:background="@drawable/plus" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/linearLayoutM5"
+        android:layout_width="@dimen/x500"
+        android:layout_height="@dimen/y80"
+        android:layout_below="@+id/linearLayoutM4"
+        android:layout_marginTop="@dimen/y46"
+        android:layout_toLeftOf="@+id/linearLayoutM4" >
+
+        <TextView
+            android:id="@+id/textM5"
+            android:layout_width="@dimen/x50"
+            android:layout_height="@dimen/y50"
+            android:layout_marginLeft="@dimen/x30"
+            android:text="@string/Peugeot_SpeedM5"
+            android:textSize="@dimen/x32" />
+
+        <Button
+            android:id="@+id/btnMinus5"
+            android:layout_width="@dimen/x104"
+            android:layout_height="@dimen/y54"
+            android:background="@drawable/minus" />
+
+        <Button
+            android:id="@+id/btnShowM5"
+            android:layout_width="@dimen/x150"
+            android:layout_height="@dimen/y70"
+            android:background="@drawable/speed_text"
+            android:textSize="@dimen/x40" />
+
+        <Button
+            android:id="@+id/btnPlus5"
+            android:layout_width="@dimen/x104"
+            android:layout_height="@dimen/y54"
+            android:background="@drawable/plus" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/LinearLayoutM6"
+        android:layout_width="@dimen/x500"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@+id/linearLayoutM5"
+        android:layout_toRightOf="@+id/linearLayoutM5" >
+
+        <TextView
+            android:id="@+id/textM6"
+            android:layout_width="@dimen/x50"
+            android:layout_height="@dimen/y50"
+            android:layout_marginLeft="@dimen/x30"
+            android:text="@string/Peugeot_SpeedM6"
+            android:textSize="@dimen/x32" />
+
+        <Button
+            android:id="@+id/btnMinus6"
+            android:layout_width="@dimen/x104"
+            android:layout_height="@dimen/y54"
+            android:background="@drawable/minus" />
+
+        <Button
+            android:id="@+id/btnShowM6"
+            android:layout_width="@dimen/x150"
+            android:layout_height="@dimen/y70"
+            android:background="@drawable/speed_text"
+            android:textSize="@dimen/x40" />
+
+        <Button
+            android:id="@+id/btnPlus6"
+            android:layout_width="@dimen/x104"
+            android:layout_height="@dimen/y54"
+            android:background="@drawable/plus" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/linearLayoutM1"
+        android:layout_width="@dimen/x500"
+        android:layout_height="@dimen/y80"
+        android:layout_alignParentLeft="true"
+        android:layout_below="@+id/linearLayoutM0"
+        android:layout_marginTop="@dimen/y25" >
+
+        <TextView
+            android:id="@+id/textM1"
+            android:layout_width="@dimen/x50"
+            android:layout_height="@dimen/y50"
+            android:layout_marginLeft="@dimen/x30"
+            android:text="@string/Peugeot_SpeedM1"
+            android:textSize="@dimen/x32" />
+
+        <Button
+            android:id="@+id/btnMinus1"
+            android:layout_width="@dimen/x104"
+            android:layout_height="@dimen/y54"
+            android:background="@drawable/minus" />
+
+        <Button
+            android:id="@+id/btnShowM1"
+            android:layout_width="@dimen/x150"
+            android:layout_height="@dimen/y70"
+            android:background="@drawable/speed_text"
+            android:textSize="@dimen/x40" />
+
+        <Button
+            android:id="@+id/btnPlus1"
+            android:layout_width="@dimen/x104"
+            android:layout_height="@dimen/y54"
+            android:background="@drawable/plus" />
+    </LinearLayout>
+
+   	<LinearLayout
+   	    android:id="@+id/linearLayoutM6"
+   	    android:layout_width="wrap_content"
+   	    android:layout_height="wrap_content"
+   	    android:layout_alignParentBottom="true"
+   	    android:layout_centerHorizontal="true"
+   	    android:layout_marginBottom="@dimen/y21" >
+
+   	    <Button
+   	        android:id="@+id/BtnReset"
+   	        android:layout_width="@dimen/x236"
+   	        android:layout_height="@dimen/y74"
+   	        android:layout_marginLeft="@dimen/x10"
+            android:gravity="center"
+   	        android:background="@drawable/canoilbtnselector"
+   	        android:text="@string/Reset"
+   	        android:textColor="@color/main_menu_txt_color"
+   	        android:textSize="@dimen/x32" />
+
+   	    <Button
+   	        android:id="@+id/BtnOK"
+            android:layout_width="@dimen/x236"
+            android:layout_height="@dimen/y74"
+   	        android:layout_marginLeft="@dimen/x10"
+            android:gravity="center"
+   	        android:background="@drawable/canoilbtnselector"
+   	        android:text="@string/OK"
+   	        android:textColor="@color/main_menu_txt_color"
+   	        android:textSize="@dimen/x32" />
+
+   	    <Button
+   	        android:id="@+id/BtnRight"
+            android:layout_width="@dimen/x236"
+            android:layout_height="@dimen/y74"
+   	        android:layout_marginLeft="@dimen/x10"
+            android:gravity="center"
+   	        android:background="@drawable/speed_right"
+   	        android:textColor="@color/main_menu_txt_color"
+   	        android:textSize="@dimen/x32" />
+   	</LinearLayout>
+
+</RelativeLayout>

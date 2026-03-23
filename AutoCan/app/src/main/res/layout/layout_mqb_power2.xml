@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/mqb_power_bg">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:textSize="@dimen/x38"
+        android:text="@string/power_stream_view"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/y10"/>
+    <TextView
+        android:id="@+id/engine_mask"
+        android:layout_width="@dimen/x100"
+        android:layout_height="@dimen/y150"
+        android:layout_marginLeft="@dimen/x30"
+        android:layout_centerVertical="true"
+        android:background="#95000000"
+        android:visibility="visible"/>
+    <ImageView
+        android:id="@+id/mqb_line_left"
+        android:layout_width="@dimen/x402"
+        android:layout_height="@dimen/y45"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="@dimen/x125"
+        android:src="@drawable/mqb_line_left"
+        android:visibility="invisible"/>
+
+    <ImageView
+        android:id="@+id/mqb_line_right"
+        android:layout_width="@dimen/x402"
+        android:layout_height="@dimen/y45"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="@dimen/x125"
+        android:src="@drawable/mqb_line_right"/>
+
+    <com.hcn.autocan.View.VerticalProgress
+        android:id="@+id/batteryProgress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="@dimen/x52"
+        android:layout_height="@dimen/y130"
+        android:layout_centerVertical="true"
+        android:layout_toRightOf="@id/mqb_line_left"
+        android:max="10"
+        android:progress="3"
+        android:progressDrawable="@drawable/mqb_progress"/>
+
+    <ImageView
+        android:id="@+id/mqb_tyre_up"
+        android:layout_width="@dimen/x233"
+        android:layout_height="@dimen/y26"
+        android:layout_marginTop="@dimen/y110"
+        android:layout_marginLeft="@dimen/x155"
+        android:src="@drawable/mqb_tyre_blue"/>
+
+    <ImageView
+        android:id="@+id/mqb_tyre_down"
+        android:layout_width="@dimen/x233"
+        android:layout_height="@dimen/y26"
+        android:layout_marginTop="@dimen/y390"
+        android:layout_marginLeft="@dimen/x155"
+        android:src="@drawable/mqb_tyre_blue"/>
+
+</RelativeLayout>

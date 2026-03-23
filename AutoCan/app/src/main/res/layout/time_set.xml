@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/title"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent" >
+	<LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+      
+        android:layout_centerInParent="true"
+        android:gravity="center" >
+        <Button
+	        android:id="@+id/time_set"
+	        android:layout_width="wrap_content"
+	        android:layout_height="@dimen/y74"
+			android:gravity="center"
+	        android:background="@drawable/canoilbtnselctoeex"
+	        android:text="@string/time_set"
+	        android:layout_marginLeft="@dimen/x20"
+			android:layout_marginRight="@dimen/x20"
+	        android:textColor="@color/main_menu_txt_color"
+	        android:textSize="@dimen/x30" />
+        
+        <Button
+	        android:id="@+id/time_clock"
+	        android:layout_width="wrap_content"
+			android:layout_height="@dimen/y74"
+			android:gravity="center"
+			android:layout_marginLeft="@dimen/x20"
+			android:layout_marginRight="@dimen/x20"
+	        android:background="@drawable/canoilbtnselctoeex"
+	        android:text="@string/time_clock"
+	        android:textColor="@color/main_menu_txt_color"
+	        android:textSize="@dimen/x30" />
+        <Button
+	        android:id="@+id/time_clear_min"
+	        android:layout_width="wrap_content"
+			android:layout_height="@dimen/y74"
+			android:paddingHorizontal="@dimen/x20"
+			android:gravity="center"
+			android:layout_marginLeft="@dimen/x20"
+			android:layout_marginRight="@dimen/x20"
+	        android:background="@drawable/canoilbtnselctoeex"
+	        android:text="@string/time_clear_min"
+	        android:textColor="@color/main_menu_txt_color"
+	        android:textSize="@dimen/x30" />
+    </LinearLayout>
+
+	
+</RelativeLayout>

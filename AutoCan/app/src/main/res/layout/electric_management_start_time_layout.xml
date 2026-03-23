@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.hcn.autocan.raise.VW_MQB.TimeSetView
+        android:id="@+id/start_time_time_set_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="120dp" />
+
+    <LinearLayout
+        android:id="@+id/settings_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="100dp"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <CheckBox
+                android:id="@+id/cb_charge_start_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="充电" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="right|center_vertical"
+                android:layout_marginLeft="30dp"
+                android:background="@drawable/icon_charge" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <CheckBox
+                android:id="@+id/cb_airctrl_start_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="空调控制" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="right|center_vertical"
+                android:background="@drawable/icon_control" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <CheckBox
+                android:id="@+id/cb_night_start_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="夜间时段电流" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_night_start_time"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:text="11:00~13:00"
+            android:textSize="25sp"></TextView>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btn_confirm_start_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true"
+        android:layout_marginRight="80dp"
+        android:background="@drawable/sync_control_ok" />
+
+    <LinearLayout
+        android:id="@+id/repeat_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="120dp"
+        android:layout_marginBottom="40dp"
+        android:orientation="horizontal">
+
+        <Spinner
+            android:id="@+id/spinner_repetition_selects"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_gravity="center" />
+
+        <Button
+            android:id="@+id/week1"
+            android:layout_width="60dp"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="60dp"
+            android:background="@drawable/dlg_btn_selector"
+            android:text="@string/monday" />
+
+        <Button
+            android:id="@+id/week2"
+            android:layout_width="60dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/dlg_btn_selector"
+            android:text="@string/tuesday" />
+
+        <Button
+            android:id="@+id/week3"
+            android:layout_width="60dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/dlg_btn_selector"
+            android:text="@string/wednesday" />
+
+        <Button
+            android:id="@+id/week4"
+            android:layout_width="60dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/dlg_btn_selector"
+            android:text="@string/thursday" />
+
+        <Button
+            android:id="@+id/week5"
+            android:layout_width="60dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/dlg_btn_selector"
+            android:text="@string/friday" />
+
+        <Button
+            android:id="@+id/week6"
+            android:layout_width="60dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/dlg_btn_selector"
+            android:text="@string/saturday" />
+
+        <Button
+            android:id="@+id/week7"
+            android:layout_width="60dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/dlg_btn_selector"
+            android:text="@string/sunday" />
+    </LinearLayout>
+</RelativeLayout>

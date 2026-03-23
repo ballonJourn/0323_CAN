@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/title"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent" >
+
+    <LinearLayout
+        android:id="@+id/lin_status_onepage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginLeft="@dimen/x10"
+        android:layout_marginRight="@dimen/x10"
+        android:layout_marginTop="@dimen/y20"
+        android:orientation="horizontal" >
+
+        <TextView
+            android:id="@+id/scane"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/y74"
+            android:layout_weight="1"
+            android:background="@drawable/eq_svc_close"
+            android:gravity="center"
+            android:text="@string/scane_status"
+            android:textSize="@dimen/x22" />
+
+        <TextView
+            android:id="@+id/ScaneStatus"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/y74"
+            android:layout_weight="1"
+            android:background="@drawable/eq_svc_close"
+            android:gravity="center"
+            android:textSize="@dimen/x22" />
+
+        <TextView
+            android:id="@+id/WMA"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/y74"
+            android:layout_weight="1"
+            android:background="@drawable/eq_svc_close"
+            android:gravity="center"
+            android:text="@string/wma"
+            android:textSize="@dimen/x22" />
+
+        <TextView
+            android:id="@+id/WMAStatus"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/y74"
+            android:layout_weight="1"
+            android:background="@drawable/eq_svc_close"
+            android:gravity="center"
+            android:textSize="@dimen/x22" />
+
+        <TextView
+            android:id="@+id/MP3"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/y74"
+            android:layout_weight="1"
+            android:background="@drawable/eq_svc_close"
+            android:gravity="center"
+            android:text="@string/mp3"
+            android:textSize="@dimen/x22" />
+
+        <TextView
+            android:id="@+id/MP3Status"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/y74"
+            android:layout_weight="1"
+            android:background="@drawable/eq_svc_close"
+            android:gravity="center"
+            android:textSize="@dimen/x22" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/lin_current"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/lin_status_onepage"
+        android:layout_marginLeft="@dimen/x10"
+        android:layout_marginRight="@dimen/x10"
+        android:layout_marginTop="@dimen/y20"
+        android:orientation="horizontal" >
+
+        <TextView
+            android:id="@+id/currentCd"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textSize="@dimen/x22" />
+
+        <TextView
+            android:id="@+id/currentNum"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textSize="@dimen/x22" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/lin_time"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/lin_current"
+        android:layout_marginLeft="@dimen/x10"
+        android:layout_marginRight="@dimen/x10"
+        android:layout_marginTop="@dimen/y10"
+        android:orientation="horizontal" >
+
+        <TextView
+            android:id="@+id/currentPlayTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/current_play_time"
+            android:textSize="@dimen/x26" />
+
+        <TextView
+            android:id="@+id/Minute"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/x26" />
+
+        <TextView
+            android:id="@+id/Second"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/x26" />
+    </LinearLayout>
+    
+    <LinearLayout
+        android:id="@+id/lin_cds"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/lin_time"
+        android:layout_marginLeft="@dimen/x10"
+        android:layout_marginRight="@dimen/x10"
+        android:layout_marginTop="@dimen/y10"
+        android:orientation="horizontal" >
+
+        <TextView
+            android:id="@+id/disc1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="@string/disc1"
+            android:textSize="@dimen/x22" />
+
+        <TextView
+            android:id="@+id/disc2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="@string/disc2"
+            android:textSize="@dimen/x22" />
+
+        <TextView
+            android:id="@+id/disc3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/disc3"
+            android:gravity="center"
+            android:textSize="@dimen/x22" />
+
+        <TextView
+            android:id="@+id/disc4"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/disc4"
+            android:gravity="center"
+            android:textSize="@dimen/x22" />
+
+        <TextView
+            android:id="@+id/disc5"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/disc5"
+            android:gravity="center"
+            android:textSize="@dimen/x22" />
+
+        <TextView
+            android:id="@+id/disc6"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/disc6"
+            android:gravity="center"
+            android:textSize="@dimen/x22" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/lin_cds_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/lin_cds"
+        android:layout_marginLeft="@dimen/x10"
+        android:layout_marginRight="@dimen/x10"
+        android:layout_marginTop="@dimen/y10"
+        android:orientation="horizontal" >
+
+        <TextView
+            android:id="@+id/Cd1Status"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textSize="@dimen/x22" />
+
+        <TextView
+            android:id="@+id/Cd2Status"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textSize="@dimen/x22" />
+
+        <TextView
+            android:id="@+id/Cd3Status"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textSize="@dimen/x22" />
+
+        <TextView
+            android:id="@+id/Cd4Status"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textSize="@dimen/x22" />
+
+        <TextView
+            android:id="@+id/Cd5Status"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textSize="@dimen/x22" />
+
+        <TextView
+            android:id="@+id/Cd6Status"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textSize="@dimen/x22" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/CDCText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/lin_status"
+        android:layout_marginLeft="@dimen/x10"
+        android:textSize="@dimen/x22" />
+    
+    <LinearLayout
+        android:id="@+id/lin_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="@dimen/y10"
+        android:layout_marginLeft="@dimen/x10"
+        android:layout_marginRight="@dimen/x10"
+        android:layout_marginTop="@dimen/y10"
+        android:orientation="horizontal" >
+
+        <TextView
+            android:id="@+id/folder"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/y74"
+            android:layout_weight="1"
+            android:background="@drawable/eq_svc_close"
+            android:gravity="center"
+            android:text="@string/floder"
+            android:textSize="@dimen/x22" />
+
+        <TextView
+            android:id="@+id/FolderStatus"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/y74"
+            android:layout_weight="1"
+            android:background="@drawable/eq_svc_close"
+            android:gravity="center"
+            android:textSize="@dimen/x22" />
+
+        <TextView
+            android:id="@+id/PlayMode"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/y74"
+            android:layout_weight="1"
+            android:background="@drawable/eq_svc_close"
+            android:gravity="center"
+            android:text="@string/play_mode"
+            android:textSize="@dimen/x22" />
+
+        <TextView
+            android:id="@+id/PlayModeStatus"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/y74"
+            android:layout_weight="1"
+            android:background="@drawable/eq_svc_close"
+            android:gravity="center"
+            android:textSize="@dimen/x18" />
+
+        <TextView
+            android:id="@+id/CDWorkMode"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/y74"
+            android:layout_weight="1"
+            android:background="@drawable/eq_svc_close"
+            android:gravity="center"
+            android:text="@string/cd_work_mode"
+            android:textSize="@dimen/x18" />
+
+        <TextView
+            android:id="@+id/CDWorkModeStatus"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/y74"
+            android:layout_weight="1"
+            android:background="@drawable/eq_svc_close"
+            android:gravity="center"
+            android:textSize="@dimen/x18" />
+        
+        <TextView
+            android:id="@+id/disp"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/y74"
+            android:layout_weight="1"
+            android:background="@drawable/eq_svc_close"
+            android:gravity="center"
+            android:text="@string/cdc_text_display"
+            android:textSize="@dimen/x13" />
+        
+        <TextView
+            android:id="@+id/CDCTextDispStatus"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/y74"
+            android:layout_weight="1"
+            android:background="@drawable/eq_svc_close"
+            android:gravity="center"
+            android:textSize="@dimen/x22" />
+    </LinearLayout>
+
+</RelativeLayout>

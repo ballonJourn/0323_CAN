@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/golfSetBack"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" >
+
+    <RelativeLayout
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:background="@drawable/volkswagengolf_bk" >
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" >
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="15dp"
+                android:layout_marginLeft="25dp"
+                android:layout_marginTop="16dp" >
+
+                <TextView
+                    android:id="@+id/textView1"
+                    android:layout_width="322dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="@string/main_canset"
+                    android:textSize="30dp" />
+
+                <ListView
+                    android:id="@+id/volkswagenGolfBtnListView"
+                    android:layout_width="322dp"
+                    android:layout_height="425dp"
+                    android:layout_below="@+id/textView1"
+                    android:layout_marginTop="10dp"
+                    android:cacheColorHint="#00000000"
+                    android:divider="@drawable/shape"
+                    android:dividerHeight="1px"
+                    android:listSelector="#00000000" >
+                </ListView>
+            </RelativeLayout>
+
+            <ListView
+                android:id="@+id/volkswagenGolflistView"
+                android:layout_width="match_parent"
+                android:layout_height="485dp"
+                android:layout_marginLeft="40dp"
+                android:layout_marginTop="20dp"
+                android:divider="@drawable/shape"
+                android:dividerHeight="1px"
+                android:listSelector="@drawable/volkswagengolflistbk"
+                android:visibility="gone" >
+            </ListView>
+
+            <RelativeLayout
+                android:id="@+id/volkswagenGolfVehicleInfo"
+                android:layout_width="match_parent"
+                android:layout_height="485dp"
+                android:layout_marginLeft="40dp"
+                android:layout_marginTop="20dp"
+                android:visibility="gone" >
+
+                <TextView
+                    android:id="@+id/textView2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentLeft="true"
+                    android:layout_alignParentTop="true"
+                    android:layout_marginLeft="42dp"
+                    android:text="@string/VehicleIdentificationCode"
+                    android:textSize="35dp" />
+
+                <TextView
+                    android:id="@+id/TextVehicleIdentificationCode"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignLeft="@+id/textView2"
+                    android:layout_below="@+id/textView2"
+                    android:textColor="@color/golf_TextColor"
+                    android:textSize="25dp" />
+
+                <TextView
+                    android:id="@+id/textView3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignLeft="@+id/TextVehicleIdentificationCode"
+                    android:layout_below="@+id/TextVehicleIdentificationCode"
+                    android:layout_marginTop="5dp"
+                    android:text="@string/CheckTheConditionNumberOfDays"
+                    android:textSize="35dp" />
+
+                <TextView
+                    android:id="@+id/TextCheckTheConditionNumberOfDays"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignLeft="@+id/textView3"
+                    android:layout_below="@+id/textView3"
+                    android:textColor="@color/golf_TextColor"
+                    android:textSize="25dp" />
+
+                <TextView
+                    android:id="@+id/textView4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignLeft="@+id/TextCheckTheConditionNumberOfDays"
+                    android:layout_below="@+id/TextCheckTheConditionNumberOfDays"
+                    android:layout_marginTop="5dp"
+                    android:text="@string/CheckTheVehicleMileage"
+                    android:textSize="35dp" />
+
+                <TextView
+                    android:id="@+id/TextCheckTheVehicleMileage"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignLeft="@+id/textView4"
+                    android:layout_below="@+id/textView4"
+                    android:textColor="@color/golf_TextColor"
+                    android:textSize="25dp" />
+
+                <TextView
+                    android:id="@+id/textView5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignLeft="@+id/TextCheckTheVehicleMileage"
+                    android:layout_below="@+id/TextCheckTheVehicleMileage"
+                    android:layout_marginTop="5dp"
+                    android:text="@string/ReplacingOilMaintenanceDay"
+                    android:textSize="35dp" />
+
+                <TextView
+                    android:id="@+id/TextReplacingOilMaintenanceDay"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignLeft="@+id/textView5"
+                    android:layout_below="@+id/textView5"
+                    android:textColor="@color/golf_TextColor"
+                    android:textSize="25dp" />
+
+                <TextView
+                    android:id="@+id/textView6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignLeft="@+id/TextReplacingOilMaintenanceDay"
+                    android:layout_below="@+id/TextReplacingOilMaintenanceDay"
+                    android:layout_marginTop="5dp"
+                    android:text="@string/ReplacementOfOilMaintenanceMileage"
+                    android:textSize="35dp" />
+
+                <TextView
+                    android:id="@+id/TextReplacementOfOilMaintenanceMileage"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignLeft="@+id/textView6"
+                    android:layout_below="@+id/textView6"
+                    android:textColor="@color/golf_TextColor"
+                    android:textSize="25dp" />
+            </RelativeLayout>
+        </LinearLayout>
+    </RelativeLayout>
+
+</FrameLayout>

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+    
+    <LinearLayout 
+        android:layout_width = "match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/y20"
+        android:layout_marginLeft="@dimen/x30"
+        android:orientation="horizontal">
+        <TextView
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:text="@string/dj_ford_direction_light"
+	        android:textSize="@dimen/x28"/>
+        <Button
+            android:id="@+id/btn_once"
+	        android:layout_width="@dimen/x120"
+	        android:layout_height="wrap_content"
+	        android:layout_marginLeft="@dimen/x30"
+	        android:text="@string/dj_ford_light_once"
+	        android:textSize="@dimen/x15"
+	        android:textColor="@color/white"
+	        android:background="@drawable/kmrsmall_n"/>
+        
+        <Button
+            android:id="@+id/btn_3times"
+	        android:layout_width="@dimen/x120"
+	        android:layout_height="wrap_content"
+	        android:layout_marginLeft="@dimen/x30"
+	        android:text="@string/dj_ford_light_3times"
+	        android:textSize="@dimen/x15"
+	        android:textColor="@color/white"
+	        android:background="@drawable/kmrsmall_n"/>
+    </LinearLayout>
+    
+    <LinearLayout 
+        android:layout_width = "match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/y40"
+        android:layout_marginLeft="@dimen/x30"
+        android:orientation="horizontal">
+        <TextView
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:text="@string/dj_ford_tripA_unit"
+	        android:textSize="@dimen/x28"/>
+        <Button
+            android:id="@+id/btn_kilo"
+	        android:layout_width="@dimen/x120"
+	        android:layout_height="@dimen/y60"
+	        android:layout_marginLeft="@dimen/x60"
+	        android:text="@string/dj_ford_unit_kilo"
+	        android:textSize="@dimen/x24"
+	        android:textColor="@color/white"
+	        android:background="@drawable/kmrsmall_n"/>
+        
+        <Button
+            android:id="@+id/btn_mile"
+	        android:layout_width="@dimen/x120"
+	        android:layout_height="@dimen/y60"
+	        android:layout_marginLeft="@dimen/x30"
+	        android:text="@string/dj_ford_unit_mile"
+	        android:textSize="@dimen/x24"
+	        android:textColor="@color/white"
+	        android:background="@drawable/kmrsmall_n"/>
+    </LinearLayout>
+    
+    <LinearLayout
+        android:layout_width = "match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/y40"
+        android:layout_marginLeft="@dimen/x30"
+        android:orientation="horizontal">
+        <TextView
+	        android:layout_width="@dimen/x180"
+	        android:layout_height="wrap_content"
+	        android:text="@string/djgm_rotation"
+	        android:textSize="@dimen/x28"/>
+        <TextView
+            android:id="@+id/tv_rotation"
+	        android:layout_width="@dimen/x140"
+	        android:layout_height="wrap_content"
+	        android:textSize="@dimen/x24"/>
+    </LinearLayout>
+    
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/x30"
+        android:layout_marginTop="@dimen/y60"
+        android:orientation="horizontal" >
+
+        <Button
+                android:id="@+id/btn_warn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/y25"
+                android:layout_marginLeft="@dimen/x20"
+                android:layout_marginTop="@dimen/y35"
+                android:background="@drawable/air_btn_bg"
+                android:text="@string/dj_ford_warn_hint"
+                android:textSize="@dimen/btn_medium_text"
+                android:textColor="@color/white"/>
+        <Button
+                android:id="@+id/btn_info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/y25"
+                android:layout_marginLeft="@dimen/x40"
+                android:layout_marginTop="@dimen/y35"
+                android:background="@drawable/air_btn_bg"
+                android:text="@string/dj_ford_info_hint"
+                android:textSize="@dimen/btn_medium_text"
+                android:textColor="@color/white"/>
+        <Button
+                android:id="@+id/btn_enlight"
+                android:layout_width="@dimen/x140"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/y25"
+                android:layout_marginLeft="@dimen/x40"
+                android:layout_marginTop="@dimen/y35"
+                android:background="@drawable/air_btn_bg"
+                android:text="@string/dj_ford_enlight"
+                android:textSize="@dimen/btn_medium_text"
+                android:textColor="@color/white"/>
+        
+    </LinearLayout>
+    
+    
+
+</LinearLayout>

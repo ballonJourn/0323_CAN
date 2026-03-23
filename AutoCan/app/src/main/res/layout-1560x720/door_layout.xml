@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="877.5px"
+    android:layout_height="499.2px"
+   
+    android:background="@drawable/radar_pop" >
+
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:orientation="vertical" >
+
+        <RelativeLayout
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/y1"
+            android:layout_marginLeft="37.5px" >
+
+           
+            <ImageView
+                android:id="@+id/warningicon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_toLeftOf="@+id/warningtext"
+                android:src="@drawable/warnicon"
+                android:visibility="visible" />
+
+            <TextView
+                android:id="@+id/warningtext"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:textSize="50px" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="fill_parent"
+            android:layout_height="439.2px"
+            android:layout_weight="0.51" >
+
+            <ImageView
+                android:id="@+id/carbg"
+                android:layout_width="232.5px"
+                android:layout_height="@dimen/y374"
+                android:layout_alignParentBottom="true"
+                android:layout_centerHorizontal="true"
+                android:layout_marginBottom="0dp"
+                android:src="@drawable/drt_carbg" />
+
+            <ImageView
+                android:id="@+id/leftreardoor"
+                android:layout_width="47.5px"
+                android:layout_height="110.4px"
+                android:layout_alignBottom="@+id/carbg"
+                android:layout_alignLeft="@+id/carbg"
+                android:layout_marginBottom="90.0px"
+                android:layout_marginLeft="12.5px"
+                android:src="@drawable/drt_leftreardoor"
+                android:visibility="visible" />
+
+            <ImageView
+                android:id="@+id/rightfrontdoor"
+                android:layout_width="47.5px"
+                android:layout_height="127.2px"
+                android:layout_above="@+id/rightreardoor"
+                android:layout_alignRight="@+id/carbg"
+                android:layout_marginRight="7.5px"
+                android:src="@drawable/drt_rightfrontdoor"
+                android:visibility="visible" />
+
+            <ImageView
+                android:id="@+id/rightreardoor"
+                android:layout_width="47.5px"
+                android:layout_height="110.4px"
+                android:layout_alignBottom="@+id/carbg"
+                android:layout_alignRight="@+id/carbg"
+                android:layout_marginBottom="90.0px"
+                android:layout_marginRight="8.75px"
+                android:src="@drawable/drt_rightreardoor"
+                android:visibility="visible" />
+
+            <ImageView
+                android:id="@+id/leftfrontdoor"
+                android:layout_width="47.5px"
+                android:layout_height="127.2px"
+                android:layout_alignLeft="@+id/carbg"
+                android:layout_alignTop="@+id/rightfrontdoor"
+                android:layout_marginLeft="12.5px"
+                android:src="@drawable/drt_leftfrontdoor"
+                android:visibility="visible" />
+
+            <ImageView
+                android:id="@+id/reardoor"
+                android:layout_width="152.5px"
+                android:layout_height="63.6px"
+                android:layout_alignBottom="@+id/carbg"
+                android:layout_centerHorizontal="true"
+                android:layout_marginBottom="19.2px"
+                android:src="@drawable/drt_reardoor"
+                android:visibility="visible" />
+
+            <ImageView
+                android:id="@+id/frontdoor"
+                android:layout_width="232.5px"
+                android:layout_height="136.8px"
+                android:layout_alignLeft="@+id/carbg"
+                android:layout_alignTop="@+id/carbg"
+                android:src="@drawable/drt_frontdoor"
+                android:visibility="visible" />
+
+             <ImageButton
+                 android:id="@+id/closedoor"
+                 android:layout_width="100.0px"
+                 android:layout_height="96.0px"
+                 android:layout_alignParentRight="true"
+                 android:layout_alignParentTop="true"
+                 android:layout_centerVertical="true"
+                 android:background="@android:color/transparent"
+                 android:src="@drawable/doorclose" />
+             
+             <ImageView
+                android:id="@+id/louverdoor"
+                android:layout_width="90.0px"
+                android:layout_height="46.8px"
+                android:layout_above="@+id/rightreardoor"
+                android:layout_centerHorizontal="true"
+                android:src="@drawable/drt_louverdoor"
+                android:visibility="visible" />
+            
+        </RelativeLayout>
+    
+    </LinearLayout>
+</FrameLayout>

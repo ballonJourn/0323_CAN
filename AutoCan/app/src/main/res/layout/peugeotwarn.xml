@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/wanningpage"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" >
+
+    <ListView
+        android:id="@+id/cansetlistView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="@dimen/x100" 
+        android:layout_marginRight="@dimen/x100" 
+      	android:layout_marginTop="@dimen/y30"
+      	android:layout_gravity="center_horizontal"
+        android:divider="@drawable/divider_horizontal_bg"
+        android:scrollbars="none">
+    </ListView>
+	<FrameLayout
+        android:id="@+id/no_item"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:orientation="vertical" 
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/carversion_only"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="@string/nothing"
+            android:textColor="@color/main_menu_txt_color"
+            android:textSize="@dimen/x45" />
+    </FrameLayout>
+</RelativeLayout>

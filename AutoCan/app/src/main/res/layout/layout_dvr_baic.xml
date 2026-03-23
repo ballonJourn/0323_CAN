@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <Button
+        android:id="@+id/btn_dvr_video"
+        android:layout_width="@dimen/x120"
+        android:layout_height="@dimen/y60"
+        android:layout_marginLeft="@dimen/x10"
+        android:text="@string/str_dvr_video"
+        android:textColor="#80020202"
+        android:textSize="@dimen/x14" />
+    <Button
+        android:id="@+id/btn_dvr_emergency"
+        android:layout_width="@dimen/x120"
+        android:layout_height="@dimen/y60"
+        android:layout_marginLeft="@dimen/x10"
+        android:text="@string/str_dvr_emergency"
+        android:textColor="#80020202"
+        android:textSize="@dimen/x14"/>
+
+    <Button
+        android:id="@+id/btn_dvr_taking_pictures"
+        android:layout_width="@dimen/x120"
+        android:layout_height="@dimen/y60"
+        android:layout_marginLeft="@dimen/x10"
+        android:text="@string/str_dvr_Taking_pictures"
+        android:textColor="#80020202"
+        android:textSize="@dimen/x14" />
+<Button
+        android:id="@+id/btn_dvr_mic_open"
+        android:layout_width="@dimen/x120"
+        android:layout_height="@dimen/y60"
+        android:layout_marginLeft="@dimen/x10"
+        android:text="@string/str_dvr_mic_open"
+        android:textColor="#80020202"
+        android:textSize="@dimen/x14" />
+<Button
+        android:id="@+id/btn_dvr_mic_close"
+        android:layout_width="@dimen/x120"
+        android:layout_height="@dimen/y60"
+        android:layout_marginLeft="@dimen/x10"
+        android:text="@string/str_dvr_mic_close"
+        android:textColor="#80020202"
+        android:textSize="@dimen/x14" />
+
+<Button
+        android:id="@+id/btn_exit"
+        android:layout_width="@dimen/x120"
+        android:layout_height="@dimen/y60"
+        android:layout_marginLeft="@dimen/x10"
+        android:text="@string/close"
+        android:textColor="#80020202"
+        android:textSize="@dimen/x14" />
+
+
+</LinearLayout>

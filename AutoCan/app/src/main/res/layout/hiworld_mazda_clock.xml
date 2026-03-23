@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal" >
+
+    <Button
+        android:id="@+id/clock"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:gravity="center"
+        android:layout_marginLeft="@dimen/x30"
+        android:layout_weight="1"
+        android:background="@drawable/air_btn_bg"
+        android:text="@string/hw_mzd_conset_clock"
+        android:textColor="@color/main_menu_txt_color"
+        android:textSize="@dimen/x25" />
+
+    <Button
+        android:id="@+id/set"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:gravity="center"
+        android:layout_weight="1"
+        android:background="@drawable/air_btn_bg"
+        android:text="@string/hw_mzd_conset_set"
+        android:textColor="@color/main_menu_txt_color"
+        android:textSize="@dimen/x25" />
+
+    <Button
+        android:id="@+id/hour"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_gravity="center_vertical"
+        android:layout_weight="1"
+        android:background="@drawable/air_btn_bg"
+        android:text="@string/hw_mzd_conset_hour"
+        android:textColor="@color/main_menu_txt_color"
+        android:textSize="@dimen/x25" />
+
+    <Button
+        android:id="@+id/min"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_gravity="center_vertical"
+        android:layout_weight="1"
+        android:background="@drawable/air_btn_bg"
+        android:text="@string/hw_mzd_conset_min"
+        android:textColor="@color/main_menu_txt_color"
+        android:textSize="@dimen/x25" />
+
+    <Button
+        android:id="@+id/zero"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_gravity="center_vertical"
+        android:layout_marginRight="@dimen/x30"
+        android:layout_weight="1"
+        android:background="@drawable/air_btn_bg"
+        android:text="@string/hw_mzd_conset_zero"
+        android:textColor="@color/main_menu_txt_color"
+        android:textSize="@dimen/x25" />
+
+</LinearLayout>
